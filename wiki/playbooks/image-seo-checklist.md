@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo]
-updated: 2026-11-12
+updated: 2026-11-30
 ---
 
 Why / when to use this: image search (Google Images tab, Discover, and
@@ -137,6 +137,7 @@ a site's images or launching an image-heavy page.
 
 ## See also
 
+- [[video-seo-checklist]] — the sibling checklist for video.
 - [[how-google-search-works]] — the parent concept: images have to be
   discovered, crawled, and indexed through the same pipeline as pages,
   which is why the discoverability items above come first.

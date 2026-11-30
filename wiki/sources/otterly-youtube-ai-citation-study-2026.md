@@ -87,6 +87,8 @@ initial eligibility for being cited at all.
 
 ## See also
 
+- [[video-seo]] / [[video-seo-checklist]] — the video hub and playbook
+  that build on this study (added 2026-11-30).
 - [[ai-citation-landscape]] — updated YouTube-by-provider section and
   the flagged Gemini discrepancy.
 - [[geo-content-optimization-tactics]] — new YouTube-specific tactics

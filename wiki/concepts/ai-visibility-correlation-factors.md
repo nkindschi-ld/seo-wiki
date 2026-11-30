@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-11-30
 ---
 
 # AI Visibility Correlation Factors
@@ -295,6 +295,9 @@ ChatGPT-targeting guidance for smaller/challenger brands).
 
 ## See also
 
+- [[video-seo]] — the video hub. It carries this page's "mentions
+  correlate, publishing shows no lift" reading into a YouTube strategy
+  (earn creator coverage over uploading alone).
 - [[traditional-seo-ranking-factors]] — the classic-SERP equivalent
   correlation study, with a direct side-by-side comparison table. Most
   strikingly, backlinks/Domain Rating are meaningful for classic SERP

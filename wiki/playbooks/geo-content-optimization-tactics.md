@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-11-30
 ---
 
 
@@ -491,6 +491,11 @@ brand-level "build a YouTube presence" correlation below:
   minutes — depth over both extremes (very short or 20+ minutes) skews
   citation odds slightly, though duration itself is barely correlated
   (r = 0.02).
+- **Review the transcript before publishing (2026-11-30).** Google AI
+  Mode sometimes builds answers from the auto-generated transcript
+  ([[video-seo-research-brief-2026-11]], citing Peec). The full
+  step-by-step list, including Google watch-page requirements and
+  YouTube ranking, is [[video-seo-checklist]].
 
 ### Reddit community engagement tactics (2026-07-23)
 

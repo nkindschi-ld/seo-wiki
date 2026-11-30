@@ -1283,3 +1283,19 @@ enumeration with no call-frequency data, not a measured study.
 ## 2026-11-02 — 6sense releases its 2026 B2B Buyer Experience Report (4,607 journeys): pre-contact favorite wins 81.5%, B2B LLM use falls from 94% to 81%, and only 26% use LLMs to find vendors
 
 [[6sense-b2b-buyer-experience-report-2026]] · new [[b2b-buyer-journey-and-ai-search]]; conflict on [[ai-shortlist-effect]]
+
+## 2023-04-13 — Google limits video thumbnails in web results to pages where the video is the main content; Google reports minimal engagement impact for publishers
+
+[[google-video-main-content-change-2023]] · [[video-seo-research-brief-2026-11]] · new [[video-seo]]
+
+## 2023-12-04 — Google limits Video mode to watch pages where one video is the main content; Search Console adds "Video is not the main content of the page"; sites report Video mode click collapses
+
+[[google-video-main-content-change-2023]] · [[video-seo-research-brief-2026-11]] · new [[video-seo]], [[video-seo-checklist]]
+
+## 2026-08-12 — Google video carousel drops sharply: 85% fewer brands with a carousel across 1,200 tracked brand queries; Semrush Sensor shows carousel presence falling from ~30% to under 20% of queries
+
+[[video-seo-research-brief-2026-11]] · new [[video-seo]]
+
+## 2026-11-30 — Claude-generated video SEO research brief synthesizes ~20 sources on Google video indexing, YouTube ranking, video in AI search and B2B video benchmarks
+
+[[video-seo-research-brief-2026-11]] · new [[video-seo]], [[video-seo-checklist]]

@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-06
+updated: 2026-11-30
 ---
 
 # Structured Data (Schema.org) and AI Search
@@ -148,6 +148,12 @@ validity or eligibility and report it as citation.
 
 ## Related
 
+- [[google-video-structured-data]] — Google's VideoObject / Clip /
+  SeekToAction / BroadcastEvent reference (required: `name`,
+  `thumbnailUrl`, `uploadDate`).
+- [[video-seo]] / [[video-seo-checklist]] — VideoObject, video sitemaps,
+  and Clip / SeekToAction key-moments markup. Video features need a
+  watch page where one video is the main content.
 - [[saas-pricing-page-checklist]] — schema model for a SaaS pricing page.
 - [[ai-pricing-visibility-audit]] — when AI answers get your pricing wrong.
 - [[open-graph-protocol]] — OG vs. meta description vs. schema.

@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-11-30
 ---
 
 # AI Citation Landscape
@@ -345,6 +345,14 @@ per-provider share above:
   description hashtags (r = 0.20) — treat descriptions as
   machine-readable metadata (summaries, entities, chapters) rather than
   marketing copy.
+- **Description and transcript are the extracted text (2026-11-30)**:
+  Peec's 30M-source analysis (Mar 2026, via
+  [[video-seo-research-brief-2026-11]], second-hand) documents Google AI
+  Mode answers built from a video's description in some cases and from
+  its auto-generated transcript in others, so an unreviewed
+  auto-transcript is what may get quoted. For the full video picture
+  (Google watch-page rules, YouTube ranking, B2B benchmarks) see
+  [[video-seo]].
 
 ### Reddit community engagement (2026-07-23 addendum)
 
@@ -1558,6 +1566,8 @@ traffic profile.
 
 ## See also
 
+- [[video-seo]] — the hub for video: Google watch-page rules, YouTube
+  ranking, video in AI search, B2B video benchmarks.
 - [[sel-what-is-generative-engine-optimization-geo-2026]] — the source
   for the 40-60% month-to-month citation volatility figure above.
 - [[parametric-memory-vs-grounding]] — the memory-vs-retrieval split

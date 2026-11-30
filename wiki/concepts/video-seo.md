@@ -1,0 +1,201 @@
+---
+type: concept
+tags: [seo, aeo]
+updated: 2026-11-30
+---
+
+# Video SEO
+
+Video SEO is getting video to show up in Google's video features, in
+YouTube search and recommendations, and in AI answers. As of late 2026
+it is mostly a **YouTube structure problem**. YouTube is the main way
+video reaches Google's results and Google's AI surfaces. Cited videos
+win on structure (long-form, chapters, descriptions, transcripts), not
+on views. On-site video earns video features only on dedicated watch
+pages.
+
+Actionable steps: [[video-seo-checklist]].
+
+## 1. On-site video in Google Search
+
+**The watch-page rule.** Google considers a site's video for video
+features only when one video is the **main content** of a watch page
+that is indexed *and* already performing well in Search
+([[google-video-seo-best-practices]]). Google made this change in two
+steps ([[google-video-main-content-change-2023]]):
+
+- **2023-04-13:** thumbnails on the main results page limited to pages
+  where video is the main content. Google reported "minimal impact on
+  overall engagement for publishers."
+- **2023-12-04:** Video mode limited the same way. Google told site
+  owners to expect fewer indexed videos and video impressions, with the
+  new Search Console reason "Video is not the main content of the page."
+  Glenn Gabe then showed four sites whose Video mode clicks collapsed
+  (via [[video-seo-research-brief-2026-11]]).
+
+**What a non-watch page still gets.** A blog post, docs page or product
+page with an embedded video can appear as a text result and as a Google
+Images result with a video badge, but not in video features. The same
+video can live on both a watch page and supporting pages
+([[google-video-seo-best-practices]]). Google frames dedicated watch
+pages as "if it makes sense for your business."
+
+**Technical requirements** ([[google-video-seo-best-practices]],
+[[google-video-structured-data]]):
+
+- The watch page is indexed. Indexing the page doesn't guarantee the
+  video gets indexed.
+- A discoverable embed element (`video`, `embed`, `iframe`, `object`).
+  No URL fragments, no loading on a click, swipe or typing. JS-injected
+  video must appear in the rendered HTML.
+- A valid thumbnail at a stable URL: at least 60x30 px, fetchable by
+  Googlebot and Googlebot Images, and the same URL across all metadata.
+  Expiring CDN URLs can block indexing.
+- Fetchable video bytes (`contentUrl`, not robots-blocked or
+  `noindex`ed) for previews and key moments. Both the page host and the
+  streaming host need crawl capacity.
+- Metadata: VideoObject structured data, a video sitemap or OGP.
+  VideoObject requires `name`, `thumbnailUrl` and `uploadDate`, and
+  Google recommends `contentUrl` (or `embedUrl`), `description` and
+  `duration`. Name, description and thumbnail should be unique per
+  video. See [[structured-data-and-ai-search]] and
+  [[xml-sitemap-optimization-checklist]].
+- Key moments: Google detects segments on its own but prefers ones you
+  set. Use Clip markup (exact segments) or SeekToAction (timestamp URL
+  pattern; needs fetchable files). Both need a video of 30+ seconds and
+  a deep-linkable URL. For YouTube-hosted video, use timestamps in the
+  description. `nosnippet` opts out.
+- A YouTube or Vimeo embed can be indexed both on your page and on the
+  platform page.
+- Markup doesn't guarantee any video feature, and a past `expires` date
+  silently removes the video from video results.
+
+**The classic video SERP is shrinking.** Semrush Sensor shows carousel
+presence falling from just over 30% of queries to under 20%. One
+1,200-brand-query tracker saw an 85% drop in brands with a carousel on
+2026-08-12. YouTube already dominates what's left: in Perficient's 2020
+data, 83% of YouTube videos sat in carousels vs. 21% of non-YouTube
+videos.
+
+## 2. YouTube search and recommendations
+
+YouTube's own help page names three inputs to its search ranking:
+
+| Input | What it covers |
+|---|---|
+| Relevance | Title, tags, description, and the video's spoken content |
+| Engagement | Watch time **for that specific query** |
+| Quality | Channel expertise, authority and trust, especially for informational queries |
+
+Recommendations drive more viewing than search. They optimize for
+predicted viewer satisfaction, not views. Per Goodrow (YouTube VP
+Engineering, 2021), "valued watch time" counts only videos viewers rate
+4–5 stars in surveys, with a model predicting that rating for everyone
+else. Google's RecSys papers (Covington et al. 2016; Zhao et al. 2019)
+rank on expected watch time per impression rather than click
+probability, which penalizes clickbait, and correct for position bias.
+
+In short: **metadata gets a video considered; retention and
+satisfaction decide where it ranks.** Older practitioner correlations
+point the same way: Backlinko 2017 found engagement correlated with
+rank; Adilo found 94% of top-3 videos had transcripts and only 6% used
+exact-match titles. Both are directional only.
+
+Google's video carousel and YouTube's own ranking disagreed on the
+order of the same videos about 64% of the time (Perficient), so each
+surface has to be won separately.
+
+## 3. Video in AI search
+
+Most of the evidence here lives on other pages. In summary:
+
+- **Which engines cite YouTube.** Google AI Overviews and Perplexity
+  rely on it heavily; ChatGPT, Copilot, Gemini and Claude barely do.
+  Figures and the open Gemini discrepancy: [[ai-citation-landscape]]
+  (YouTube sections), [[otterly-youtube-ai-citation-study-2026]],
+  [[xu-measuring-google-ai-overviews-2026]]. For B2B software queries,
+  AIO cited YouTube on 51 of 100 queries vs. 7 where the SERP ranked it
+  ([[derivatex-two-googles-one-query-aio-vs-serp-2026]]).
+- **What gets a video cited.** Long-form (94% of citations vs. 5.7% for
+  Shorts); chapters, which only Google surfaces cite at the timestamp
+  level; longer descriptions (r = 0.31). Views, likes and subscribers
+  show no correlation (r ≈ -0.03). Small channels can win.
+- **The extracted text is the description and the transcript.** Peec
+  documents AI Mode answers built from each
+  ([[video-seo-research-brief-2026-11]]). An unreviewed auto-transcript
+  is what the AI may quote.
+- **ChatGPT's YouTube retrieval may be gated** to the deeper-reasoning
+  tier ([[chatgpt-vertical-retrieval-engines]],
+  [[konitzny-chatgpt-retrieval-leak-engine-list-2026]]; single
+  unverified source).
+- **Brand-level lift is unresolved.** YouTube *mentions* are the
+  strongest correlate of brand AI visibility (~0.737), but publishing
+  your own videos showed no citation lift. The current reading is that
+  being discussed on YouTube by others matters more than uploading. See
+  [[ai-visibility-correlation-factors]].
+
+## 4. B2B video strategy and ROI
+
+The evidence is vendor-grade: every major dataset comes from a company
+that sells video hosting or production, and no independent study of
+B2B video revenue impact turned up ([[video-seo-research-brief-2026-11]]).
+
+| Source | Method | Finding |
+|---|---|---|
+| Wistia 2026 | 900+ survey + 13M videos of telemetry | Software and tech videos do best at 3–30 min. LinkedIn is the top B2B video channel. Under half connect video to CRM. 31–45 min webinar replays get over 2× the engagement of ones under 30 min. |
+| Wyzowl (late 2025) | Survey, 266 respondents | 82% report good ROI, down from 93%. Many judge ROI on views, not revenue. |
+| Vidyard (2022 data) | 1.78M videos | Completion: 66% under 1 min, 50% at 2–10 min, 39% at 10–20 min, 22% over 20 min. |
+| Vidyard (2017) | 250k B2B videos | 84% of views on workdays, 86% on desktop. |
+
+**The strategic gap.** B2B teams ship video mainly to LinkedIn and
+webinars, and neither has a search surface. Completion data favors
+short video, but AI citation favors long-form with chapters. The
+long-form webinars and demos most B2B companies already have are
+under-distributed to search. See [[b2b-buyer-journey-and-ai-search]]
+and [[saas-seo-strategy]].
+
+**For coding-agent discoverability, video is a weak lever.** ChatGPT
+and Claude barely cite YouTube, so text docs stay the main path. See
+[[optimizing-for-coding-agent-recommendations]].
+
+## Conflicting Evidence
+
+No new conflicts from the 2026-11-30 ingest. The open questions on
+video live on other pages:
+
+- **YouTube's share of AIO citations** ranges from 5.49%
+  ([[xu-measuring-google-ai-overviews-2026]]) to 36.6%
+  ([[otterly-youtube-ai-citation-study-2026]]). It's mostly a units
+  difference (share of citations vs. share of responses, different
+  query sets); the direction agrees. Tracked on
+  [[ai-citation-landscape]].
+- **Gemini's YouTube share** (0.2% Otterly vs. ~2% Muck Rack) is
+  unresolved on [[ai-citation-landscape]].
+- **Does publishing video lift brand AI visibility?** A correlation for
+  mentions, no measured lift from publishing. Tracked on
+  [[ai-visibility-correlation-factors]].
+
+## Sources
+
+- [[google-video-seo-best-practices]] — primary source for section 1
+  (Google docs, updated 2025-12-18).
+- [[google-video-structured-data]] — primary source for VideoObject and
+  key-moments markup (updated 2026-09-24).
+- [[google-video-main-content-change-2023]] — Google's April and
+  December 2023 announcements.
+- [[video-seo-research-brief-2026-11]] — secondary synthesis; still the
+  source for the carousel data and sections 2 and 4 until the YouTube
+  docs and B2B studies are ingested directly.
+- [[otterly-youtube-ai-citation-study-2026]]
+- [[ahrefs-ai-brand-visibility-correlations]]
+- [[otterly-ai-keyword-research-2026]]
+- [[xu-measuring-google-ai-overviews-2026]]
+- [[derivatex-two-googles-one-query-aio-vs-serp-2026]]
+
+## See also
+
+- [[video-seo-checklist]] — the playbook for this page
+- [[image-seo-checklist]] — the sibling media-SEO playbook
+- [[geo-content-optimization-tactics]] — YouTube-specific AI citation
+  tactics
+- [[structured-data-and-ai-search]] — VideoObject markup context
