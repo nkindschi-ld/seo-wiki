@@ -73,6 +73,17 @@ scripts in `scripts/` parse these lines).
 - key: maastricht-university | name: Maastricht University Law & Tech Lab | lane: academic | added: 2026-11-09 | evidence: https://arxiv.org/abs/2609.18729
 - key: university-of-texas-at-dallas | name: University of Texas at Dallas (Dokyun Lee et al.) | lane: academic | added: 2026-11-09 | evidence: https://arxiv.org/abs/2609.38946
 - key: indian-institute-of-science | name: Indian Institute of Science, Bangalore (Kriplani, Wang) | lane: academic | added: 2026-11-16 | evidence: https://arxiv.org/abs/2611.04005
+- key: comsats-university-islamabad | name: COMSATS University Islamabad (Abbas, Zia; with Middlesex University) | lane: academic | added: 2026-11-23 | evidence: https://arxiv.org/abs/2611.17161
+- key: university-of-california-los-angeles | name: University of California, Los Angeles (Yuan Tian security group) | lane: academic | added: 2026-11-23 | evidence: https://arxiv.org/abs/2611.26564
+- key: chalmers-university-of-technology | name: Chalmers University of Technology / University of Gothenburg (Muoi Tran group) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.28911
+- key: elementera-ai | name: Elementera AI (Mehri, Mehrbod, Ebadi, Gomrokchi) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.36714
+- key: graphite | name: Graphite (Ethan Smith) | lane: industry | added: 2026-11-30 | evidence: https://graphite.io/research/aeo-tools
+- key: king-abdullah-university-of-science-and-technology | name: KAUST (Marco Canini group, with LUMS) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.30546
+- key: rptu-kaiserslautern-landau | name: RPTU Kaiserslautern-Landau / DFKI (Sebastian Vollmer group) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.30819
+- key: searchpilot | name: SearchPilot | lane: industry | added: 2026-11-30 | evidence: https://www.searchpilot.com/ai-visibility-study
+- key: university-of-new-brunswick | name: University of New Brunswick (Canadian Institute for Cybersecurity, Ghorbani) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.21577
+- key: university-of-victoria | name: University of Victoria (Daniela Damian group) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.29916
+- key: washington-university-in-st-louis | name: Washington University in St. Louis (Olin, Meng Liu) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.37645
 
 ## Caution
 - key: thedigitalbloom | name: The Digital Bloom | added: 2026-08-03 | reason: "reports" are secondary aggregations of other studies, with a provenance red flag (relabeled Profound's 680M figure as its own)
