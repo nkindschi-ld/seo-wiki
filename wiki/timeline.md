@@ -604,6 +604,8 @@ correlational. Backfilled during the 2026-09-04 lint.
 
 ## 2026-06-29 — Google publishes official guidance on optimizing for AI Overviews/AI Mode
 
+_Corrected 2026-12-01: 2026-06-29 was the page's last-updated date. Google's changelog ([[google-search-central-docs-changelog-2026]]) shows the guide was first published 2026-05-15; see that entry. Kept here because it's when the wiki's snapshot was dated._
+
 [[google-ai-optimization-guide]] · updated [[generative-engine-optimization]].
 States SEO fundamentals remain the foundation for AI features and that no
 special AI-only infrastructure (llms.txt, chunking, AI-specific markup) is
@@ -1299,3 +1301,35 @@ enumeration with no call-frequency data, not a measured study.
 ## 2026-11-30 — Claude-generated video SEO research brief synthesizes ~20 sources on Google video indexing, YouTube ranking, video in AI search and B2B video benchmarks
 
 [[video-seo-research-brief-2026-11]] · new [[video-seo]], [[video-seo-checklist]]
+
+## 2026-04-13 — Google adds a "back button hijacking" spam policy under malicious practices
+
+[[google-search-central-docs-changelog-2026]]
+
+## 2026-05-07 — Google stops showing FAQ rich results in Search for all sites (docs removed 2026-06-15)
+
+[[google-search-central-docs-changelog-2026]] · updated [[structured-data-and-ai-search]] (was: limited to government/health sites since 2023-08)
+
+## 2026-05-15 — Google first publishes its guide to optimizing for generative AI features, and clarifies that spam policies apply to AI responses
+
+[[google-search-central-docs-changelog-2026]] · [[google-ai-optimization-guide]] · supersedes the 2026-06-29 date used for this guide
+
+## 2026-05-27 — Google's preferred sources feature starts rolling out to AI Overviews and AI Mode
+
+[[google-search-central-docs-changelog-2026]]
+
+## 2026-06-15 — Google adds an llms.txt note to its AI guide: not used by Google Search, neither helps nor harms
+
+[[google-search-central-docs-changelog-2026]] · updated [[llms-txt]]
+
+## 2026-11-24 — Google adds docs on controlling generative AI use of content, AI attribution and factuality, and a new ranking section
+
+[[google-search-central-docs-changelog-2026]]
+
+## 2026-12-01 — Search Console adds AI-feature clicks and CTR, AI query groups and impression share in Insights, and AI reporting for platform properties and property groups; Google's AI guide gets a measurement section
+
+[[google-ai-optimization-guide-2026-12]] · [[google-search-central-docs-changelog-2026]] · updated [[ai-visibility-measurement-methodology]], [[google-generative-ai-performance-report]] · new [[search-console-ai-visibility-analysis]]
+
+## 2026-12-01 — Google renames preferred sources "favorites" across Search and Discover, and documents the googsrc=ai-uk parameter for UK clicks from AI features
+
+[[google-search-central-docs-changelog-2026]]

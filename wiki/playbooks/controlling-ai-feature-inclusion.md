@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo]
-updated: 2026-11-12
+updated: 2026-12-01
 ---
 
 # Controlling AI Feature Inclusion (Google Search)
@@ -16,6 +16,17 @@ for licensing/legal reasons).
 Per [[google-ai-features-appearance-guide]] (and the earlier
 [[google-succeeding-in-ai-search-2025-05]], which states the same
 guidance), these are the available controls:
+
+**Site-level setting in Search Console (added 2026-12-01).** Per
+[[google-ai-optimization-guide-2026-12]], a site "must be included in
+Search generative AI features in Search Console" to be eligible for AI
+features at all. Google's "control what you share" page lists this
+"Search generative AI control" alongside the directives below
+([[google-search-central-docs-changelog-2026]], 2026-10-21). The wiki
+hasn't ingested Google's page describing how the setting works
+("Control how your content is used for generative AI at Google,"
+2026-11-24), so check it before relying on the setting. If you *want*
+inclusion, confirm the setting hasn't been turned off.
 
 ## Options, from most to least aggressive
 
@@ -62,7 +73,11 @@ Search Console's dedicated **Generative AI Performance Report** tracks
 AI Overviews/AI Mode impressions specifically (by page, country, date,
 device), giving a cleaner before/after read on a control directive's
 effect than filtering the general Performance report. Availability is
-gradual and gated on sufficient AI-feature impressions.
+gradual and gated on sufficient AI-feature impressions. As of
+2026-12-01 it also shows **clicks and CTR**, and the Insights report
+shows AI query groups and impression share, so you can see which topics
+lose AI visibility after a restriction. Method:
+[[search-console-ai-visibility-analysis]].
 
 ## See also
 

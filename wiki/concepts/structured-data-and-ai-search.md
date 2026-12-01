@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 
 # Structured Data (Schema.org) and AI Search
@@ -53,6 +53,11 @@ was scattered across a dozen pages; this is the hub.
      sites since August 2023
      ([[storylane-saas-pricing-page-design-2026]]); FAQ no longer in
      Google's structured-data gallery by 2026-06-15 (checked 2026-11-04).
+     _Confirmed 2026-12-01 by Google's changelog
+     ([[google-search-central-docs-changelog-2026]]): FAQ rich results
+     stopped appearing in Google Search for **all** sites on 2026-05-07,
+     and the documentation was removed on 2026-06-15. "Limited since
+     2023" is now "retired in 2026."_
      `FAQPage` is still a valid Schema.org type: a dropped Google feature
      isn't a withdrawn vocabulary.
    - The Software App rich result requires a rating or review, so a SaaS
@@ -172,5 +177,7 @@ Marshal, Volpini et al., searchVIU, CoreAEX layer test),
 [[otterly-how-to-optimize-content-for-ai-search-2026]],
 [[otterly-ai-keyword-research-2026]], [[ahrefs-llm-optimization]],
 [[google-ai-optimization-guide]],
+[[google-ai-optimization-guide-2026-12]],
+[[google-search-central-docs-changelog-2026]],
 [[google-succeeding-in-ai-search-2025-05]],
 [[siteimprove-open-graph-ai-search-visibility-2026]].

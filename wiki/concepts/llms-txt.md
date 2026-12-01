@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-11-12
+updated: 2026-12-01
 ---
 
 # llms.txt
@@ -149,7 +149,7 @@ Every source that tests or measures this says no.
 
 | Source | Type | Finding |
 |---|---|---|
-| [[google-ai-optimization-guide]] (2026-06) | Official Google guidance | Not needed for and not used by AI Overviews/AI Mode |
+| [[google-ai-optimization-guide]] (2026-06), [[google-ai-optimization-guide-2026-12]] | Official Google guidance | Not needed for and not used by AI Overviews/AI Mode. Since 2026-06-15 the guide adds that keeping one for other systems "will neither harm nor help" Google visibility, because Google Search ignores it |
 | [[otterly-ai-keyword-research-2026]] (2025 experiment) | Vendor experiment | No measurable citation lift |
 | [[evilmartians-which-ai-reads-your-site-2026]] (2026-07) | First-party server logs, 268K agent requests | ~660 fetches in two months, only ~37 from named AI assistants |
 | [[limy-llms-txt-2026-full-guide]] (2026-05) | Vendor bot-traffic dataset, 515M events / 90 days | 408 requests for `/llms.txt` |

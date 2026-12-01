@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-06
+updated: 2026-12-01
 ---
 
 # Generative Engine Optimization (GEO / AEO)
@@ -20,6 +20,15 @@ term coined by the founding academic paper on the topic
 ("Answer Engine Optimization") is the term that stuck in industry usage.
 Pages in this wiki may use either term depending on the source being
 cited.
+
+**Google's position on the terms (2026-12):** "From Google Search's
+perspective, optimizing for generative AI search is optimizing for the
+search experience, and thus still SEO"
+([[google-ai-optimization-guide-2026-12]]). Google points anyone
+weighing AEO/GEO services to its guidance on evaluating third-party SEO
+advice. This applies to Google's AI features. It doesn't settle whether
+standalone LLM chat optimization is a separate discipline (next
+section).
 
 ## GEO (LLM chat optimization) vs. AI Overview optimization — distinct disciplines
 
@@ -273,6 +282,12 @@ Report"** (separate from filtering the general Performance report by
 "Web" search type) purpose-built for AI Overviews/AI Mode impressions,
 sliceable by page, country, date, and device. Rollout is gradual and
 gated on sites having sufficient AI-feature impressions.
+
+**Update 2026-12-01 per [[google-ai-optimization-guide-2026-12]]**: the
+report now has clicks and CTR, and the Insights report adds AI query
+groups and impression share. Sites must also be included in Search
+generative AI features in Search Console to be eligible. See
+[[search-console-ai-visibility-analysis]].
 
 ## Conflicting Evidence
 

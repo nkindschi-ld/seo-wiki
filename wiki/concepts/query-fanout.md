@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-11-12
+updated: 2026-12-01
 ---
 
 # Query Fanout
@@ -78,6 +78,16 @@ list as a sample. And don't create a thin page for every subtopic:
 that's the scaled-content pattern Google demotes
 ([[e-e-a-t-and-page-quality]]). It agrees with the focus-over-completeness
 finding above.
+
+**Google says the same, as policy.** The 2026-12 revision of Google's AI
+guide ([[google-ai-optimization-guide-2026-12]]) names fan-out queries
+directly: creating separate content for every variation of how people
+search, "for example, by focusing on other queries that people have
+asked, or fan-out queries," mainly to manipulate rankings or AI
+responses violates the **scaled content abuse** spam policy. Google
+adds that its systems understand relevance without an exact match
+between query and page. So step 4 means covering subtopics inside
+strong pages, not a page per sub-query.
 
 ## Fanout is invisible in your analytics
 
