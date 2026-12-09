@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-02
+updated: 2026-12-09
 ---
 
 Why / when to use this: use it when your subject has jargon your
@@ -67,8 +67,12 @@ Concept, rationale, and the open structure conflict are in
 ## 5. Markup and accessibility
 
 - [ ] `DefinedTerm` per term and `DefinedTermSet`/`ItemList` for the
-      collection.
-- [ ] Don't rely on FAQ rich results (restricted since Aug 2023).
+      collection. No carousel rich result: Google's `ItemList` carousels
+      cover only courses, movies, recipes and restaurants
+      ([[google-carousel-structured-data]]).
+- [ ] Don't rely on FAQ rich results (restricted since Aug 2023;
+      _retired for all sites 2026-05-07, see
+      [[structured-data-and-ai-search]]_).
 - [ ] Make it mobile-friendly, screen-reader and keyboard navigable,
       and use semantic headings per term.
 

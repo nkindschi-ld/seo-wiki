@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-04
+updated: 2026-12-09
 ---
 
 # SaaS Pricing Page Checklist
@@ -120,7 +120,17 @@ Type choice ([[coreaex-saas-pricing-schema-2026]]):
   payment cadence. It and `billingStart`/`priceType` are "new" in
   Schema.org v30.0, and Google doesn't document consuming them.
 - **Enterprise / custom tier: an Offer with no `price`**, and the
-  custom terms in `description`. Never a placeholder 0.
+  custom terms in `description`. Never a placeholder 0. _Google's
+  `Product` features require `price` in an `Offer`
+  ([[google-product-snippet-structured-data]]), so this Offer is a
+  schema.org comprehension aid, never a rich-result input._
+- **Google's product features don't fit a pricing page.** Merchant
+  listings need a page where the product is bought, and product
+  snippets need one product per page with a rating, review or priced
+  offer ([[google-product-structured-data-intro]],
+  [[google-merchant-listing-structured-data]]). `Product` + `Review`
+  with pros and cons fits an editorial comparison or review page
+  instead, and only for honest reviews of the product shown.
 - **Software App rich result needs `aggregateRating` or `review`.** If
   your ratings live on G2 and not on the page, you aren't eligible.
   Accept it; don't mark up third-party ratings you don't display or
@@ -129,6 +139,10 @@ Type choice ([[coreaex-saas-pricing-schema-2026]]):
   rich result for SaaS sites (Google, 2023). Update it whenever billing,
   cancellation or unit answers change.
 - `BreadcrumbList` and a page-specific `WebPage` are low-risk additions.
+  Breadcrumb rich results show on desktop only since 2025-01-22
+  ([[google-breadcrumb-structured-data]]).
+- Full Google rule set and SaaS type table:
+  [[structured-data-implementation-checklist]].
 
 Minimal pattern (illustrative):
 

@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-09
 ---
 
 # Technical SEO Audit Checklist
@@ -118,7 +118,10 @@ audit workflow). Quick-reference for this audit:
 - [ ] Pyramid site structure, every important page within ~3 clicks
       of the homepage (Semrush's checklist allows 3-4; see
       [[link-and-anchor-text-best-practices]]).
-- [ ] Breadcrumbs present and accurate.
+- [ ] Breadcrumbs present and accurate. (Breadcrumb rich results show
+      on desktop only since 2025-01-22,
+      [[google-breadcrumb-structured-data]]; the links still matter on
+      mobile.)
 - [ ] No orphan pages (zero inbound internal links).
 - [ ] Descriptive anchor text, not "click here"/"read more."
 
@@ -137,7 +140,13 @@ audit workflow). Quick-reference for this audit:
   CTR and user experience via rich snippets, cards, and other enhanced
   SERP features. Common types: Organization, Product, Article, Event,
   Recipe, Review, FAQPage. Tools: a schema generator, Google's Rich
-  Results Test, Schema.org documentation.
+  Results Test, Schema.org documentation. _Updated 2026-12-09: FAQPage
+  no longer earns a rich result, and Event needs a physical event. For
+  Google's full rule set and which types earn a feature on a SaaS site,
+  see [[structured-data-implementation-checklist]]. Server-render
+  JSON-LD: Google reads JS-injected markup
+  ([[google-structured-data-javascript]]), but the non-rendering AI
+  crawlers below won't see it._
 - **Structured data must match visible content**, per
   [[google-succeeding-in-ai-search-2025-05]] — everything in the markup
   must also be visible on the page itself; validate markup rather than

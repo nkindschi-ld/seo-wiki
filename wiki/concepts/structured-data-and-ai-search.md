@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-01
+updated: 2026-12-09
 ---
 
 # Structured Data (Schema.org) and AI Search
@@ -64,9 +64,26 @@ was scattered across a dozen pages; this is the hub.
      page without ratings isn't eligible.
    - Search Console rich-result reports show detection and validity,
      not whether the result was ever shown.
+   - More retirements and limits from Google's docs (ingested
+     2026-12-09): breadcrumbs show on **desktop only** since 2025-01-22
+     ([[google-breadcrumb-structured-data]]); `ClaimReview` fact checks
+     are being phased out of Search, announced 2025-06-12 with book
+     actions, course info, estimated salary, learning video, special
+     announcement and vehicle listing (book actions later kept)
+     ([[google-factcheck-structured-data]],
+     [[google-search-central-docs-changelog-2026]]); host carousels work
+     only for courses, movies, recipes and restaurants
+     ([[google-carousel-structured-data]]); the event experience needs a
+     physical, publicly bookable event, so webinars don't qualify
+     ([[google-event-structured-data]]).
+   - A structured-data manual action removes rich-result eligibility but
+     "doesn't affect how the page ranks"
+     ([[google-structured-data-policies]]).
 6. **What schema is still good for:** rich results where eligible; entity
    identity (`Organization` + `sameAs`, see [[brand-entity-seo-strategy]]
-   and [[entity-based-seo-implementation]]); keeping a machine-readable
+   and [[entity-based-seo-implementation]]; Google places it on the home
+   or About page, not every page,
+   [[google-organization-structured-data]]); keeping a machine-readable
    copy of facts that matches the page. Classic organic ranking
    correlation is weak ([[traditional-seo-ranking-factors]]).
 
@@ -89,7 +106,16 @@ validity or eligibility and report it as citation.
 
 ## Implementation rules the sources agree on
 
-- Markup must match visible content (Google; every source here).
+- Markup must match visible content (Google; every source here). The
+  primary source is [[google-structured-data-policies]]; Google's intro
+  puts it as "don't add structured data about information that is not
+  visible to the user, even if the information is accurate"
+  ([[google-intro-structured-data]]).
+- Put markup on the page it describes; give duplicate pages the same
+  markup as the canonical; link related items on a page with `@id`
+  ([[google-structured-data-policies]]).
+- Prefer fewer complete, accurate recommended properties over every
+  property badly filled ([[google-intro-structured-data]]).
 - Generate visible facts and markup from **one source of truth** (a
   pricing model, a CMS field), so they can't drift. Stale markup is
   "confidently wrong at scale" ([[coreaex-saas-pricing-schema-2026]]).
@@ -101,7 +127,13 @@ validity or eligibility and report it as citation.
   things separately: parses; meets feature requirements; rendered page
   contains it; matches what readers see.
 - JS-injected markup is processed by Google Search, but Google warns it
-  can make Shopping crawls of fast-changing price data less reliable.
+  can make Shopping crawls of fast-changing price data less reliable
+  ([[google-structured-data-javascript]]). Most AI crawlers (ChatGPT,
+  Claude) don't execute JavaScript ([[technical-seo-audit-checklist]]),
+  so markup injected client-side is likely invisible to them. That's a
+  wiki synthesis; Google's doc covers only Google. Server-render it.
+- Which types earn a Google feature on a SaaS site, and the full
+  Google rule set: [[structured-data-implementation-checklist]].
 - Type modelling for SaaS: see [[saas-pricing-page-checklist]].
 
 ## Conflicting Evidence
@@ -159,6 +191,8 @@ validity or eligibility and report it as citation.
 - [[video-seo]] / [[video-seo-checklist]] — VideoObject, video sitemaps,
   and Clip / SeekToAction key-moments markup. Video features need a
   watch page where one video is the main content.
+- [[structured-data-implementation-checklist]] — Google's rules as a
+  checklist, plus which types earn a feature on a SaaS site.
 - [[saas-pricing-page-checklist]] — schema model for a SaaS pricing page.
 - [[ai-pricing-visibility-audit]] — when AI answers get your pricing wrong.
 - [[open-graph-protocol]] — OG vs. meta description vs. schema.
@@ -181,3 +215,11 @@ Marshal, Volpini et al., searchVIU, CoreAEX layer test),
 [[google-search-central-docs-changelog-2026]],
 [[google-succeeding-in-ai-search-2025-05]],
 [[siteimprove-open-graph-ai-search-visibility-2026]].
+Google's structured-data docs (ingested 2026-12-09):
+[[google-intro-structured-data]], [[google-structured-data-policies]],
+[[google-structured-data-javascript]],
+[[google-organization-structured-data]],
+[[google-article-structured-data]],
+[[google-breadcrumb-structured-data]],
+[[google-carousel-structured-data]], [[google-event-structured-data]],
+[[google-factcheck-structured-data]].

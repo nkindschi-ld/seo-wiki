@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-09
 ---
 
 A glossary is a set of definitions for the terms of a site's subject
@@ -64,7 +64,13 @@ All four sources agree on these mechanisms:
    for the collection ([[linkedin-wenstein-strategic-glossary-pages]]).
    Do not expect FAQ rich results: Google restricted them to
    authoritative government/health sites in August 2023 (general
-   knowledge, not from these sources).
+   knowledge, not from these sources). _Superseded 2026-12-09: FAQ rich
+   results stopped for all sites on 2026-05-07
+   ([[structured-data-and-ai-search]])._ Don't expect a carousel from
+   the `ItemList` either: Google's host carousels support only courses,
+   movies, recipes and restaurants
+   ([[google-carousel-structured-data]]), so the markup describes the
+   page but earns no rich result.
 5. **Maintenance.** Review quarterly, add emerging terms, and fix
    broken links ([[airfleet-why-websites-need-glossaries]]).
 

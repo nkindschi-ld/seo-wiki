@@ -1333,3 +1333,11 @@ enumeration with no call-frequency data, not a measured study.
 ## 2026-12-01 — Google renames preferred sources "favorites" across Search and Discover, and documents the googsrc=ai-uk parameter for UK clicks from AI features
 
 [[google-search-central-docs-changelog-2026]]
+
+## 2025-01-22 — Google makes breadcrumb rich results desktop-only, citing truncation on small screens
+
+[[google-breadcrumb-structured-data]] · [[google-search-central-docs-changelog-2026]] · updated [[structured-data-and-ai-search]], [[technical-seo-audit-checklist]]
+
+## 2025-06-12 — Google announces it is phasing out several structured-data features (ClaimReview, book actions, course info, estimated salary, learning video, special announcement, vehicle listing) to simplify results; book actions was later kept
+
+[[google-factcheck-structured-data]] · [[google-search-central-docs-changelog-2026]] · updated [[structured-data-and-ai-search]]
