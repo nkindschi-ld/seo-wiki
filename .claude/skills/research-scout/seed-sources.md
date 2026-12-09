@@ -84,6 +84,12 @@ scripts in `scripts/` parse these lines).
 - key: university-of-new-brunswick | name: University of New Brunswick (Canadian Institute for Cybersecurity, Ghorbani) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.21577
 - key: university-of-victoria | name: University of Victoria (Daniela Damian group) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.29916
 - key: washington-university-in-st-louis | name: Washington University in St. Louis (Olin, Meng Liu) | lane: academic | added: 2026-11-30 | evidence: https://arxiv.org/abs/2611.37645
+- key: carnegie-mellon-university | name: Carnegie Mellon University (Beibei Li group, with UC Santa Cruz) | lane: academic | added: 2026-12-07 | evidence: https://arxiv.org/abs/2612.00972
+- key: mohamed-bin-zayed-university-of-artificial-intelligence | name: Mohamed bin Zayed University of Artificial Intelligence (Fakhri Karray group) | lane: academic | added: 2026-12-07 | evidence: https://arxiv.org/abs/2611.38549
+- key: pontifical-catholic-university-of-sao-paulo | name: Pontifical Catholic University of São Paulo (TIDD, Diogo Cortiz) | lane: academic | added: 2026-12-07 | evidence: https://arxiv.org/abs/2612.03698
+- key: prerender | name: Prerender.io (Jens d'Hondt) | lane: academic | added: 2026-12-07 | evidence: https://arxiv.org/abs/2612.02670
+- key: siege-media | name: Siege Media | lane: practitioner | added: 2026-12-07 | evidence: https://www.siegemedia.com/research/google-ai-ctr
+- key: weizenbaum-institute | name: Weizenbaum Institute / TU Berlin (Hartmann, Asghari, Berendt) | lane: academic | added: 2026-12-07 | evidence: https://arxiv.org/abs/2612.05667
 
 ## Caution
 - key: thedigitalbloom | name: The Digital Bloom | added: 2026-08-03 | reason: "reports" are secondary aggregations of other studies, with a provenance red flag (relabeled Profound's 680M figure as its own)
