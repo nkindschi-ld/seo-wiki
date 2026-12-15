@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 
 # AI Visibility Measurement Methodology
@@ -51,6 +51,26 @@ Adjust this baseline by intent level when possible — high-intent queries (e.g.
 [[wholewhale-ai-brand-footprint-measurement]] reports that "early adopters report conversion rates up to 3x higher than traditional search traffic" from AI referrals. This isn't a direct measurement tool, but a qualitative finding suggesting AI-referred traffic may have outsized downstream value — useful for prioritization but not a substitute for direct measurement.
 
 **Note**: Now directionally corroborated, though not on the same metric. Per [[aio-ctr-impact]], [[semrush-optimize-for-agentic-web]] reports the average AI search visitor is worth 4.4x a traditional organic visitor in *conversion value* (cited second-hand there), and [[similarweb-downstream-impact-of-ai-visibility-2026]] measures AI-influenced visitors engaging roughly 2x harder (12.0 vs. 6.5 pages, 11.8 vs. 5.6 minutes per session). Neither measures conversion *rate*, so the specific "up to 3x" figure is still source-attributed rather than confirmed. _Corrected 2026-11-12: previously said the claim lacked any third-party corroboration in the wiki._
+
+## Search Console AI clicks: first multi-site benchmark (2026-12-14)
+
+Google added clicks and CTR to Search Console's Generative AI report on
+2026-12-01 ([[google-generative-ai-performance-report]]). The first
+cross-site read, [[siege-google-ai-ctr-143-sites-2026]] (143 sites), is
+a usable baseline: median AI CTR was 1.07% vs. 1.46% for regular
+results, AI features gave 13.6% of median-site Google clicks, and
+B2B SaaS had the weakest AI-to-regular ratio (0.51x). Two cautions for
+anyone reading their own report:
+
+- Segment by page type. Homepages drag the site-wide AI CTR down, while
+  blog and guide pages often beat their regular CTR.
+- Exclude or flag Nov 9–11, 2026, when Google confirmed a logging error
+  that undercounted AI impressions.
+
+Siege also measured AI-referred visitors converting at 1.96x Google
+organic (6.85 vs. 4.37 key events per 100 sessions, 50 sites). That's
+the first conversion-*rate* figure in the wiki next to the "up to 3x"
+claim above, and it lands lower.
 
 ## Tool Landscape
 
@@ -128,3 +148,4 @@ Understanding *why* to measure AI visibility:
 - [[search-console-ai-visibility-analysis]] — how to use Google's AI reporting (clicks/CTR, AI query groups, impression share, platform properties) to decide what to fix or write next
 - [[bing-ai-performance-report]] — Bing's own native citation-tracking tool for Copilot/Bing AI summaries, including the Intents/Topics/Citation Share/Compare preview capabilities
 - [[ai-answer-volatility]] — how much AI answers churn run to run and day to day; why presence over a ~2-week window beats single-run snapshots
+- [[siege-google-ai-ctr-143-sites-2026]] — first multi-site benchmark of Search Console AI clicks.

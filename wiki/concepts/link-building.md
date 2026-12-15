@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo]
-updated: 2026-11-06
+updated: 2026-12-14
 ---
 
 # Link Building
@@ -94,6 +94,33 @@ Per [[ahrefs-link-building]], not all links are worth the same:
   tension came up directly in viewer discussion of
   [[crawling-mondays-link-building-outreach-2020]].
 
+## Which content earns links on its own (2026-12-14)
+
+[[zyppy-backlinks-535-site-study-2026]] grouped about 4,000 top
+link-earning URLs from 535 sites with healthy Google traffic (Ahrefs
+data) by content type. Average linking root domains per URL:
+
+| Content type | Avg. linking root domains |
+|---|---|
+| Data tracking | 1,491 |
+| Tools and calculators | 1,466 |
+| Glossary and reference | 991 |
+| News, reporting, interviews | 724 |
+| Local service and transaction | 691 |
+| Reviews, rankings, comparisons | 599 |
+| Directories, libraries, collections | 459 |
+| Downloadable assets | 204 |
+| Commercial product and category | 91 |
+| How-to, recipes, explainers | 83 |
+| Generic articles and guides | 28 |
+
+Shared traits of link-earning pages: original data, task completion,
+evidence, specificity, and years of maintenance. Natural links still
+need the page to rank, and outreach for the first few links helps.
+Observational, with rigor 3/5: no collection period, and manipulated
+links were discounted by judgment. It agrees with the "linkable asset"
+advice above.
+
 ## Conflicting Evidence
 
 - **Claim**: third-party authority metrics (DR/DA and similar) are a
@@ -147,3 +174,4 @@ Per [[ahrefs-link-building]], not all links are worth the same:
   backlinks' measured place among classic ranking signals.
 - [[ahrefs-anchor-text-2020]] — why anchor-text engineering doesn't work
   and risks penalty.
+- [[zyppy-backlinks-535-site-study-2026]] — linking root domains by content type, 535 sites.

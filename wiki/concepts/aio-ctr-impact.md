@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 # AIO Impact on Google CTR
@@ -369,6 +369,46 @@ Directionally this corroborates the query-format data from
 trending-query corpus that is 51.4% Sports. The ordering — questions
 ≫ non-questions, long ≫ short — replicates across both.
 
+## Search Console's AI click data: AI surfaces vs. regular results (2026-12-14)
+
+On 2026-12-01 Google added clicks and CTR to Search Console's
+Generative AI report (see [[google-generative-ai-performance-report]]).
+[[siege-google-ai-ctr-143-sites-2026]] pulled it for 143 client and
+partner sites, comparing June–August with September–November 2026
+(per-site medians). This measures a different thing from the citation
+premium above: AI-surface CTR against regular web CTR, not cited
+against uncited.
+
+- **AI links get clicked somewhat less overall.** Median site AI CTR was
+  1.07% vs. 1.46% for regular results (median per-site ratio 0.83x).
+  AI CTR was higher at 43% of sites.
+- **The gap is mostly homepages.** Homepages carry brand-search CTR in
+  regular results, and SaaS homepages got 0.06x the regular CTR in AI.
+  On the same pages, blog and guide AI CTR was about 1.4x regular.
+- **But blog and comparison pages have the lowest absolute AI CTR**
+  (0.86% and 0.54%) while taking 61% of AI impressions. Navigational
+  pages reach 2.53%.
+- **B2B SaaS is the weakest industry**: an AI-to-regular ratio of 0.51x
+  across 49 sites, with blog and guide AI CTR at 0.63% (1.24x regular).
+- **AI held while the web shrank.** From summer to fall, median AI
+  clicks rose about 1% while regular web clicks fell 14%. AI features
+  gave 13.6% of median-site Google clicks. Year over year, median Google
+  clicks fell 28%, and only about 21% of sites grew.
+- **AI-referred visitors converted at 1.96x Google organic** (6.85 vs.
+  4.37 key events per 100 sessions, 50-site GA4 subset). This agrees in
+  direction with the 4.4x conversion-value figure above, at a lower
+  multiple and a different metric.
+- **Data caveat:** Google confirmed a logging error that undercounted
+  Generative AI report impressions Nov 9–11, 2026. Siege's spot check
+  found median impressions about 5% low on those days, so fall AI CTR
+  "may be slightly overstated".
+
+The organic side agrees. [[ipullrank-gsc-ranking-data-2026]] (166
+brands, GSC, March 2025 to mid-July 2026) finds position-1 unbranded
+CTR fell from about 7% to about 5% in 2026, while positions 4 and below
+barely changed. The CTR loss sits at the top of the page, where AI
+answers and other SERP features sit.
+
 ## Supply side: who is paying for AIO content, and who keeps the ads
 
 The publisher-side ad findings from
@@ -460,6 +500,10 @@ floors, not predictions.
 
 - [[singlegrain-google-ai-overviews-ultimate-guide-2025]] — the source
   of both conflicts above.
+- [[siege-google-ai-ctr-143-sites-2026]] — first multi-site read of
+  Search Console's AI click data (2026-12-03).
+- [[ipullrank-gsc-ranking-data-2026]] — CTR by position from 166 brands'
+  Search Console data.
 - [[generative-engine-optimization]] — the content tactics this page
   provides economic justification for.
 - [[ai-citation-landscape]] — what actually gets cited, complementing

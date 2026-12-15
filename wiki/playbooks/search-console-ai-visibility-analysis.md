@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 
 # Analyzing AI Visibility in Google Search Console
@@ -30,6 +30,23 @@ Google suggests the steps; no independent study tests them yet.
 **Don't compare across engines.** Google's impression share is the share
 of AI *responses* that link to you. Bing's Citation Share is your share of
 all *citations* for a grounding query. The two measure different things.
+
+**Benchmarks to compare against (2026-12-14).** The first multi-site
+read of the AI click data ([[siege-google-ai-ctr-143-sites-2026]], 143
+sites, Sep–Nov 2026) gives medians to sanity-check your own report:
+
+| Metric | Median (143 sites) |
+|---|---|
+| AI CTR vs. regular web CTR | 1.07% vs. 1.46% (0.83x) |
+| AI share of Google clicks | 13.6% |
+| B2B SaaS AI-to-regular CTR ratio | 0.51x (49 sites, weakest of 7 industries) |
+| Blog and guide AI CTR, B2B SaaS | 0.63% (1.24x regular) |
+| AI-referred conversion rate vs. Google organic | 1.96x (50-site GA4 subset) |
+
+Compare page type to page type. Homepages drag the site-wide AI CTR
+down (SaaS homepages got 0.06x their regular CTR), while blog and guide
+pages often beat theirs. Flag Nov 9–11, 2026: Google confirmed a
+logging error that undercounted AI impressions on those days.
 
 ## Steps
 
@@ -84,3 +101,5 @@ ingested yet, so check Google's current docs before building on them.
 - [[generative-engine-optimization]] — what you're measuring the
   results of.
 - [[seo-reporting]] — where these numbers go.
+- [[siege-google-ai-ctr-143-sites-2026]] — 143-site benchmark for
+  the AI click and CTR data.

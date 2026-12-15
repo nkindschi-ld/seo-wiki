@@ -1341,3 +1341,27 @@ enumeration with no call-frequency data, not a measured study.
 ## 2025-06-12 — Google announces it is phasing out several structured-data features (ClaimReview, book actions, course info, estimated salary, learning video, special announcement, vehicle listing) to simplify results; book actions was later kept
 
 [[google-factcheck-structured-data]] · [[google-search-central-docs-changelog-2026]] · updated [[structured-data-and-ai-search]]
+
+## 2026-11-12 — Mintlify: Claude Code, ChatGPT/Codex and Claude make 88% of agent reads on developer docs; docs-MCP searches tripled since August
+
+[[mintlify-who-reads-developer-docs-2026]] · updated [[docs-over-mcp]]
+
+## 2026-11-12 — iPullRank: position-1 unbranded CTR fell from ~7% to ~5% in 2026 across 166 brands' Search Console data
+
+[[ipullrank-gsc-ranking-data-2026]] · updated [[traditional-seo-ranking-factors]], [[aio-ctr-impact]]
+
+## 2026-11-19 — GEOHunter: first in-the-wild map of a paid GEO network; 4.5–20% of pages cited by nine engines trace to one vendor
+
+[[geohunter-paid-geo-network-2026]] · new [[paid-geo-networks]]
+
+## 2026-11-23 — Semrush: UGC citations up 52% on Google's AI products and down 44% on ChatGPT, Jan–Aug 2026
+
+[[semrush-ai-citations-social-ugc-2026]] · updated [[ai-citation-landscape]]
+
+## 2026-11-23 — KAUST: OpenAI and xAI search fetchers don't request robots.txt; no AI search fetcher reads JSON-LD or JS-only text (data Sep 15 – Nov 10)
+
+[[kaust-ai-search-agents-fetch-behavior-2026]] · updated [[robots-txt-strategy]], [[llms-txt]]
+
+## 2026-12-03 — Siege Media: first 143-site benchmark of Search Console AI clicks (median AI CTR 1.07% vs. 1.46% regular)
+
+[[siege-google-ai-ctr-143-sites-2026]] · updated [[aio-ctr-impact]]

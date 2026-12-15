@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-11-06
+updated: 2026-12-14
 ---
 
 # Listicles in AI Search
@@ -158,6 +158,39 @@ citation converts to an actual *recommendation* — plus organic-
 visibility-level countermeasures that a citation-rate metric wouldn't
 capture. Both can be true simultaneously over the same window.
 
+## What the most-cited pages share (2026-12-14)
+
+[[otterly-top-1-percent-cited-pages-2026]] compared the top 1% of URLs
+by citations (460 URLs earning 44.3% of 685,062 citations) with 6,387
+pages cited on only one day. The data covers 320 US prompts in the AI
+search monitoring category, 7 engines, 2026-07-13 to 08-11.
+
+- **Listicles made up 67.6% of top pages**, and top listicles were
+  longer (median 5,030 vs. 3,749 words).
+- **Titles and headings matched the prompt**: 58.0% keyword overlap in
+  titles for top pages vs. 38.4%.
+- **Page-level links mattered, domain rank didn't.** 77.3% of top pages
+  had at least one referring domain vs. 48.7% (37.2% vs. 13.9% for 10
+  or more), but median domain rank barely differed (45 vs. 43).
+- **Technical SEO didn't separate them.** No characteristic (meta
+  description, canonical, schema) differed by more than 3.2 points.
+
+This is correlational, one topic, one market, from a vendor whose own
+pages are in the set (excluding them moved no result by more than 1.9
+points).
+
+## Paid listicle networks (2026-12-14)
+
+The listicle shape is also what paid GEO vendors manufacture. GEOHunter
+mapped one Chinese vendor's network: placements shifted toward
+listicles (16% to 57% of placements, 2024 to 2025), and 2026 listicle
+titles used top-N framing 63% of the time, a year stamp 51% and the
+query keyword 50%. 86% of cited pages attributed to the network had a
+listicle title, against 49% of other cited pages. Engines didn't filter
+them out ([[geohunter-paid-geo-network-2026]]; see
+[[paid-geo-networks]]). It supports the fan-out mechanism above: these
+titles are built to match what engines search for.
+
 ## Practical synthesis
 
 1. **Third-party listicles are the validated lever**: identify the
@@ -190,3 +223,5 @@ capture. Both can be true simultaneously over the same window.
   conflict the SEJ authority-moderation finding feeds into.
 - [[e-e-a-t-and-page-quality]] — the trust/disclosure framework
   self-promotional content runs afoul of.
+- [[otterly-top-1-percent-cited-pages-2026]] — top-1% cited pages vs. once-cited pages.
+- [[geohunter-paid-geo-network-2026]] / [[paid-geo-networks]] — coordinated paid listicles in the wild.

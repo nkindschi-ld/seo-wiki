@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 # Robots.txt Strategy: What It Is, What It Isn't
@@ -289,6 +289,48 @@ AI crawlers"):
   disallowed content, and it isn't reliably auditable from server logs
   alone when the assistant uses a generic user-agent.
 
+### Second measurement: the search-API fetchers (KAUST, 2026-12-14)
+
+[[kaust-ai-search-agents-fetch-behavior-2026]] tested the search APIs
+of OpenAI, xAI, Anthropic and Google (Sep–Nov 2026) on origins the
+authors controlled, plus 10 consumer apps. Its robots.txt result is
+weaker than the study above: both origins served an allow-all file, so
+"doesn't honor" means "never requested robots.txt", not "accessed a
+disallowed page". It agrees with the study above vendor by vendor and
+adds OpenAI:
+
+- **Anthropic (Claude-User)** requested robots.txt before 99.9% of page
+  requests. It caches the file for about 60–70 minutes, so a new rule
+  can take about an hour to apply.
+- **OpenAI (ChatGPT-User)** never requested robots.txt, consistent with
+  OpenAI's own note that robots.txt rules may not apply to
+  user-initiated fetches ([[openai-publishers-developers-faq]]).
+- **xAI** sent no attributable robots.txt request. It uses browser
+  user-agents from 7,774 IPs across 1,000+ networks, with only 38 of
+  100 sampled requests from hosting providers, so neither robots.txt
+  nor IP blocking can target it.
+- **Consumer apps:** Mistral read robots.txt first; the DeepSeek, Qwen,
+  Gemini and Grok apps did not. Perplexity and Copilot fetched nothing
+  in the test.
+- **None of the API fetchers acted on `Retry-After`.** On a 500 error,
+  OpenAI retried 3–8 times, Anthropic once, and xAI sent 5–7 parallel
+  requests. xAI also kept requesting 403 and 404 pages (4–14 requests).
+
+**Open tension, not yet ingested.** A honeypot audit from the Weizenbaum
+Institute and TU Berlin (arXiv 2612.05667, in the 2026-12-07 research
+digest) found robots.txt-blocked content almost never reached the
+answers of OpenAI, Gemini, Perplexity or Anthropic (0.0–1.4% under
+restriction). Grok was the exception (49.8%). That doesn't contradict
+"ChatGPT-User never requests robots.txt": a search index built by
+OAI-SearchBot can honor the file even if the live fetcher doesn't
+check it. Ingest it to settle what blocking actually does at the answer
+level.
+
+Practical implication, unchanged: robots.txt governs the training and
+search crawlers that identify themselves. It doesn't reliably govern
+user-triggered fetchers. To keep content away from those, put it
+behind authentication.
+
 ## The cost of blocking AI agents
 
 Per [[ora-ax-is-the-new-aeo-2026]] (37,927 agent runs, 1,056 sites):
@@ -331,6 +373,8 @@ protection rules aren't 403ing agent fetches unintentionally. See
 
 - [[ai-assistants-robots-txt-compliance-2026]] — the per-assistant
   compliance data and attribution/access findings above.
+- [[kaust-ai-search-agents-fetch-behavior-2026]] — the second,
+  API-fetcher measurement (robots.txt requests, retries, caching).
 - [[llms-txt]] — the often-confused sibling file: `llms.txt` suggests what's worth fetching, robots.txt controls access; it's not a substitute
 - [[robots-txt-audit-checklist]] — Operational audit checklist with syntax rules, dangerous mistakes, GSC monitoring
 - [[technical-seo-audit-checklist]] — Broader crawl/index/serve audit; robots.txt is one section

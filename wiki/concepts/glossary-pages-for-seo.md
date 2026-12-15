@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 A glossary is a set of definitions for the terms of a site's subject
@@ -41,8 +41,14 @@ All four sources agree on these mechanisms:
   one**. The AI-citation claim is asserted, not measured, but it agrees
   with the definition/Know-Simple structuring advice in
   [[geo-content-optimization-tactics]].
-- **Engagement and links.** Lower bounce rate and earned backlinks are
-  claimed but unmeasured.
+- **Engagement and links.** Lower bounce rate is claimed but
+  unmeasured. Links now have a first measured figure: glossary and
+  reference pages averaged 991 linking root domains per URL across 535
+  sites, the third-highest of 11 content types
+  ([[zyppy-backlinks-535-site-study-2026]]). The same study warns that
+  glossaries risk becoming commodity content, and its glossary examples
+  earned 353–580, well below that average. The average likely reflects
+  large, long-maintained reference sites, not a typical SaaS glossary.
 - **Non-SEO value** ([[goodspeed-seo-glossary-visibility]]). Support
   deflection (customers self-serve definitions), consistent internal
   terminology, and brand credibility. Useful when making the business
@@ -137,3 +143,4 @@ cannibalization ([[keyword-mapping-and-cannibalization]]).
 - [[topic-cluster-strategy]] · [[content-marketing-strategy]] ·
   [[keyword-research]]
 - [[structured-data-and-ai-search]] — the FAQ rich-result restriction and why schema shows no measured AI-citation lift, so DefinedTerm is for clarity, not citations
+- [[zyppy-backlinks-535-site-study-2026]] — first measured link figure for glossary and reference pages.

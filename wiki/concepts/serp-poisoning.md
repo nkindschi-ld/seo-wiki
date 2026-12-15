@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-10-14
+updated: 2026-12-14
 ---
 
 # SERP Poisoning
@@ -112,6 +112,15 @@ It's an open question, not a finding.
 - What separates the low-poisoning and high-poisoning collection routes?
 - Does Google-sourced grounding in AI engines show the same shift?
 
+## Related: paid GEO networks (2026-12-14)
+
+SERP poisoning degrades the results Google serves. A separate supply-side
+problem is paid GEO: vendors plant promotional articles on UGC platforms
+that AI engines retrieve from. GEOHunter traced 4.5% (strict) to 20%
+(broad) of the pages nine engines cited to one such network. See
+[[paid-geo-networks]]. It doesn't test the open question above about
+Google-sourced grounding.
+
 ## See also
 
 - [[nozzle-poisoned-google-serps-2026]] — the source study.
@@ -122,3 +131,4 @@ It's an open question, not a finding.
 - [[google-algorithm-update-history]] — real ranking volatility, to tell
   apart from this.
 - [[how-google-search-works]] — the baseline pipeline being bypassed.
+- [[paid-geo-networks]] — coordinated paid placements that AI engines retrieve and cite.

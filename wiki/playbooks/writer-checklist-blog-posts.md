@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 # Writer's SEO Checklist: Blog Posts
@@ -58,7 +58,24 @@ proof, and make it easy to lift out.
   web team can add FAQ schema that mirrors the visible questions, but
   don't count on it for a boost: its separate effect on AI citations is
   unproven, and Google no longer shows FAQ rich results for most sites.
-  See [[structured-data-and-ai-search]].)*
+  See [[structured-data-and-ai-search]].)* Keep it short. A long
+  bolted-on FAQ lost every round to buying-guide content in a
+  Gemini-judged test ([[dejan-gemini-blind-ranked-page-edits-2026]];
+  weak evidence, see Conflicting Evidence on
+  [[structured-data-and-ai-search]]).
+- **On commercial posts, add decision content before an FAQ**: who it's
+  for, pros and cons, and how to choose. *Why: those edit types won 31
+  of 32 rounds in a blind-ranked Gemini test, and they match the
+  comparison-grid format AI shortlists are built from
+  ([[dejan-gemini-blind-ranked-page-edits-2026]],
+  [[ai-shortlist-effect]]).*
+- **Put your single best answer near the top of the post.** *Why: in a
+  leaked ChatGPT retrieval log, 92% of the passages it selected started
+  in the first 10% of the page ([[peec-ai-chatgpt-leak-citations-2026]],
+  [[chunkability]]).*
+- **Never put a future date on a post.** *Why: future-dated pages were
+  cited 0% of the time in ChatGPT replays, and a "2 years ago" date cut
+  citations to 22% ([[peec-ai-chatgpt-leak-citations-2026]]).*
 
 ## Credibility and links
 
@@ -122,7 +139,11 @@ for the evidence, caveats, and the tactics that didn't make this list.
   [[growth-memo-why-most-original-data-never-gets-cited]]
 - **FAQ sections / FAQ schema citation lift** —
   [[otterly-how-to-optimize-content-for-ai-search-2026]]; contested by
-  matched studies, see [[structured-data-and-ai-search]]
+  matched studies and [[dejan-gemini-blind-ranked-page-edits-2026]], see
+  [[structured-data-and-ai-search]]
+- **Decision content, top-of-page answer, no future dates** —
+  [[dejan-gemini-blind-ranked-page-edits-2026]],
+  [[peec-ai-chatgpt-leak-citations-2026]]
 - **Question-form headings, answer-shape alignment** —
   [[ai-search-reranking-pipeline]]
 - **Set the URL once; don't change it later** —

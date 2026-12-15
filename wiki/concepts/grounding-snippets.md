@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-11-06
+updated: 2026-12-14
 ---
 
 # Grounding Snippets
@@ -26,7 +26,10 @@ freshness — treat as directional).
   different [[query-fanout]] sub-queries.
 - **Lead bias**: opening paragraphs are taken almost wholesale —
   consistent with the positional bias toward document beginnings in
-  [[goliath-david-generative-search-perplexity-2025]].
+  [[goliath-david-generative-search-perplexity-2025]]. ChatGPT shows
+  the same pattern at the chunk level: 92% of selected GPT-6 chunks
+  started in the first 10% of the page
+  ([[peec-ai-chatgpt-leak-citations-2026]]).
 - **Structural noise competes**: tables of contents, headers, and stray
   markers get scored as if they were sentences.
 - Each chunk carries a relevance score (Google: 0.1–1.0).

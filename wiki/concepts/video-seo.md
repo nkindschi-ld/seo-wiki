@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-30
+updated: 2026-12-14
 ---
 
 # Video SEO
@@ -115,11 +115,20 @@ Most of the evidence here lives on other pages. In summary:
   (YouTube sections), [[otterly-youtube-ai-citation-study-2026]],
   [[xu-measuring-google-ai-overviews-2026]]. For B2B software queries,
   AIO cited YouTube on 51 of 100 queries vs. 7 where the SERP ranked it
-  ([[derivatex-two-googles-one-query-aio-vs-serp-2026]]).
+  ([[derivatex-two-googles-one-query-aio-vs-serp-2026]]). Semrush's
+  Jan–Aug 2026 data has YouTube at 45% of tracked UGC citations in AIO,
+  with AIO video citations up 74%
+  ([[semrush-ai-citations-social-ugc-2026]]). Two Otterly field
+  experiments on one test brand agree on the split: Gemini, AI Overviews
+  and AI Mode cited the brand's new videos, while ChatGPT and Claude
+  cited none ([[otterly-blogs-to-video-experiment-2026]],
+  [[otterly-social-channels-geo-experiment-2026]]).
 - **What gets a video cited.** Long-form (94% of citations vs. 5.7% for
   Shorts); chapters, which only Google surfaces cite at the timestamp
   level; longer descriptions (r = 0.31). Views, likes and subscribers
-  show no correlation (r ≈ -0.03). Small channels can win.
+  show no correlation (r ≈ -0.03). Small channels can win. The Otterly
+  experiments repeat the no-correlation result (r = -0.05) but disagree
+  on format; see Conflicting Evidence.
 - **The extracted text is the description and the transcript.** Peec
   documents AI Mode answers built from each
   ([[video-seo-research-brief-2026-11]]). An unreviewed auto-transcript
@@ -132,7 +141,9 @@ Most of the evidence here lives on other pages. In summary:
   strongest correlate of brand AI visibility (~0.737), but publishing
   your own videos showed no citation lift. The current reading is that
   being discussed on YouTube by others matters more than uploading. See
-  [[ai-visibility-correlation-factors]].
+  [[ai-visibility-correlation-factors]]. The first field data (Otterly,
+  uncontrolled) points the other way for Google surfaces only; see
+  Conflicting Evidence.
 
 ## 4. B2B video strategy and ROI
 
@@ -160,8 +171,38 @@ and Claude barely cite YouTube, so text docs stay the main path. See
 
 ## Conflicting Evidence
 
-No new conflicts from the 2026-11-30 ingest. The open questions on
-video live on other pages:
+- **Claim**: Long-form video is what gets cited; Shorts barely are (94%
+  of YouTube citations vs. 5.7%).
+  - Supported by: [[otterly-youtube-ai-citation-study-2026]] (2026),
+    observational, share of all YouTube citations across many channels.
+  - Contradicted by: [[otterly-blogs-to-video-experiment-2026]]
+    (2026-11-23) and [[otterly-social-channels-geo-experiment-2026]]
+    (2026-11-30). On one test brand, a larger share of Shorts than of
+    long-form videos was cited at least once (26% vs. 8%; 39% vs. 20%).
+- **Current best guess**: different measures. Share of all citations
+  favors long-form, which dominates what is published and cited.
+  Per-video hit rate on one new sloth-niche channel favored Shorts. The
+  field experiments have no control and rate 2/5 on rigor. Keep
+  long-form with chapters as the default, and treat Shorts as a cheap
+  add-on worth testing on Google surfaces. Flagged unresolved.
+
+- **Claim**: Publishing your own videos shows no measured lift in brand
+  AI visibility (only third-party YouTube mentions correlate).
+  - Supported by: [[ai-visibility-correlation-factors]] (brand-level
+    correlation data).
+  - Contradicted by: [[otterly-blogs-to-video-experiment-2026]]. Own
+    videos earned 13.0% of the brand's AI citations over 28 days and
+    25.8% in the final week (digest figures), including 65% of its
+    Gemini and 80% of its AI Mode citations. Its follow-up
+    [[otterly-social-channels-geo-experiment-2026]] found the same on
+    Google surfaces.
+- **Current best guess**: own video can add citations on Google's AI
+  surfaces (Gemini, AIO, AI Mode), not on ChatGPT or Claude. The
+  evidence is one uncontrolled single-brand test in a tiny niche, so it
+  doesn't show brand-level lift in competitive categories. Flagged
+  unresolved.
+
+Open questions tracked on other pages:
 
 - **YouTube's share of AIO citations** ranges from 5.49%
   ([[xu-measuring-google-ai-overviews-2026]]) to 36.6%
@@ -170,7 +211,12 @@ video live on other pages:
   query sets); the direction agrees. Tracked on
   [[ai-citation-landscape]].
 - **Gemini's YouTube share** (0.2% Otterly vs. ~2% Muck Rack) is
-  unresolved on [[ai-citation-landscape]].
+  unresolved on [[ai-citation-landscape]]. Two new data points lean
+  higher: about 11% of Gemini API sources were YouTube in a bilingual
+  API audit ([[terra-cortiz-query-fanout-audit-2026]]), and videos took
+  65% of one test brand's Gemini citations
+  ([[otterly-blogs-to-video-experiment-2026]]). Units and query sets
+  differ, so the gap stays open.
 - **Does publishing video lift brand AI visibility?** A correlation for
   mentions, no measured lift from publishing. Tracked on
   [[ai-visibility-correlation-factors]].
@@ -191,6 +237,14 @@ video live on other pages:
 - [[otterly-ai-keyword-research-2026]]
 - [[xu-measuring-google-ai-overviews-2026]]
 - [[derivatex-two-googles-one-query-aio-vs-serp-2026]]
+- [[otterly-blogs-to-video-experiment-2026]] — single-brand field
+  experiment, blog to video (added 2026-12-14)
+- [[otterly-social-channels-geo-experiment-2026]] — follow-up across six
+  social channels (added 2026-12-14)
+- [[semrush-ai-citations-social-ugc-2026]] — UGC and video citation
+  trends by AI platform, Jan–Aug 2026
+- [[terra-cortiz-query-fanout-audit-2026]] — Gemini API YouTube source
+  share
 
 ## See also
 

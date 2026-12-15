@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-30
+updated: 2026-12-14
 ---
 
 # Video SEO Checklist
@@ -25,8 +25,13 @@ on Google's own docs ([[google-video-seo-best-practices]],
 - [ ] **Video meant for AI citation** → host it on YouTube, structured
       as in section 3. Google AI Overviews, AI Mode and Perplexity cite
       YouTube heavily; ChatGPT, Gemini, Copilot and Claude barely do.
-- [ ] **Don't treat Shorts as a search or AI asset.** They draw 5.7% of
-      video citations, and the SERP video carousel is shrinking.
+- [ ] **Don't make Shorts your main search or AI asset.** They draw 5.7%
+      of video citations, and the SERP video carousel is shrinking. One
+      uncontrolled single-brand test did find Shorts cited more often per
+      video than long-form on Google surfaces (26% vs. 8%;
+      [[otterly-blogs-to-video-experiment-2026]]). Cutting long-form into
+      Shorts is a cheap test, not a strategy. See Conflicting Evidence on
+      [[video-seo]].
 
 ## 2. On-site watch pages (Google video features)
 
@@ -134,8 +139,9 @@ production and move down the list.
    only where the page already performs.
 5. **Earn creator coverage on YouTube** (DevRel / partner channels). See
    [[launchdarkly-ai-visibility-devrel-brief]].
-6. **Deprioritize** Shorts, and self-hosted video aimed at SERP
-   features.
+6. **Deprioritize** self-hosted video aimed at SERP features. Treat
+   Shorts as an optional add-on cut from long-form, worth testing only if
+   Gemini and Google AI surfaces matter to your audience.
 
 For coding-agent discoverability, video is a weak lever: ChatGPT and
 Claude barely cite YouTube, so docs stay the main path

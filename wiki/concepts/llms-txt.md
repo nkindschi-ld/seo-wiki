@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-12-01
+updated: 2026-12-14
 ---
 
 # llms.txt
@@ -296,6 +296,23 @@ writing code.
     sites" since the Mintlify numbers, but still unresolved: the benchmark
     is a vendor's own test, read here secondhand, and no independent
     docs-site logs are published.
+- **Claim**: `text/markdown` is a safe Content-Type for `llms.txt` and
+  Markdown page copies.
+  - Supported by: the sources behind the earlier "serve as `text/plain`
+    or `text/markdown`" advice (the spec is silent; practitioner guides
+    differ).
+  - Contradicted by: [[kaust-ai-search-agents-fetch-behavior-2026]]
+    (2026-11-23; controlled origins, Sep–Nov 2026). With the same 2 KB
+    body, OpenAI's search API fetcher read `text/html` and `text/plain`
+    but rejected `text/markdown`, `application/xml` and `text/csv`.
+    Anthropic and xAI read all formats.
+- **Current best guess**: serve `text/plain`. It costs nothing, and the
+  test is controlled, with code and data released. OpenAI may change
+  this, so re-test before relying on `text/markdown`. Content
+  negotiation (`Accept: text/markdown`) isn't affected for clients that
+  ask for Markdown. Flagged unresolved only in the sense that it's one
+  study.
+
 - **Claim (new, untested)**: v2's link relations (`rel="alternate"
   type="text/markdown"`, `rel="describedby"`) help agents discover Markdown
   copies and the covering `llms.txt`.
@@ -373,8 +390,14 @@ Content:
 Serving:
 
 - [ ] HTTP 200, public, no auth wall, no rate limit on the agents you want.
-      Serve it as `text/plain` or `text/markdown` (the spec doesn't say
-      which; sources differ).
+      Serve it as **`text/plain; charset=utf-8`**. The spec doesn't say
+      which type to use, but OpenAI's search fetcher refused
+      `text/markdown` responses as an "unsupported content type" in a
+      controlled test. It read the same body as `text/plain` or
+      `text/html` ([[kaust-ai-search-agents-fetch-behavior-2026]]).
+      Anthropic's and xAI's fetchers read both. The same applies to
+      standalone `.md` page copies: if ChatGPT should read them, serve
+      them as `text/plain`. See Conflicting Evidence.
 - [ ] Don't block in robots.txt the agents you want reading it
       ([[robots-txt-strategy]]).
 - [ ] If you generate `.md` copies of every page, make sure they don't
@@ -418,6 +441,9 @@ Test and maintain:
 
 ## Sources
 
+- [[kaust-ai-search-agents-fetch-behavior-2026]]: controlled fetcher
+  test. OpenAI rejects `text/markdown` by Content-Type, and none of the
+  fetchers read JSON-LD or JS-only text (added 2026-12-14)
 - [[llmstxt-org-proposal-v2-2026]]: the spec (v1 2024-09-03, v2 2026-08)
   and its changelog (primary)
 - [[limy-llms-txt-2026-full-guide]]: 515M-event bot dataset (408

@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-09
+updated: 2026-12-14
 ---
 
 > To *diagnose* how well AI already understands the brand this playbook builds
@@ -187,6 +187,32 @@ Content alone doesn't build brand-entity signals — distribution does:
   documented **brand bias** (users instinctively click recognized
   brands more), this means brand recognition itself feeds back into
   ranking, not just the reverse.
+  - *Qualified (2026-12-14):* first-party Search Console data from 166
+    brands found CTR above what a position predicts tends to precede a
+    rank gain within about a week, which fits the click-feedback idea.
+    But brand demand itself didn't move *unbranded* rankings once
+    authority was controlled for ([[ipullrank-gsc-ranking-data-2026]];
+    see Conflicting Evidence on [[traditional-seo-ranking-factors]]).
+    Brand work pays through branded queries, clicks and AI mentions, not
+    as a direct unbranded ranking boost.
+- **Review profiles shape AI verdicts, not just mentions**
+  ([[seer-review-profiles-ai-trust-2026]]; 411,001 AI responses, a
+  Trustpilot partnership, mostly local and consumer businesses):
+  - When ChatGPT cited a Trustpilot page, 78.6% of answers stated a star
+    rating and 66.6% the exact TrustScore.
+  - Brands under 4.0 got a positive verdict in 63.1% of cited answers,
+    vs. 80.0% at 4.5 and up.
+  - Businesses with more reviews were cited more in head-to-heads on
+    every engine.
+  - Answers flagged a one-review page 21% of the time, falling to 7% at
+    10 or more reviews.
+  - Recency showed no consistent effect once volume was controlled.
+
+  So the review-platform listings in step 3 aren't only entity
+  corroboration. Volume and rating there feed straight into what AI
+  answers say about you. For B2B software, the open question is
+  whether G2 and Capterra behave the same way (see the review-platform
+  conflict on [[ai-citation-landscape]]).
 - **Monosemanticity** (a concept AI systems also weight): the clarity of
   how unambiguously a word/concept maps to one meaning within your
   content's context. Disambiguating your brand/product terms clearly

@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-30
+updated: 2026-12-14
 ---
 
 # AI Citation Landscape
@@ -407,6 +407,47 @@ by mid-September 2025, after which it stabilized alongside Wikipedia as
 one of ChatGPT's two most-cited domains. This is a different year,
 metric, and level from the figures above; see the Reddit entry under
 Conflicting Evidence.
+
+### UGC and social citations split by platform (2026-12-14 addendum)
+
+Google's AI surfaces and ChatGPT are moving in opposite directions on
+user-generated content.
+
+- **Semrush, Jan–Aug 2026** ([[semrush-ai-citations-social-ugc-2026]];
+  ~937M citations to 18 UGC and social domains). UGC citations on
+  Google's AI products rose 52% (AIO +63%, AI Mode +32%, Gemini +84%),
+  while ChatGPT's fell 44% (18M to 10.1M; the peak was 21.2M in
+  February). 12 of 18 domains lost ChatGPT citations (Medium −93%,
+  Pinterest −92%, Substack only −9%). Reddit still held about 52% of
+  tracked UGC citations on ChatGPT, down more than 20%. AI assistants
+  sent the tracked sites only 0.14% of their sessions in August.
+- **Otterly field experiment** ([[otterly-social-channels-geo-experiment-2026]];
+  one test brand, 52 days, rigor 2/5). ChatGPT and Claude cited only
+  the brand's blog. Gemini, AI Overviews and AI Mode gave social content
+  more than 90% of the brand's citations by the end. Reddit threads (41%
+  cited at least once) and Shorts (39%) earned citations; LinkedIn (400
+  links) and Facebook earned none.
+- **API audit** ([[terra-cortiz-query-fanout-audit-2026]]). Reddit was
+  more than 10% of OpenAI's retrieved sources in every condition (21% on
+  price questions) and not a top source for Anthropic, Google or
+  DeepSeek. Retrieved isn't cited: OpenAI cited only 7% of what it
+  retrieved, against 62% for Anthropic.
+
+The practical read: for Google surfaces, social and video placements
+can earn citations within days. For ChatGPT and Claude, the owned page
+and third-party editorial coverage still carry it.
+
+### Review profiles as trust evidence (2026-12-14 addendum)
+
+[[seer-review-profiles-ai-trust-2026]] (411,001 responses, 1,700+
+businesses, a Trustpilot partnership) finds review pages shape the
+*verdict*, not only the mention. When ChatGPT cited a Trustpilot page,
+78.6% of answers stated a star rating (18.1% when it didn't). Brands
+rated below 4.0 got a positive verdict in 63.1% of cited answers, vs.
+80.0% for 4.5 and up. In 97 head-to-head prompts the business with more
+reviews was cited more on every engine. Review recency had no
+consistent effect once volume was controlled. Engines differ: Google
+AI Mode stated the rating in only 26% of answers.
 
 ## The Axios anomaly
 
@@ -1157,6 +1198,13 @@ Yuanbao, Qwen (Tongyi Qianwen) — with some distinct findings:
   industry vertical you're in (platform-level variance: 0.32 vs.
   industry-level variance: 0.06) — a caution for anyone building an
   AI-visibility measurement/monitoring setup.
+- **Paid GEO networks feed these engines** (2026-12-14). GEOHunter
+  traced 4.5% (strict) to 20% (broad) of retrievable pages cited by nine
+  engines to one commercial GEO vendor's network of UGC accounts. That
+  ran as high as 18–38% on Baidu Wenxin and 5% (broad) on DeepSeek.
+  Wenxin drew 27–41% of its citations from Baidu's own Baijiahao
+  platform. See [[paid-geo-networks]] and
+  [[geohunter-paid-geo-network-2026]].
 
 ## Citations change what the model actually says
 
@@ -1406,6 +1454,14 @@ traffic profile.
     ~200 vs. ~300 days, cited more) is at least directionally
     consistent with AirOps's freshness preference, but only within
     that one source type.
+  - New data point, mixed: [[peec-ai-chatgpt-leak-citations-2026]]
+    (2026-11-20) ran one-variable date swaps in ChatGPT replays. The
+    citation rate was 52% with no date, 45% for "5 days ago", 22% for
+    "2 years ago" and 0% for a future date. A 5-day-old page did much
+    better on "latest" queries. So an undated page edged out a fresh
+    one, which leans toward the Ahrefs side. But a 2-year-old date still
+    hurt, which agrees with AirOps's decay past 2 years. The sample size
+    per date variant isn't stated, and the leak can't be verified.
 - **Current best guess**: likely a reference-type/segmentation
   difference rather than a true contradiction — AirOps's dataset isn't
   broken out by source type the way Ahrefs's is, so its "30-89 days
@@ -1415,7 +1471,10 @@ traffic profile.
   established page can outweigh recency). Flagged as **unresolved**
   since neither source directly tests the other's segmentation; until
   resolved, treat freshness guidance as vertical/source-type-dependent
-  rather than a single universal age curve.
+  rather than a single universal age curve. Peec's replays (2026-12-14
+  update) suggest the effect is also *query*-dependent: dates matter
+  most on queries that ask for recent information. One safe rule from
+  that data: never show a future date, which got cited 0% of the time.
 
 - **Claim**: do third-party review platforms (G2, Capterra) or a vendor's
   own self-description drive AI *recommendations*?
@@ -1431,6 +1490,12 @@ traffic profile.
     15.9% and Vendr in 18.7% of ~7,600 pricing-prompt responses across 6
     engines — pricing prompts only, so it supports the mention/citation
     side without testing DerivateX's recommendation-wording claim).
+    Also [[seer-review-profiles-ai-trust-2026]] (2026-11-30; 411,001
+    responses on 4 engines). Cited Trustpilot pages changed what answers
+    said: a star rating appeared in 78.6% of cited answers vs. 18.1%,
+    and businesses with more reviews were cited more head-to-head on
+    every engine. Seer ran it in partnership with Trustpilot, and it
+    covers local and consumer businesses rather than B2B software.
   - Contradicted by: [[derivatex-4cs-explainable-to-ai-2026]]'s
     "Authority Inversion" study (233 ChatGPT recommendations, 40
     categories) — 84% of citations came from vendor self-descriptions or
@@ -1498,13 +1563,25 @@ traffic profile.
     two separate ChatGPT changes, different metrics (share of
     citations vs. share of responses that cite Reddit), different
     query panels, or one of the dates may be misreported.
+  - Third data point, gradual rather than sudden:
+    [[semrush-ai-citations-social-ugc-2026]] (2026-11-23; monthly data,
+    Jan–Aug 2026). ChatGPT's citations to 18 UGC domains fell 44%, and
+    Reddit's fell more than 20%. Reddit still held about 52% of the
+    tracked UGC set. The denominator is the 18-domain set, not all
+    citations, so it doesn't measure the same thing as the 3.83% to
+    0.52% figure. Monthly buckets would also smooth a one-week drop.
+    API-side, Reddit was still more than 10% of OpenAI's retrieved
+    sources in October ([[terra-cortiz-query-fanout-audit-2026]]).
   - **Current best guess**: both show a sharp, platform-driven Reddit
     drop in ChatGPT, which supports the shared lesson that off-site
     channels can vanish in one update. The specific magnitudes and
     dates are not reconcilable from these secondary writeups; treat
     any ChatGPT Reddit-share number as time- and panel-specific.
     Flagged as **unresolved**; check the underlying Promptwatch/Qwairy
-    and Semrush data before citing a figure.
+    and Semrush data before citing a figure. The 2026-12-14 data
+    (Semrush monthly, the Terra–Cortiz API audit) reads as "declining
+    but still large" rather than "collapsed". So the August 2026 drop
+    may have been a partial, temporary dip.
 
 - **Claim**: 40-60% of cited sources change from one month to the next
   (the "Cited-source sets are volatile month to month" section above).
@@ -1678,3 +1755,11 @@ traffic profile.
 - [[semrush-ai-search-strategy-4-layers]] — the 62% citations-without-
   names data, second Reddit-decline data point, and the diagnostic
   playbook [[ai-visibility-four-layer-diagnostic]].
+- [[paid-geo-networks]] — coordinated paid placements on UGC platforms
+  that engines retrieve from (GEOHunter).
+- 2026-12-14 sources: [[semrush-ai-citations-social-ugc-2026]],
+  [[otterly-social-channels-geo-experiment-2026]],
+  [[seer-review-profiles-ai-trust-2026]],
+  [[peec-ai-chatgpt-leak-citations-2026]],
+  [[terra-cortiz-query-fanout-audit-2026]],
+  [[geohunter-paid-geo-network-2026]].

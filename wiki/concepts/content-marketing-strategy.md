@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo]
-updated: 2026-11-02
+updated: 2026-12-14
 ---
 
 # Content Marketing Strategy
@@ -48,6 +48,14 @@ corroboration that these are treated as one connected discipline in
 current industry practice, matching how this wiki links them, rather
 than separate silos.
 
+## Format choice and links (2026-12-14)
+
+Generic articles and guides, the format most teams produce, averaged 28
+linking root domains per URL. Data-tracking pages averaged 1,491 and
+tools and calculators 1,466 ([[zyppy-backlinks-535-site-study-2026]]).
+If links are a goal, budget for original data and tools, not more
+articles. See [[link-building]].
+
 ## See also
 
 - [[glossary-pages-for-seo]] — glossaries as a long-tail, definition-intent
@@ -58,3 +66,4 @@ than separate silos.
   curriculum reference (keyword research → on-page → off-page → AI
   visibility) with the same sequencing this page's "how the pieces fit
   together" section follows.
+- [[zyppy-backlinks-535-site-study-2026]] — links earned by content type.
