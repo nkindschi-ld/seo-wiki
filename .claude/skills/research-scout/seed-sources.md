@@ -90,6 +90,11 @@ scripts in `scripts/` parse these lines).
 - key: prerender | name: Prerender.io (Jens d'Hondt) | lane: academic | added: 2026-12-07 | evidence: https://arxiv.org/abs/2612.02670
 - key: siege-media | name: Siege Media | lane: practitioner | added: 2026-12-07 | evidence: https://www.siegemedia.com/research/google-ai-ctr
 - key: weizenbaum-institute | name: Weizenbaum Institute / TU Berlin (Hartmann, Asghari, Berendt) | lane: academic | added: 2026-12-07 | evidence: https://arxiv.org/abs/2612.05667
+- key: national-university-of-singapore | name: National University of Singapore (Jin Song Dong / Kailong Wang, with Peking University and HUST) | lane: academic | added: 2026-12-14 | evidence: https://arxiv.org/abs/2612.14628
+- key: rankfor-ai | name: Rankfor.AI (Dmitrij Żatuchin) | lane: academic | added: 2026-12-14 | evidence: https://arxiv.org/abs/2612.09228
+- key: th-koln | name: TH Köln / GESIS (Philipp Schaer IR group) | lane: academic | added: 2026-12-14 | evidence: https://arxiv.org/abs/2612.18464
+- key: university-of-illinois-urbana-champaign | name: University of Illinois Urbana-Champaign / Cornell Tech (Mor Naaman group) | lane: academic | added: 2026-12-14 | evidence: https://arxiv.org/abs/2612.08402
+- key: usermaven | name: Usermaven | lane: practitioner | added: 2026-12-14 | evidence: https://usermaven.com/research/organic-search-traffic-benchmark
 
 ## Caution
 - key: thedigitalbloom | name: The Digital Bloom | added: 2026-08-03 | reason: "reports" are secondary aggregations of other studies, with a provenance red flag (relabeled Profound's 680M figure as its own)
