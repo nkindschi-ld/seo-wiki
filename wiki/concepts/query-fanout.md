@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 # Query Fanout
@@ -35,6 +35,36 @@ were first filed; this page summarises and links to them.
   content surfacing across several sub-queries wins. Full detail in
   [[ai-citation-landscape]] § Query fanout mechanics
   ([[peec-ai-chatgpt-query-fanouts-2026]]).
+- **Sub-queries almost never repeat the user's words.** In a leaked
+  ChatGPT retrieval log, 1 of 2,339 GPT-5.6 fan-outs matched the user's
+  question verbatim, and 80% of GPT-6 searches added the current year
+  ([[peec-ai-chatgpt-leak-citations-2026]]; unverifiable leak). A
+  controlled bilingual audit of four search APIs (GPT-5.6 Luna, Claude
+  Sonnet 5.5, Gemini 3.6 Flash, DeepSeek V4 Flash; 2,015 derived queries,
+  2026-10-12) found only about 9% matched the literal query, and 0% for
+  OpenAI ([[terra-cortiz-query-fanout-audit-2026]]). Optimize for the
+  topic and its likely reformulations, not one exact phrase.
+- **Per-engine API profiles** (same audit, one date): queries per prompt
+  ran Anthropic 1.1, Google 1.9–2.0, DeepSeek 2.3–2.4 and OpenAI 4.2–4.6.
+  OpenAI added a time scope to 69% of queries and a `site:` or written
+  domain to 48%; Anthropic, Google and DeepSeek never targeted domains.
+  The decision to search at all is selective: all 145 no-search runs
+  were conceptual "what is" or "why" questions, never events, politics
+  or prices.
+- **Prompt language beats user location.** A Portuguese prompt raised
+  the share of Portuguese queries by 65–87 points, and of `.br` sources
+  by 14–43 points. Changing the simulated origin did far less. For
+  multilingual GEO, publish in the language buyers prompt in
+  ([[terra-cortiz-query-fanout-audit-2026]]).
+- **Brands enter the shortlist from the first broad search.** In 20
+  GPT-6 Luna prompts with logged reasoning, fewer than 1 in 10 brands
+  were named before any search, and 59% appeared right after the first
+  broad round (49% of first-round queries were "best/review" queries).
+  Later rounds shifted to `site:` checks (13% of first-round queries,
+  75% of later ones), and 9 of the 10 brands flagged for trimming
+  didn't make the final answer
+  ([[seer-chatgpt-reasoning-brand-exclusion-2026]]; small sample). See
+  [[ai-shortlist-effect]].
 - **Content implications are about focus, not completeness**: pages
   covering 26–50% of a query's fanout subtopics were cited more than
   pages covering all of them ([[airops-fan-out-effect-2026]]); see
@@ -51,6 +81,12 @@ follows query type:
 - **Legal and health** queries targeted `.gov` domains exclusively in some
   tests. This is the clearest visible hard authority gate; see
   [[authority-in-generative-search]].
+- **Location changes the targets too.** In the Terra–Cortiz audit,
+  OpenAI's `site:` queries for a drug's price targeted pharmacies and
+  price comparators from a Brazil origin, and the manufacturer from a
+  US origin. A targeted domain was cited 64% of the time when
+  retrieved, against 47% for generic retrieval
+  ([[terra-cortiz-query-fanout-audit-2026]]).
 - **Product spec and pricing** queries targeted brand domains. So the
   brand's own pages are the source for those facts if a crawler can read
   them. ChatGPT cites the owned pricing page first 38% of the time, more
@@ -78,6 +114,16 @@ list as a sample. And don't create a thin page for every subtopic:
 that's the scaled-content pattern Google demotes
 ([[e-e-a-t-and-page-quality]]). It agrees with the focus-over-completeness
 finding above.
+
+**Google says the same, as policy.** The 2026-12 revision of Google's AI
+guide ([[google-ai-optimization-guide-2026-12]]) names fan-out queries
+directly: creating separate content for every variation of how people
+search, "for example, by focusing on other queries that people have
+asked, or fan-out queries," mainly to manipulate rankings or AI
+responses violates the **scaled content abuse** spam policy. Google
+adds that its systems understand relevance without an exact match
+between query and page. So step 4 means covering subtopics inside
+strong pages, not a page per sub-query.
 
 ## Fanout is invisible in your analytics
 
@@ -127,6 +173,11 @@ taxonomy ([[dejan-fanout-vectors-2026]]).
     measurements. Read 2.1 as the April 2026 baseline and 7.61 as the
     later, **directional** figure (secondary writeup, undisclosed
     method). Flagged **unresolved** until a primary dataset confirms it.
+    A 2026-12-14 data point sits in between: GPT-5.6 Luna averaged
+    4.2–4.6 queries per search-triggering prompt via the API on
+    2026-10-12 ([[terra-cortiz-query-fanout-audit-2026]]). It's a
+    different route (the API, not the chat product), which supports
+    reading the count as configuration-specific.
 - **Claim**: fan-out sub-queries are invisible in your analytics.
   - Supported by: [[dejan-new-tail-keyword-research]] (2026-07-27) —
     they "never reach Search Console".
@@ -153,3 +204,6 @@ taxonomy ([[dejan-fanout-vectors-2026]]).
 - [[generative-engine-optimization]] — the broader discipline.
 - [[ai-search-reranking-pipeline]] — the staged pipeline fanout feeds (engine selection → hybrid retrieval → rerank → generation).
 - [[chatgpt-vertical-retrieval-engines]] — where ChatGPT's sub-queries go: ~69 engines, each with a query rewriter.
+- [[terra-cortiz-query-fanout-audit-2026]] — four-API bilingual fan-out audit (literal match, stability, language vs. location).
+- [[peec-ai-chatgpt-leak-citations-2026]] — leaked ChatGPT retrieval log plus replay experiments.
+- [[seer-chatgpt-reasoning-brand-exclusion-2026]] — how ChatGPT's reasoning adds and cuts brands across search rounds.

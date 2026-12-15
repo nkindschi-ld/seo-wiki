@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo]
-updated: 2026-09-06
+updated: 2026-12-09
 ---
 
 # Footer Optimization
@@ -142,6 +142,13 @@ The footer already contains the data that `Organization` /
 `LocalBusiness` structured data wants — so mark it up: contact
 information, business hours, and social profiles as `sameAs`. See
 [[entity-based-seo-implementation]] for the entity/`sameAs` rationale.
+
+The footer is sitewide, but the full `Organization` block doesn't need
+to be: Google recommends it on the home page or one page describing the
+organization, and says "you don't need to include it on every page of
+your site" ([[google-organization-structured-data]]). Keep the footer's
+visible details and that one block in sync, and reference the block by
+`@id` elsewhere ([[structured-data-implementation-checklist]]).
 
 ## 9. Mobile
 

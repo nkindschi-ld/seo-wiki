@@ -12,6 +12,13 @@ origin: raw/articles/google-ai-optimization-guide.md
 Generative AI Features on Google Search." Last updated 2026-06-29 UTC.
 https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
 
+_Note 2026-12-01: this summarizes the page as it stood on 2026-06-29.
+Per [[google-search-central-docs-changelog-2026]], the guide was first
+published 2026-05-15, so 2026-06-29 was a last-updated date, not the
+publish date. The 2026-12-01 revision, with a new Search Console
+measurement section, is summarized in
+[[google-ai-optimization-guide-2026-12]]._
+
 ## Key takeaways
 
 - Official first-party position: **"SEO is still relevant"** — Google's

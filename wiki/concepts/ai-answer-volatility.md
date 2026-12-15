@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-11-06
+updated: 2026-12-14
 ---
 
 # AI Answer Volatility
@@ -37,6 +37,18 @@ prompts, ChatGPT and Google AI Overviews, 70k+ responses).
   [[ai-citation-landscape]].
 - **Mixes still drift over weeks.** AIO video citations fell from ~14%
   to ~8% within the 28 days, so a source-mix snapshot can go stale fast.
+- **Volatility starts upstream, in the queries.** In a controlled audit
+  of four search APIs (five identical runs per condition, 2026-10-12),
+  only about 13% of derived fan-out queries reappeared verbatim across
+  runs, and 11% of query groups were still new in the fifth run. The
+  decision to search at all flipped in 18 of 192 combinations
+  ([[terra-cortiz-query-fanout-audit-2026]]). These are upper bounds on
+  instability, because synonyms count as changes. Different queries
+  retrieve different sources, which is one plausible driver of the
+  answer churn above.
+- **The served model can change under you.** The same audit requested
+  Gemini 3.5 Flash and got 3.6 Flash. Log the served model version
+  with every run.
 
 ## Measurement implications
 

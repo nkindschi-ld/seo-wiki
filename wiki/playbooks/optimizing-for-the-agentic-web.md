@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [aeo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 # Optimizing for the Agentic Web
@@ -43,6 +43,14 @@ every fact the buyer asked about.
   on a crawlable page. In the study's example trace, one site answered
   from its own docs while a blocked site's journey ended on two
   competitors' blogs.
+- **Check what a fetcher gets** ([[kaust-ai-search-agents-fetch-behavior-2026]]):
+  - Every fact you want quoted must be in server-rendered visible text,
+    not only in JS-rendered content or JSON-LD.
+  - Serve text files and `.md` copies as `text/plain`, because OpenAI's
+    fetcher rejects `text/markdown`.
+  - Keep key content in the first 512 KB of HTML (xAI's read limit).
+  - Expect fixes to take hours to reach answers: copies are shared
+    across users and cached, failed fetches included.
 - **Watch the connector/registry layer** (see layer 5 below): if your
   category's assistants start checking connectors before the web, a
   registry/plugin listing becomes part of being findable.
@@ -70,6 +78,11 @@ every fact the buyer asked about.
     fact in the markup must also be visible. FAQ rich results are gone
     for non-government/health sites. See [[structured-data-and-ai-search]]
     and [[saas-pricing-page-checklist]].
+  - *Caveat (2026-12-14):* a controlled test found that the search-API
+    fetchers of OpenAI, Anthropic and xAI don't read JSON-LD at all
+    ([[kaust-ai-search-agents-fetch-behavior-2026]]). Markup serves
+    Google's rich results and parsers that render it, not these
+    fetchers.
 
 ## Layer 3: Keep off-site presence consistent
 

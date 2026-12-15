@@ -604,6 +604,8 @@ correlational. Backfilled during the 2026-09-04 lint.
 
 ## 2026-06-29 — Google publishes official guidance on optimizing for AI Overviews/AI Mode
 
+_Corrected 2026-12-01: 2026-06-29 was the page's last-updated date. Google's changelog ([[google-search-central-docs-changelog-2026]]) shows the guide was first published 2026-05-15; see that entry. Kept here because it's when the wiki's snapshot was dated._
+
 [[google-ai-optimization-guide]] · updated [[generative-engine-optimization]].
 States SEO fundamentals remain the foundation for AI features and that no
 special AI-only infrastructure (llms.txt, chunking, AI-specific markup) is
@@ -1283,3 +1285,83 @@ enumeration with no call-frequency data, not a measured study.
 ## 2026-11-02 — 6sense releases its 2026 B2B Buyer Experience Report (4,607 journeys): pre-contact favorite wins 81.5%, B2B LLM use falls from 94% to 81%, and only 26% use LLMs to find vendors
 
 [[6sense-b2b-buyer-experience-report-2026]] · new [[b2b-buyer-journey-and-ai-search]]; conflict on [[ai-shortlist-effect]]
+
+## 2023-04-13 — Google limits video thumbnails in web results to pages where the video is the main content; Google reports minimal engagement impact for publishers
+
+[[google-video-main-content-change-2023]] · [[video-seo-research-brief-2026-11]] · new [[video-seo]]
+
+## 2023-12-04 — Google limits Video mode to watch pages where one video is the main content; Search Console adds "Video is not the main content of the page"; sites report Video mode click collapses
+
+[[google-video-main-content-change-2023]] · [[video-seo-research-brief-2026-11]] · new [[video-seo]], [[video-seo-checklist]]
+
+## 2026-08-12 — Google video carousel drops sharply: 85% fewer brands with a carousel across 1,200 tracked brand queries; Semrush Sensor shows carousel presence falling from ~30% to under 20% of queries
+
+[[video-seo-research-brief-2026-11]] · new [[video-seo]]
+
+## 2026-11-30 — Claude-generated video SEO research brief synthesizes ~20 sources on Google video indexing, YouTube ranking, video in AI search and B2B video benchmarks
+
+[[video-seo-research-brief-2026-11]] · new [[video-seo]], [[video-seo-checklist]]
+
+## 2026-04-13 — Google adds a "back button hijacking" spam policy under malicious practices
+
+[[google-search-central-docs-changelog-2026]]
+
+## 2026-05-07 — Google stops showing FAQ rich results in Search for all sites (docs removed 2026-06-15)
+
+[[google-search-central-docs-changelog-2026]] · updated [[structured-data-and-ai-search]] (was: limited to government/health sites since 2023-08)
+
+## 2026-05-15 — Google first publishes its guide to optimizing for generative AI features, and clarifies that spam policies apply to AI responses
+
+[[google-search-central-docs-changelog-2026]] · [[google-ai-optimization-guide]] · supersedes the 2026-06-29 date used for this guide
+
+## 2026-05-27 — Google's preferred sources feature starts rolling out to AI Overviews and AI Mode
+
+[[google-search-central-docs-changelog-2026]]
+
+## 2026-06-15 — Google adds an llms.txt note to its AI guide: not used by Google Search, neither helps nor harms
+
+[[google-search-central-docs-changelog-2026]] · updated [[llms-txt]]
+
+## 2026-11-24 — Google adds docs on controlling generative AI use of content, AI attribution and factuality, and a new ranking section
+
+[[google-search-central-docs-changelog-2026]]
+
+## 2026-12-01 — Search Console adds AI-feature clicks and CTR, AI query groups and impression share in Insights, and AI reporting for platform properties and property groups; Google's AI guide gets a measurement section
+
+[[google-ai-optimization-guide-2026-12]] · [[google-search-central-docs-changelog-2026]] · updated [[ai-visibility-measurement-methodology]], [[google-generative-ai-performance-report]] · new [[search-console-ai-visibility-analysis]]
+
+## 2026-12-01 — Google renames preferred sources "favorites" across Search and Discover, and documents the googsrc=ai-uk parameter for UK clicks from AI features
+
+[[google-search-central-docs-changelog-2026]]
+
+## 2025-01-22 — Google makes breadcrumb rich results desktop-only, citing truncation on small screens
+
+[[google-breadcrumb-structured-data]] · [[google-search-central-docs-changelog-2026]] · updated [[structured-data-and-ai-search]], [[technical-seo-audit-checklist]]
+
+## 2025-06-12 — Google announces it is phasing out several structured-data features (ClaimReview, book actions, course info, estimated salary, learning video, special announcement, vehicle listing) to simplify results; book actions was later kept
+
+[[google-factcheck-structured-data]] · [[google-search-central-docs-changelog-2026]] · updated [[structured-data-and-ai-search]]
+
+## 2026-11-12 — Mintlify: Claude Code, ChatGPT/Codex and Claude make 88% of agent reads on developer docs; docs-MCP searches tripled since August
+
+[[mintlify-who-reads-developer-docs-2026]] · updated [[docs-over-mcp]]
+
+## 2026-11-12 — iPullRank: position-1 unbranded CTR fell from ~7% to ~5% in 2026 across 166 brands' Search Console data
+
+[[ipullrank-gsc-ranking-data-2026]] · updated [[traditional-seo-ranking-factors]], [[aio-ctr-impact]]
+
+## 2026-11-19 — GEOHunter: first in-the-wild map of a paid GEO network; 4.5–20% of pages cited by nine engines trace to one vendor
+
+[[geohunter-paid-geo-network-2026]] · new [[paid-geo-networks]]
+
+## 2026-11-23 — Semrush: UGC citations up 52% on Google's AI products and down 44% on ChatGPT, Jan–Aug 2026
+
+[[semrush-ai-citations-social-ugc-2026]] · updated [[ai-citation-landscape]]
+
+## 2026-11-23 — KAUST: OpenAI and xAI search fetchers don't request robots.txt; no AI search fetcher reads JSON-LD or JS-only text (data Sep 15 – Nov 10)
+
+[[kaust-ai-search-agents-fetch-behavior-2026]] · updated [[robots-txt-strategy]], [[llms-txt]]
+
+## 2026-12-03 — Siege Media: first 143-site benchmark of Search Console AI clicks (median AI CTR 1.07% vs. 1.46% regular)
+
+[[siege-google-ai-ctr-143-sites-2026]] · updated [[aio-ctr-impact]]

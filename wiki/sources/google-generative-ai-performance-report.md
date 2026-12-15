@@ -34,6 +34,12 @@ current guidance as of ingestion (2026-07-23).
 - Only covers impressions, not clicks/CTR explicitly (the summary doesn't
   mention a click metric) — unconfirmed whether click data is included;
   flag for follow-up if a fuller walkthrough source is ingested later.
+  _Resolved 2026-12-01: Google's changelog and the revised AI guide
+  ([[google-search-central-docs-changelog-2026]],
+  [[google-ai-optimization-guide-2026-12]]) say the report now includes
+  clicks and CTR. It's unclear whether clicks were always there or were
+  added on 2026-12-01; the changelog calls them "new Search Console
+  reporting." See [[search-console-ai-visibility-analysis]]._
 
 ## What this updates in the wiki
 

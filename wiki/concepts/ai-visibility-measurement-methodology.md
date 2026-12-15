@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 # AI Visibility Measurement Methodology
@@ -12,11 +12,11 @@ How to measure whether your brand/content appears in AI-generated answers. Googl
 
 Traditional search analytics provide clear impression/click data for organic search results. AI answer engines (ChatGPT, Claude, Gemini, Perplexity) do not expose impression counts, mention frequency, or citation metrics to website owners. This forces organizations to reverse-engineer visibility from partial signals.
 
-**Partial exception — Google's own AI surfaces**: Per [[google-generative-ai-performance-report]], Google Search Console now offers a dedicated "Generative AI Performance Report" tracking impressions from **AI Overviews** and **AI Mode** specifically (by page, country, date, device). This closes the measurement gap natively, but only for Google's own AI features — it doesn't cover ChatGPT, Claude, Gemini (standalone), or Perplexity, where the reverse-engineering approach below still applies. Rollout is gradual and gated on sufficient AI-feature impressions, so not every site has access yet, and the report currently appears to expose impressions only (click/CTR data unconfirmed).
+**Partial exception — Google's own AI surfaces**: Per [[google-generative-ai-performance-report]], Google Search Console now offers a dedicated "Generative AI Performance Report" tracking impressions from **AI Overviews** and **AI Mode** specifically (by page, country, date, device). This closes the measurement gap natively, but only for Google's own AI features — it doesn't cover ChatGPT, Claude, Gemini (standalone), or Perplexity, where the reverse-engineering approach below still applies. Rollout is gradual and gated on sufficient AI-feature impressions, so not every site has access yet. _Updated 2026-12-01 per [[google-ai-optimization-guide-2026-12]]: the report now includes **clicks and CTR** (the earlier "impressions only, clicks unconfirmed" note is resolved). Search Console's Insights report adds **AI query groups** (what people searched for when the site appeared in AI Overviews/AI Mode, including trending-up groups) and **impression share** (how often AI responses for a query group linked to the site). **Platform properties** extend this to YouTube, Instagram, TikTok and X content, and **property groups** combine a brand's web and platform properties. Step-by-step use: [[search-console-ai-visibility-analysis]]._
 
 **Partial exception — Bing's own AI surfaces**: Per [[bing-ai-performance-report]], Bing Webmaster Tools has an equivalent dedicated "AI Performance Report" for **Microsoft Copilot, AI-generated summaries in Bing, and select partner AI integrations**. Its core unit is **citations**, not impressions — "Total Citations," "Cited Pages," and citation counts against "grounding queries" (grouped, generalized phrases, not literal prompts). Bing explicitly states citations are not clicks/traffic. Four preview capabilities extend it further: **Intents** (query-intent classification per grounding query), **Topics** (thematic grouping of grounding queries), **Citation Share** (your % of citations among all sources for a grounding query — relative visibility, without revealing competitor identities), and **Compare** (period-over-period trend overlay).
 
-**Impressions vs. citations — don't conflate across engines**: Google's report measures *impressions* (how often your content was shown), while Bing's measures *citations* (how often your content was visibly referenced as a source). These are related but not equivalent units of "AI visibility" — a like-for-like cross-engine comparison using these two tools would be comparing different things.
+**Impressions vs. citations — don't conflate across engines**: Google's report measures *impressions* (how often your content was shown), while Bing's measures *citations* (how often your content was visibly referenced as a source). These are related but not equivalent units of "AI visibility" — a like-for-like cross-engine comparison using these two tools would be comparing different things. The share metrics differ too: Google's **impression share** is the share of AI *responses* for a query group that include a link to you, while Bing's **Citation Share** is your share of all *citations* for a grounding query. Google's impression share also isn't the "AI impression share" market-level idea mentioned under Consumer Behavior Context below.
 
 **Why the gap exists at all — the explainability problem**: Per [[xiong-et-al-search-engines-meet-llms-2024]] (academic survey), this isn't just a tooling gap AI vendors haven't closed yet — LLMs' billions-of-parameters "black box" architecture makes tracing *why* a specific page was or wasn't used in a given response "practically impossible" at web scale. Even the AI vendors themselves may not have clean per-citation attribution internally, which is a plausible structural reason native measurement tools (where they exist at all) report aggregated/sampled trends rather than a per-response audit trail — consistent with both [[google-generative-ai-performance-report]] and [[bing-ai-performance-report]] explicitly disclaiming they show sampled/aggregated activity, not a complete citation log.
 
@@ -51,6 +51,26 @@ Adjust this baseline by intent level when possible — high-intent queries (e.g.
 [[wholewhale-ai-brand-footprint-measurement]] reports that "early adopters report conversion rates up to 3x higher than traditional search traffic" from AI referrals. This isn't a direct measurement tool, but a qualitative finding suggesting AI-referred traffic may have outsized downstream value — useful for prioritization but not a substitute for direct measurement.
 
 **Note**: Now directionally corroborated, though not on the same metric. Per [[aio-ctr-impact]], [[semrush-optimize-for-agentic-web]] reports the average AI search visitor is worth 4.4x a traditional organic visitor in *conversion value* (cited second-hand there), and [[similarweb-downstream-impact-of-ai-visibility-2026]] measures AI-influenced visitors engaging roughly 2x harder (12.0 vs. 6.5 pages, 11.8 vs. 5.6 minutes per session). Neither measures conversion *rate*, so the specific "up to 3x" figure is still source-attributed rather than confirmed. _Corrected 2026-11-12: previously said the claim lacked any third-party corroboration in the wiki._
+
+## Search Console AI clicks: first multi-site benchmark (2026-12-14)
+
+Google added clicks and CTR to Search Console's Generative AI report on
+2026-12-01 ([[google-generative-ai-performance-report]]). The first
+cross-site read, [[siege-google-ai-ctr-143-sites-2026]] (143 sites), is
+a usable baseline: median AI CTR was 1.07% vs. 1.46% for regular
+results, AI features gave 13.6% of median-site Google clicks, and
+B2B SaaS had the weakest AI-to-regular ratio (0.51x). Two cautions for
+anyone reading their own report:
+
+- Segment by page type. Homepages drag the site-wide AI CTR down, while
+  blog and guide pages often beat their regular CTR.
+- Exclude or flag Nov 9–11, 2026, when Google confirmed a logging error
+  that undercounted AI impressions.
+
+Siege also measured AI-referred visitors converting at 1.96x Google
+organic (6.85 vs. 4.37 key events per 100 sessions, 50 sites). That's
+the first conversion-*rate* figure in the wiki next to the "up to 3x"
+claim above, and it lands lower.
 
 ## Tool Landscape
 
@@ -125,5 +145,7 @@ Understanding *why* to measure AI visibility:
 - [[geo-content-optimization-tactics]] — Actionable tactics to improve AI visibility (once you can measure it)
 - [[wholewhale-ai-brand-footprint-measurement]] — The source introducing the AI Brand Footprint metric and reverse-engineering formula
 - [[google-generative-ai-performance-report]] — Google's own native impression-tracking tool for AI Overviews/AI Mode, partially closing the measurement gap for Google's AI surfaces
+- [[search-console-ai-visibility-analysis]] — how to use Google's AI reporting (clicks/CTR, AI query groups, impression share, platform properties) to decide what to fix or write next
 - [[bing-ai-performance-report]] — Bing's own native citation-tracking tool for Copilot/Bing AI summaries, including the Intents/Topics/Citation Share/Compare preview capabilities
 - [[ai-answer-volatility]] — how much AI answers churn run to run and day to day; why presence over a ~2-week window beats single-run snapshots
+- [[siege-google-ai-ctr-143-sites-2026]] — first multi-site benchmark of Search Console AI clicks.

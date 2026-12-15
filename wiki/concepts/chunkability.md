@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-11-06
+updated: 2026-12-14
 ---
 
 # Chunkability
@@ -52,6 +52,14 @@ context, which lowers the chance the model uses it wrongly. That ties
 chunkability to claim fidelity, covered in
 [[ai-overview-grounding-and-fidelity]]: a passage that can't be misread is
 also harder to misrepresent.
+
+**Position matters as well as cohesion.** A leaked ChatGPT retrieval
+log shows about 1,000-character chunks, with each page scored by its
+best chunk. On GPT-6, 92% of selected chunks started in the first 10%
+of the page, and the first chunk was picked 56% of the time even when a
+later one matched better ([[peec-ai-chatgpt-leak-citations-2026]]).
+Put the page's single best answer passage at the top, not only a
+direct-answer sentence at the top of each section.
 
 ## The four pillars
 
@@ -125,6 +133,8 @@ section of [[geo-content-optimization-tactics]].
 
 - [[ai-search-reranking-pipeline]] — the passage-level reranking mechanism,
   and the page-level candidate-selection gate that comes before it.
+- [[peec-ai-chatgpt-leak-citations-2026]] — ChatGPT chunk size and
+  top-of-page selection data.
 - [[geo-diagnostic-checklist]] — checks 3–4 turn this page into per-page
   diagnostics.
 - [[geo-content-optimization-tactics]] — chunk-level ("Fraggle")

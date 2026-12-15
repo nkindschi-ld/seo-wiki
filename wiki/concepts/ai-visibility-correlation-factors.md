@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 # AI Visibility Correlation Factors
@@ -275,6 +275,23 @@ either. Treat this as a second data point suggesting authority-type
 metrics matter, not as a direct refinement of the Domain Rating figure
 above.
 
+## Page-level vs. domain-level authority (2026-12-14)
+
+A page-level comparison sides with the "authority is weak" reading at
+the domain level, but not at the page level.
+[[otterly-top-1-percent-cited-pages-2026]] found 77.3% of the top 1% of
+cited URLs had at least one referring domain, against 48.7% of
+once-cited pages. Median domain rank was 45 against 43. Technical SEO
+factors differed by 3.2 points or less. One topic and one market only.
+
+On video, the first field data on publishing your own videos is now in.
+[[otterly-blogs-to-video-experiment-2026]] found a new brand's videos
+earned 13.0% of its AI citations over 28 days (25.8% in the final
+week), all from Google surfaces. It is uncontrolled and single-brand,
+so the brand-level "mentions correlate, uploading shows no lift" reading
+stands for competitive categories. See Conflicting Evidence on
+[[video-seo]].
+
 ## From appearing to being chosen
 
 This page's correlations measure what makes a brand *appear* in AI
@@ -295,6 +312,9 @@ ChatGPT-targeting guidance for smaller/challenger brands).
 
 ## See also
 
+- [[video-seo]] — the video hub. It carries this page's "mentions
+  correlate, publishing shows no lift" reading into a YouTube strategy
+  (earn creator coverage over uploading alone).
 - [[traditional-seo-ranking-factors]] — the classic-SERP equivalent
   correlation study, with a direct side-by-side comparison table. Most
   strikingly, backlinks/Domain Rating are meaningful for classic SERP
@@ -324,3 +344,5 @@ ChatGPT-targeting guidance for smaller/challenger brands).
 - [[victorious-q2-2026-quarterly-search-report]] — referring-domains
   (0.49) / third-party-mentions (0.45) correlates, the <2,000-pages →
   3%-mention floor, and the 96%-recognized / 89%-never-mentioned gap.
+- [[otterly-top-1-percent-cited-pages-2026]] — page-level link and technical-SEO comparison of top-cited pages.
+- [[otterly-blogs-to-video-experiment-2026]] — single-brand test of publishing own video.

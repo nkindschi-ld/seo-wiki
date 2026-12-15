@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [aeo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 # Optimizing for Coding Agent Recommendations
@@ -92,6 +92,20 @@ mention, or absent. Re-run periodically — the recency-gradient and
 run-to-run variance findings mean a single check is a snapshot, not a
 stable measurement.
 
+**Add comparison sources to what you track (2026-12-14).** In
+[[amplifying-state-of-web-search-agents-q4-2026]], coding agents' first
+pick for a search API (Tavily, 37%) wasn't the most accurate one (Exa,
+91%). The pick moved only when a third-party benchmark page turned up
+in the agent's own search results: Cursor chose Exa in 18 of 33 such
+sessions vs. 10 of 47 without it. Claude Code chose without searching
+in most sessions. Two implications:
+
+- For agents that search, an independent, current benchmark or
+  comparison page in your category is a lever. Check who owns the
+  comparison sites agents find, because the study didn't.
+- For agents that answer from memory, you're back to point 2
+  (training-data presence).
+
 ## 7. Measure per-agent, not against a single coding agent
 
 Codex and Claude Code agree on a named top pick in only ~1 of 12
@@ -167,6 +181,13 @@ installed benefit), and judge it by whether the agent can retrieve the
 *right chunk* and act on it immediately. See [[docs-over-mcp]] for the
 good/bad tradeoffs and build patterns.
 
+**Know which agents read your docs (2026-12-14).** On 4,935
+Mintlify-hosted docs sites, Claude Code (40%), ChatGPT/Codex (37%) and
+Claude (10%) made most agent reads, and docs-MCP searches tripled in
+three months. Agent searches ran a median 7 words, against 1 for humans
+([[mintlify-who-reads-developer-docs-2026]]). Test your docs search and
+MCP server with long, natural-language queries from those agents.
+
 ## 12. Put a version note at the top of every docs page
 
 An agent never sees what your "Install" button resolves to, so it falls
@@ -225,3 +246,8 @@ and 3 (an unattended getting-started path).
   repo findable by developers in GitHub search, on topic pages and in
   Google. It complements point 2 (training-data presence) and point 3
   (a scriptable quickstart).
+- [[amplifying-state-of-web-search-agents-q4-2026]]: coding agents'
+  search-API picks vs. measured accuracy, and how benchmark pages
+  steer them (2026-12-14).
+- [[mintlify-who-reads-developer-docs-2026]]: which agents read
+  developer docs (2026-12-14).

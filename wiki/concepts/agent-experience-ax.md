@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-11-06
+updated: 2026-12-14
 ---
 
 # Agent Experience (AX)
@@ -83,6 +83,42 @@ quantified at the answer-composition level.
   ground setup answers scored 31% vs 18% from both sources.
 - Overall, accuracy climbs from 41% to 56% as the share of evidence
   read from the business's own pages rises.
+
+### What AI search fetchers actually read (2026-12-14)
+
+"Agent-ready" has a narrow technical meaning, measured by
+[[kaust-ai-search-agents-fetch-behavior-2026]] on origins the authors
+controlled (search APIs of OpenAI, Anthropic and xAI; Sep–Nov 2026):
+
+- **Only server-rendered visible text.** No fetcher read text that
+  appears only through JavaScript, in script data blocks, or in JSON-LD.
+- **Content-Type matters for OpenAI.** It read `text/html` and
+  `text/plain` but rejected `text/markdown`, XML, CSV and DOCX. See
+  [[llms-txt]].
+- **Size caps.** xAI reads only the first 512 KB of a page. The median
+  popular homepage is 158 KB, so this rarely bites, but a 2 MB page
+  cost about 760K input tokens on Anthropic.
+- **Copies are shared and stale.** OpenAI, Anthropic and xAI reused a
+  page fetched for one account to answer other accounts. Cache-Control
+  was largely ignored, and none sent conditional requests. Answers ran
+  about 1 hour behind a changing live value on OpenAI, 8 on xAI and 11
+  on Anthropic. Failed fetches were cached too: Anthropic didn't refetch
+  a repaired page for up to about 11 hours. Google's Gemini refetched
+  every time.
+
+So a fix to a page an agent can't read (a 403, a JS-only price) can
+take hours to show up in answers.
+
+### Who reads developer docs (2026-12-14)
+
+On 4,935 Mintlify-hosted docs sites (Aug–Nov 2026), agent reads split
+Claude Code 40%, ChatGPT/Codex 37% and Claude 10%, with every other
+agent at 12%. All three of the leaders read 84% of active sites. GitHub
+Copilot grew 3.9× and docs-MCP searches tripled. The median agent docs
+search ran 7 words, against 1 for humans
+([[mintlify-who-reads-developer-docs-2026]]). Curl-based agents
+(Codex shell, most of Cursor) go unidentified, so these shares
+undercount them.
 
 ## The operator-cost argument
 
@@ -169,3 +205,5 @@ the crawlability floor.
 - [[docs-over-mcp]] — the MCP-server discoverability problem behind the ARD registry / connectors-first shift
 - [[accessibility-tree-audit-for-ai-agents]] — the concrete read/act-layer audit for making a site agent-ready
 - [[ai-pricing-visibility-audit]] — pricing is where own-site reading pays most (60% vs 37% accuracy); that playbook is the fix
+- [[kaust-ai-search-agents-fetch-behavior-2026]] — controlled measurement of what search-API fetchers read, cache and honor
+- [[mintlify-who-reads-developer-docs-2026]] — agent read shares on developer docs

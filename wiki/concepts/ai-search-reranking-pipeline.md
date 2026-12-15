@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-11-06
+updated: 2026-12-14
 ---
 
 # AI Search Retrieval Pipeline & Rerankers
@@ -152,6 +152,18 @@ The reranker scores **passages**, so:
   cross-encoder), with the #1 source taking the largest share of a fixed
   snippet budget — see [[grounding-snippets]].
 
+- **ChatGPT, from a leaked retrieval log**
+  ([[peec-ai-chatgpt-leak-citations-2026]]; provenance unverifiable).
+  A page is scored by its best chunk, chunks are about 1,000
+  characters, and about 14 pages reach the model per answer. Position
+  still leaks in: the first chunk was picked 56% of the time even when
+  a later chunk matched better. On GPT-6, 92% of selected chunks started
+  in the first 10% of the page (75% on GPT-5.6).
+- **Consensus filters outliers.** In Peec's replays, a page that got a
+  brand's positioning wrong lost 44–95% of its citations, and a
+  well-argued contrarian verdict lost 44–77%. Reranked candidates are
+  checked against each other, not only against the query.
+
 This is the retrieval-mechanics grounding for the wiki's chunk-level "Fraggle"
 guidance ([[ipullrank-optimize-for-sge]], and the "focus over comprehensiveness"
 finding in [[airops-fan-out-effect-2026]] / the length-normalization mechanic in
@@ -233,6 +245,8 @@ reranker mechanics justify:
 
 - [[geo-diagnostic-checklist]] — the page-level triage playbook that
   operationalizes this failure-stage diagnostic into per-page checks.
+- [[peec-ai-chatgpt-leak-citations-2026]] — best-chunk scoring, chunk
+  size, top-of-page bias and the consensus test, from a ChatGPT leak.
 - [[chatgpt-vertical-retrieval-engines]] — the engine-selection substage added
   above: which index the hybrid retrieval actually runs against, and why a
   dedicated retrieval path is not evidence of citation value.

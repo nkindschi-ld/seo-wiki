@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 > To *diagnose* how well AI already understands the brand this playbook builds
@@ -65,6 +65,16 @@ how-to that operationalizes the four trials below:
    profile, directory, Wikipedia, and the Google Knowledge Panel URL
    itself). **Manually submit the About page URL in Google Search
    Console** after implementing — an easy-to-skip last step.
+   _Google's own Organization doc (2026-09-08,
+   [[google-organization-structured-data]]) differs on the split: it
+   lists **no required properties** and recommends adding every one that
+   applies, prioritizing `name`/`alternateName` (matching your Search
+   site name), `address`/`telephone`, `url` and `logo` (at least
+   112×112 px). See Conflicting Evidence below. It agrees on placement:
+   "your home page, or a single page that describes your organization,
+   for example the about us page. You don't need to include it on every
+   page of your site." Other pages can reference the node by `@id`
+   ([[structured-data-implementation-checklist]])._
 5. **Mark up related entities** on the site — key people, products,
    events, podcasts — and reinforce them through relationships with
    established, high-authority collaborators.
@@ -80,6 +90,14 @@ below.
 - Audit existing Knowledge Graph presence (tools: Serpapi, Audits.com).
 - Implement comprehensive `Organization` schema — there are 40+
   available properties, not just the handful most sites use.
+  _Google recognizes about 30 of them, and prefers "fewer but complete
+  and accurate" properties over every possible one badly filled
+  ([[google-intro-structured-data]]); see Conflicting Evidence._ Use the
+  most specific subtype (Google's example: `OnlineStore` over
+  `OnlineBusiness`). Identifiers such as `iso6523Code`, `naics`,
+  `vatID` and `legalName` help Google tell you apart from
+  similarly named organizations
+  ([[google-organization-structured-data]]).
 - Prioritize `sameAs`, linking to authoritative business profiles
   (compare [[entity-based-seo-implementation]]'s `sameAs` usage for
   content entities — Wikipedia/Wikidata links — this is the brand-level
@@ -169,6 +187,32 @@ Content alone doesn't build brand-entity signals — distribution does:
   documented **brand bias** (users instinctively click recognized
   brands more), this means brand recognition itself feeds back into
   ranking, not just the reverse.
+  - *Qualified (2026-12-14):* first-party Search Console data from 166
+    brands found CTR above what a position predicts tends to precede a
+    rank gain within about a week, which fits the click-feedback idea.
+    But brand demand itself didn't move *unbranded* rankings once
+    authority was controlled for ([[ipullrank-gsc-ranking-data-2026]];
+    see Conflicting Evidence on [[traditional-seo-ranking-factors]]).
+    Brand work pays through branded queries, clicks and AI mentions, not
+    as a direct unbranded ranking boost.
+- **Review profiles shape AI verdicts, not just mentions**
+  ([[seer-review-profiles-ai-trust-2026]]; 411,001 AI responses, a
+  Trustpilot partnership, mostly local and consumer businesses):
+  - When ChatGPT cited a Trustpilot page, 78.6% of answers stated a star
+    rating and 66.6% the exact TrustScore.
+  - Brands under 4.0 got a positive verdict in 63.1% of cited answers,
+    vs. 80.0% at 4.5 and up.
+  - Businesses with more reviews were cited more in head-to-heads on
+    every engine.
+  - Answers flagged a one-review page 21% of the time, falling to 7% at
+    10 or more reviews.
+  - Recency showed no consistent effect once volume was controlled.
+
+  So the review-platform listings in step 3 aren't only entity
+  corroboration. Volume and rating there feed straight into what AI
+  answers say about you. For B2B software, the open question is
+  whether G2 and Capterra behave the same way (see the review-platform
+  conflict on [[ai-citation-landscape]]).
 - **Monosemanticity** (a concept AI systems also weight): the clarity of
   how unambiguously a word/concept maps to one meaning within your
   content's context. Disambiguating your brand/product terms clearly
@@ -217,7 +261,7 @@ market share) rather than ranking-only vanity metrics.
 ## Checklist
 
 - [ ] Knowledge Graph presence audited across all listed data sources
-- [ ] `Organization` schema implemented with `@id`, a complete `sameAs` list, and hierarchy (`parentOrganization`/`subOrganization`); page markup uses `about`/`mentions` where relevant
+- [ ] `Organization` schema on the home or About page only (not every page), implemented with `@id`, a complete `sameAs` list, and hierarchy (`parentOrganization`/`subOrganization`); page markup uses `about`/`mentions` where relevant
 - [ ] Branded-query data (GSC + competitor + product-specific) reviewed for content/nav opportunities
 - [ ] At least one "winning zone" content asset identified or planned per major topic/product line
 - [ ] Amplification plan coordinated with marketing/social/paid, not run as an SEO-only initiative
@@ -229,6 +273,36 @@ market share) rather than ranking-only vanity metrics.
 
 See [[iloveseo-brand-seo-and-ai]], [[sel-brand-entity-seo-5-step-framework]],
 and [[semrush-seo-brand-awareness]] for the full source writeups.
+
+## Conflicting Evidence
+
+- **Claim**: `Organization` markup has required properties (`url` +
+  `logo`), with the rest optional.
+  - Supported by: [[sel-brand-entity-seo-5-step-framework]] (2023-06-01, Search
+    Engine Land, Jes Scholz).
+  - Contradicted by: [[google-organization-structured-data]]
+    (2026-09-08), official: "There are no required properties; instead,
+    we recommend adding as many properties that are relevant to your
+    organization."
+  - **Current best guess**: follow Google; it's the current first-party
+    source. The SEL split may come from Google's earlier standalone logo
+    markup, which did require `url` and `logo`, but no ingested source
+    confirms that. In practice `url` and `logo` are still the
+    first properties to add, as Google also recommends them. Unresolved
+    only as to where the SEL claim came from.
+- **Claim**: use as many of the 40+ `Organization` properties as
+  possible.
+  - Supported by: [[iloveseo-brand-seo-and-ai]] (2024-12-11, Fiorelli).
+  - Qualified by: [[google-intro-structured-data]] (2025-12-10): "it is
+    more important to supply fewer but complete and accurate recommended
+    properties rather than trying to provide every possible recommended
+    property with less complete, badly-formed, or inaccurate data."
+    Google's Organization doc does say to add every property that
+    applies.
+  - **Current best guess**: add every property that is true, complete
+    and maintained; skip ones you'd fill with guesses or let go stale.
+    The two positions only collide when breadth costs accuracy.
+    Leaning Google, flagged unresolved.
 
 ## Related risk: competitive disparagement in AI chat
 

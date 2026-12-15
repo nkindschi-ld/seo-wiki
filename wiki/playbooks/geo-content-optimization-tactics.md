@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 
@@ -491,6 +491,11 @@ brand-level "build a YouTube presence" correlation below:
   minutes — depth over both extremes (very short or 20+ minutes) skews
   citation odds slightly, though duration itself is barely correlated
   (r = 0.02).
+- **Review the transcript before publishing (2026-11-30).** Google AI
+  Mode sometimes builds answers from the auto-generated transcript
+  ([[video-seo-research-brief-2026-11]], citing Peec). The full
+  step-by-step list, including Google watch-page requirements and
+  YouTube ranking, is [[video-seo-checklist]].
 
 ### Reddit community engagement tactics (2026-07-23)
 
@@ -544,6 +549,20 @@ Per [[airops-fan-out-effect-2026]]:
     [[structured-data-and-ai-search]].
 - **Write at a college reading level** (Flesch-Kincaid 16-17): 35.9%
   citation, outperforming both simpler and more academic writing.
+
+**Which edits win when an LLM ranks the page (2026-12-14)**: in
+[[dejan-gemini-blind-ranked-page-edits-2026]] (441 edits to one 349-word
+retail page, blind-ranked by gemini-4-hydrogen), four buying-guide edit
+types won 31 of 32 rounds: pros and cons with who-it's-for (35.3% win
+rate), how-to-choose guides, top-picks lists and category grids.
+Comparison tables won no rounds but often placed second. FAQ sections,
+schema and metadata, H1 reframes and internal links won 0. Edits adding
+more than 100 words won 9.8% of attempts vs. 0.8% for smaller ones.
+That's an LLM judge's preference, not citations (rigor 2/5). And
+[[otterly-top-1-percent-cited-pages-2026]] found no technical SEO
+characteristic (meta description, canonical, schema) differed by more
+than 3.2 points between top-cited and once-cited pages. Content shape
+beats markup.
 
 ## Reduce perplexity and front-load core claims
 
@@ -628,6 +647,17 @@ partially consistent with the above. See
 resolved, don't apply a single universal freshness curve — check
 whether your content type more closely resembles a search-result page
 or a news article.
+
+**Dates in ChatGPT (2026-12-14)**: Peec's one-variable replays
+([[peec-ai-chatgpt-leak-citations-2026]]) cited an undated page 52% of
+the time, "5 days ago" 45%, "2 years ago" 22% and a future date 0%. A
+fresh date helped most on queries asking for the latest information,
+and 80% of GPT-6 searches added the current year. So: never show a
+future date, keep visible dates current on time-sensitive pages, and
+don't add dates to evergreen reference pages just to look fresh.
+[[ipullrank-gsc-ranking-data-2026]] adds a search-side timing rule:
+year-stamped queries roll to the new year in January, so refresh
+year-stamped titles in December.
 
 ## Authority-building caveat (unresolved conflict)
 
@@ -1134,6 +1164,20 @@ model associates a brand with a concept.
   live-retrieval citation-rate findings above, so treat this as an
   additional, training-data-specific consideration rather than a
   replacement for the existing self-promotional-content cautions.
+
+**Which social channels earn citations, by engine (2026-12-14)**: in
+Otterly's single-brand field test
+([[otterly-social-channels-geo-experiment-2026]]; 52 days, rigor 2/5),
+the share of items cited at least once was: blog 85%, Reddit threads
+41%, YouTube Shorts 39%, long-form video 20%, Instagram reels 7%,
+LinkedIn and Facebook 0%. Social and video got cited fast (median 5
+days for video, 12 for Reddit vs. 28 for a new blog), but only by
+Gemini, AI Overviews and AI Mode. ChatGPT and Claude cited only the
+blog. At scale, Semrush shows UGC citations rising 52% on Google's AI
+products and falling 44% on ChatGPT in Jan–Aug 2026
+([[semrush-ai-citations-social-ugc-2026]]). Seed social for Google
+surfaces; for ChatGPT and Claude, invest in the owned page and editorial
+coverage.
 
 ## LinkedIn-specific tactics: format and authorship over engagement
 
@@ -1759,6 +1803,17 @@ a hidden llms.txt-formatted `machine-content` block on its blog posts, with
 no evidence it works. Treat this as a pattern to recognize in competitors'
 pages and in sources being ingested, not as a tactic.
 
+**Paid GEO networks exist and work at the margin (2026-12-14)**:
+GEOHunter traced 4.5–20% of the pages nine engines cited for category
+questions to one commercial vendor's network of low-follower UGC
+accounts. It found engines didn't filter the coordinated listicles. But
+publishing volume didn't predict whether a client got named, and
+clients were named slightly less often than category leaders (52% vs.
+68%, not significant). See [[paid-geo-networks]]. Don't buy this. It's
+the same manipulation risk as above, it's detectable (identical titles,
+same-day bursts, new accounts), and the evidence for its payoff is
+weak.
+
 ## Sentiment monitoring and correction
 
 Per [[similarweb-how-to-win-the-race-for-gen-ai-search-2026]] — a
@@ -2131,3 +2186,12 @@ queries, and grounding the judge in historical engagement data
 measurably improves alignment. It's evaluation methodology, not a
 content tactic, but relevant background for anyone measuring the
 tactics above.
+
+## Sources added 2026-12-14
+
+[[dejan-gemini-blind-ranked-page-edits-2026]],
+[[peec-ai-chatgpt-leak-citations-2026]],
+[[otterly-social-channels-geo-experiment-2026]],
+[[otterly-top-1-percent-cited-pages-2026]],
+[[semrush-ai-citations-social-ugc-2026]],
+[[geohunter-paid-geo-network-2026]], [[paid-geo-networks]].

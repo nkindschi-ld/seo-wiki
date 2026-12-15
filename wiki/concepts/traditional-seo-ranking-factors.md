@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo]
-updated: 2026-07-07
+updated: 2026-12-14
 ---
 
 # Traditional SEO Ranking Factors
@@ -78,6 +78,51 @@ distinctly AI-era signal rather than a carryover from classic SEO.
 - Moving from position 2 to position 1 is associated with roughly +50%
   more organic traffic.
 
+## What first-party Search Console data adds (2026-12-14)
+
+[[ipullrank-gsc-ranking-data-2026]] used daily GSC data from 166 brands
+(272 properties, March 2025 to mid-July 2026), with competitor rankings
+from Semrush. Each claim was tested both across sites and within a site
+over time, against random-date controls. It is observational, but it
+uses real clicks rather than third-party rank estimates.
+
+- **Position gains pay off only near the top.** Moving from position 4
+  to 3 adds about 18 clicks per 1,000 impressions; 8 to 7 adds about 1.
+- **Top-of-page CTR is falling.** Position-1 unbranded CTR fell from
+  about 7% to about 5% in 2026, while positions 4 and below barely
+  changed. See [[aio-ctr-impact]].
+- **CTR above what a position predicts tends to precede a rank gain**
+  within about a week, more so for unbranded queries. That pattern
+  would fit Google using click behavior. It is a timing correlation,
+  not proof of a mechanism.
+- **Rankings are sticky.** A top-3 ranking held about 88% of the time
+  after a month and 76% after a year; a top-10 ranking held 95% after a
+  year.
+- **No penalty for subdomains, deep URLs, or multiple URLs from one site
+  ranking for the same query.**
+- **Image search** was about 15% of impressions but under 4% of clicks.
+- **Year-stamped queries** roll to the new year in January, so refresh
+  year-stamped content in December.
+
+## Conflicting Evidence
+
+- **Claim**: Brand signals (branded search traffic, direct traffic)
+  help classic rankings.
+  - Supported by: [[semrush-ranking-factors-study-2024]] (2024). Direct
+    traffic share (~31%) and branded search traffic share (~24%)
+    correlate with ranking, read as a brand-building takeaway.
+  - Contradicted by: [[ipullrank-gsc-ranking-data-2026]] (2026-11-12).
+    Once authority is controlled for, brand demand does not move
+    *unbranded* rankings.
+- **Current best guess**: lean toward iPullRank for unbranded rankings.
+  It controls for authority and uses first-party clicks, while the
+  Semrush figure is an uncontrolled correlation in which strong brands
+  also tend to have strong link profiles. Brand demand still drives
+  branded queries and AI-mention visibility (see
+  [[ai-visibility-correlation-factors]]). So build brand for those
+  reasons, not to lift unbranded rankings. The iPullRank raw capture is a
+  summary, so its exact controls are unverified. Flagged unresolved.
+
 ## Caveats
 
 Correlation, not causation, per the study itself: "It would be a
@@ -100,3 +145,5 @@ widely live).
   LLM as the document-editing tool rather than manual optimization.
 - [[lexical-ranking-tf-idf-bm25]] — the TF-IDF/BM25 scoring mechanics
   underlying the text-relevance correlate.
+- [[ipullrank-gsc-ranking-data-2026]] — 166-brand Search Console study
+  (CTR by position, rank persistence, brand demand).

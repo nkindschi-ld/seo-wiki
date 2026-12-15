@@ -166,6 +166,9 @@ period.
   report, and the limits of both.
 - [[ai-answer-volatility]] — why AI visibility needs window-based
   measurement.
+- [[search-console-ai-visibility-analysis]] — Google's own AI-feature
+  clicks, CTR, query groups and impression share, for the AI Visibility
+  section.
 - [[seo-competitive-analysis]] — competitor benchmarking data that can
   feed into the same report.
 - [[keyword-mapping-and-cannibalization]] — the keyword-ranking data

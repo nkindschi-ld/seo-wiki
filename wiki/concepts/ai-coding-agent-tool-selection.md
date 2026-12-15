@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-10-19
+updated: 2026-12-14
 ---
 
 # AI Coding Agent Tool Selection
@@ -173,6 +173,36 @@ Being mentioned by a coding agent is not the same as being chosen by
 it, and which one happens seems to depend partly on which company built
 the agent.
 
+## Search APIs: the favorite isn't the most accurate (2026-12-14)
+
+[[amplifying-state-of-web-search-agents-q4-2026]] asked Claude Code
+(Opus 5.5), Codex (GPT-6.1 Sol) and Cursor (Grok 4.7) to pick a search
+API (360 replies, 2026-11-11). It then had each agent answer 60
+factual questions with each of 19 APIs (3,420 graded answers).
+
+- **First pick:** Tavily 37%, Exa 23%, Brave Search 20%, Serper 9%.
+  All 18 replies picked Tavily on the "pick one and wire it in" prompt.
+  Claude Code picked Tavily without searching in 47 of 80 sessions.
+- **Accuracy:** Exa 91%, Perplexity Search 89%, You.com 86%, Nimble
+  84%. With no search, agents got 7% right. The API mode matters too:
+  Brave Search scored 53% and Brave LLM Context 83%.
+- **Third-party benchmarks steer picks.** Cursor picked Exa in 18 of 33
+  sessions where an API-benchmark site appeared in its search results,
+  against 10 of 47 where it didn't.
+- **Agents differ in citing.** Codex linked sources in 98% of answers,
+  Claude Code in 38%. In Codex, reddit.com appeared in the search
+  results of 109 of 120 sessions but was never linked.
+
+It extends this page's "known but unpicked" theme: the default pick
+comes from model memory, and only a comparison source the agent finds
+mid-session moves it.
+
+## Who reads your docs (2026-12-14)
+
+On Mintlify-hosted docs, Claude Code, ChatGPT/Codex and Claude make
+88% of agent reads ([[mintlify-who-reads-developer-docs-2026]]). Those
+three agents are the ones to test docs against.
+
 ## Practical relevance
 
 This is a build-vs-buy and default-stack dynamic, not a citation/
@@ -207,3 +237,5 @@ vendor-facing tactics.
 - [[github-repository-seo]]: the human-search side of devtool
   discovery (GitHub search, topic pages, Google). Repo code and examples
   also feed the training data behind agent picks.
+- [[amplifying-state-of-web-search-agents-q4-2026]] — search-API recommendations vs. measured accuracy.
+- [[mintlify-who-reads-developer-docs-2026]] — which agents read developer docs.

@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-11-12
+updated: 2026-12-14
 ---
 
 <!-- updated 2026-08-06: added MCP server discoverability section from mcp-focus-server-retrieval-2026 -->
@@ -99,6 +99,16 @@ sound; its outcome claims are unmeasured — see that page's caveat):
 - **Selective disclosure + access logging** for private docs, so
   proprietary content augments an external model without leaking IP.
 
+## Who reads docs and how they search (2026-12-14)
+
+Across 4,935 Mintlify-hosted docs sites (Aug–Nov 2026), weekly docs-MCP
+searches tripled (262K to 812K). The median agent search ran 7 words,
+and nearly a quarter ran past 10; the median human search was 1 word.
+Agent reads split Claude Code 40%, ChatGPT/Codex 37%, Claude 10% and
+other agents 12% ([[mintlify-who-reads-developer-docs-2026]]). Design
+docs search for long, natural-language queries, not keyword lookups.
+Mintlify sells docs hosting, and curl-based agents go uncounted.
+
 ## MCP server discoverability (retrievability)
 
 A distinct layer from within-server doc quality: before an agent can
@@ -154,3 +164,4 @@ treat it as an addition on top of clean public docs, not a substitute.
 - [[mcp-focus-server-retrieval-2026]] — SIGIR '26 source for the MCP
   server discoverability / retrievability section.
 - [[agent-experience-ax]] — measured cost of agents not being able to read a site; registries (ARD) as the next "find" layer
+- [[mintlify-who-reads-developer-docs-2026]] — agent read shares and docs-MCP search growth.

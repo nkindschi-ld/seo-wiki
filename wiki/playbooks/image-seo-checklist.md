@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo]
-updated: 2026-11-12
+updated: 2026-12-09
 ---
 
 Why / when to use this: image search (Google Images tab, Discover, and
@@ -82,6 +82,20 @@ a site's images or launching an image-heavy page.
   article, etc.) can make a page's images eligible for rich
   results/badges in Google Images — check the type-specific schema for
   which image properties are mandatory.
+- **License and credit metadata** ([[google-image-license-metadata]]):
+  for original images others might reuse, add `ImageObject` with
+  `contentUrl` plus at least one of `creator`, `creditText`,
+  `copyrightNotice` or `license` (and `acquireLicensePage`) to earn the
+  Licensable badge in Google Images. Or embed IPTC photo metadata once in
+  the file (it travels with the image); structured data must be repeated
+  on every page that shows the image. If the two conflict, Google uses
+  the structured data.
+- **AI-made and edited images**: Google reads IPTC Digital Source Type
+  (`trainedAlgorithmicMedia` for model-generated images) and C2PA
+  provenance data, which can appear in "About this image."
+- **Don't strip all metadata when compressing**: removing rights
+  metadata "may be illegal in certain jurisdictions"; keep at least the
+  creator, credit and copyright fields.
 
 ## Quality and performance
 
@@ -129,6 +143,7 @@ a site's images or launching an image-heavy page.
 - [ ] Filenames are descriptive, not generic
 - [ ] Preferred image declared (`primaryImageOfPage` or `og:image`)
 - [ ] Relevant structured data present where applicable
+- [ ] Original/licensable images carry license metadata (structured data or IPTC); rights fields survive compression
 - [ ] Images resized to display dimensions and compressed (benchmarked tool)
 - [ ] Below-the-fold images lazy-loaded
 - [ ] Browser caching / expiration headers set
@@ -137,6 +152,7 @@ a site's images or launching an image-heavy page.
 
 ## See also
 
+- [[video-seo-checklist]] — the sibling checklist for video.
 - [[how-google-search-works]] — the parent concept: images have to be
   discovered, crawled, and indexed through the same pipeline as pages,
   which is why the discoverability items above come first.

@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-11-19
+updated: 2026-12-14
 ---
 
 # The AI Shortlist Effect
@@ -148,6 +148,33 @@ low-familiarity *and* successfully resolved, reinforcing that the
 in-chat comparison experience itself (not prior brand knowledge) is
 doing most of the decision-making work.
 
+## How the shortlist gets cut: ChatGPT's reasoning trace (2026-12-14)
+
+[[seer-chatgpt-reasoning-brand-exclusion-2026]] logged every reasoning
+summary and search step for 20 prompts on GPT-6 Luna via the API
+(2026-11-04; 367 search queries; rigor 2/5, small sample).
+
+- **Brands enter from search, not memory.** Fewer than 1 in 10 brands
+  were named before the first search. 59% appeared right after the
+  first broad round, which was 49% "best/review" queries.
+- **Then ChatGPT verifies on brand sites.** `site:` searches were 13%
+  of first-round queries but 75% of later rounds.
+- **The list shrinks.** It shortlists about 8 brands and names about 6
+  in the final answer; five is the most common planned list size. 38%
+  of final reasoning notes gave a reason to drop an option, and 9 of
+  the 10 brands flagged for trimming didn't make the answer.
+- **Why brands get cut**, by how hard it is to fix: missing site
+  signals (low effort, so fix first), trust concerns (medium; ChatGPT
+  treats self-promotion and unclear pricing as trust problems), and
+  prompt-brand mismatch or a known weakness (high). About half of the
+  shortlist notes add a condition such as licences, certifications,
+  integrations or location.
+
+The practical read: being in the third-party "best of" sources gets a
+brand onto the list. The brand's own site, checked by `site:` queries,
+decides whether it stays. See [[query-fanout]] and
+[[ai-pricing-visibility-audit]].
+
 ## Caveats
 
 - **Session-level analysis**: each task treated independently, not a
@@ -214,3 +241,4 @@ doing most of the decision-making work.
   yet mention share and citation share are near-decoupled (-0.229).
 - [[tryprofound-shortlist-is-the-new-shelf]] — the source this page
   is built on.
+- [[seer-chatgpt-reasoning-brand-exclusion-2026]] — reasoning-trace evidence for how ChatGPT adds and cuts brands.
