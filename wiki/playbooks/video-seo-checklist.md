@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Video SEO Checklist
@@ -76,14 +76,25 @@ on Google's own docs ([[google-video-seo-best-practices]],
 
 ## 3. YouTube structure (YouTube ranking + AI citation)
 
-- [ ] **Long-form first.** 10–20 minutes is the largest cited bucket;
-      software buyers watch 3–30 minutes in research mode.
+- [ ] **Long-form first, about 8–15 minutes.** 10–20 minutes is the
+      largest cited bucket in Otterly's data; in B2B, 5–15 minutes takes
+      47.5% of citations with a median of 8.4
+      ([[airops-youtube-ai-search-b2b-2026]]). Software buyers watch 3–30
+      minutes in research mode.
+- [ ] **Answer in the first minute.** AI Overviews' median timestamped
+      citation lands 60 seconds in, and intro/hook chapters are cited at
+      2.3x their share; summaries and outros at 0.3x. State the verdict or
+      definition early.
 - [ ] **Chapters with timestamps in the description.** Google AI
       surfaces cite at the chapter level, and chaptered videos get cited
       across 2–5 chapters. This is also how YouTube video gets key
       moments in Google Search. Google's format: `[h:]mm:ss` with the
       label on the same line, one per line, linked, chronological, each
       label at least one word ([[google-video-structured-data]]).
+      Name chapters after the questions buyers ask, and make each segment
+      make sense on its own: AI Mode lands within 5 seconds of a chapter
+      start 48.8% of the time, and chaptered videos take 39% of B2B
+      citations from 26% of cited videos ([[airops-youtube-ai-search-b2b-2026]]).
 - [ ] **Long, specific description.** Description length is the
       strongest measured positive (r = 0.31). AI Mode sometimes builds
       answers from it directly.
@@ -107,6 +118,13 @@ on Google's own docs ([[google-video-seo-best-practices]],
 - [ ] **Earn mentions from creators on YouTube.** YouTube mentions are
       the strongest brand-level AI visibility correlate (~0.737). See
       [[ai-visibility-correlation-factors]].
+- [ ] **Get reviewed in best-of and comparison videos.** Review and best-of
+      videos are 7.5% of cited B2B videos but 24.3% of citations. Find the
+      creators who already review your category and give them what they
+      need ([[airops-youtube-ai-search-b2b-2026]]).
+- [ ] **Publish demos and walkthroughs on your own channel,** mapped to
+      evaluation and purchase questions. Brand channels earn 37.7% of B2B
+      YouTube citations on Google's AI surfaces, and most demo citations.
 - [ ] **Don't promise lift from uploading alone.** One experiment found
       no citation lift from publishing your own videos
       ([[otterly-ai-keyword-research-2026]]).
@@ -117,7 +135,10 @@ on Google's own docs ([[google-video-seo-best-practices]],
       video to CRM, and most ROI figures are self-reported (Wyzowl: 82%,
       down from 93%).
 - [ ] Track video citations per engine separately (Google AI surfaces
-      vs. the rest). See [[ai-visibility-measurement-methodology]].
+      vs. the rest). See [[ai-visibility-measurement-methodology]]. Judge
+      video on AI Overviews and AI Mode; in B2B data every other engine
+      cites YouTube in under 0.5% of answers, so a ChatGPT-only check will
+      say video doesn't work.
 
 ## LaunchDarkly priorities (impact vs. effort)
 
@@ -150,6 +171,7 @@ Claude barely cite YouTube, so docs stay the main path
 ## See also
 
 - [[video-seo]] — the concept page
+- [[video-script-and-production-checklist]] — the same guidance split by role, for script writers, presenters and producers
 - [[image-seo-checklist]] — the sibling media checklist
 - [[geo-content-optimization-tactics]] — YouTube-specific AI tactics in
   context

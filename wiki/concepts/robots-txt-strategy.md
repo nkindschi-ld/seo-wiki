@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Robots.txt Strategy: What It Is, What It Isn't
@@ -92,6 +92,17 @@ fetching / agent action in Atlas. Two nuances worth noting:
   referral URLs, so publishers allowing `OAI-SearchBot` can measure
   ChatGPT-search referral traffic in analytics (cf.
   [[seoclarity-track-ai-search-traffic]]).
+- **Accidental blocks are common, and not only in robots.txt.** Across
+  ~140M sites, **5.54% blocked `OAI-SearchBot`** in robots.txt; OpenAI says
+  blocked sites won't appear in ChatGPT search answers. CDN and firewall
+  bot rules can also turn it away before robots.txt is read (Cloudflare:
+  Settings → AI crawler and agent access policies → allow "Search"). Check
+  both ([[ahrefs-how-to-get-cited-by-chatgpt-2026]], 2026-12).
+- **OpenAI's crawl is much smaller than Google's.** On ~770 sites
+  (Apr–Oct 2026), Googlebot made ~10x the requests of `OAI-SearchBot`
+  (862M vs. 83M), ~2.9x all three OpenAI bots combined. OpenAI confirmed
+  its own index in October 2026, and free-tier ChatGPT draws mostly from
+  it, so look for `OAI-SearchBot` hits on important pages in server logs.
 
 These crawlers exist to help the LLM understand/summarize content
 rather than to rank it — they generally don't need access to
@@ -383,3 +394,4 @@ protection rules aren't 403ing agent fetches unintentionally. See
 - [[ahrefs-robots-txt-guide]] — Practical implementation details, trailing-slash syntax gotchas, common mistakes
 - [[sel-ai-optimization-content-for-search-and-agents]] — the source for the extended AI-bot-name table and three-category allow/disallow template above
 - [[openai-publishers-developers-faq]] — OpenAI's first-party clarification of OAI-SearchBot vs GPTBot vs ChatGPT-User, the noindex/Atlas link-surfacing nuance, and the `utm_source=chatgpt.com` referral parameter
+- [[ahrefs-how-to-get-cited-by-chatgpt-2026]] — 5.54% of sites block OAI-SearchBot; Googlebot vs. OpenAI crawl volume.

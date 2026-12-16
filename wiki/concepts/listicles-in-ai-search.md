@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Listicles in AI Search
@@ -191,6 +191,20 @@ them out ([[geohunter-paid-geo-network-2026]]; see
 [[paid-geo-networks]]). It supports the fan-out mechanism above: these
 titles are built to match what engines search for.
 
+## "Best of" pages by engine, and best-of videos (2026-12-16)
+
+- **Gemini and Copilot lean hardest on "best of" pages.** In US
+  finance/insurance recommendation prompts, 39% of Gemini-cited pages had a
+  "best of"/"top" style URL vs. 23% of pages only other engines cited;
+  counted per engine, Copilot was highest (51%) and ChatGPT lowest (19%)
+  ([[otterly-gemini-quoted-passage-position-2026]]). On a Money.com
+  home-insurance ranking, Gemini quoted the key takeaways, short list of
+  picks and per-company sections, almost nothing below them.
+- **The video version of the listicle wins too.** Review and best-of videos
+  are 7.5% of cited B2B YouTube videos but 24.3% of citations, and 258 of
+  the 300 most-cited B2B videos are reviews
+  ([[airops-youtube-ai-search-b2b-2026]]). See [[video-seo]].
+
 ## Practical synthesis
 
 1. **Third-party listicles are the validated lever**: identify the
@@ -225,3 +239,5 @@ titles are built to match what engines search for.
   self-promotional content runs afoul of.
 - [[otterly-top-1-percent-cited-pages-2026]] — top-1% cited pages vs. once-cited pages.
 - [[geohunter-paid-geo-network-2026]] / [[paid-geo-networks]] — coordinated paid listicles in the wild.
+- [[otterly-gemini-quoted-passage-position-2026]] — "best of" URL share by engine and which listicle sections Gemini quotes.
+- [[airops-youtube-ai-search-b2b-2026]] — review and best-of videos' outsized share of B2B YouTube citations.

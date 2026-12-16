@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-11-06
+updated: 2026-12-16
 ---
 
 # Parametric Memory vs. Web-Search Grounding
@@ -98,6 +98,19 @@ DEJAN's SEO reading ([[dejan-generative-self-retrieval-2026]]):
   ChatGPT's `system2` path reaches Reddit, web-PDF and YouTube engines
   that `system1` doesn't ([[chatgpt-vertical-retrieval-engines]]).
 
+## Coding agents: memory plus the project, almost no grounding (2026-12-16)
+
+Coding agents sit at the memory end of this spectrum. In 2,877 Claude Code
+runs, the agent went online in only 3% of runs, usually to check pricing
+or docs for a product it had already named; the rest of its context came
+from reading the project's own files
+([[tryprofound-how-claude-code-recommends-developer-tools-2026]]). Claude
+Code linked an external page in 27 of 555 answers, against 377 for Codex
+([[amplifying-codex-vs-claude-code-december-2026]]). For tool vendors,
+that makes parametric memory (plus what's in the repo) the main lever on
+Claude Code, and grounding a bigger lever on Codex. See
+[[ai-coding-agent-tool-selection]].
+
 ## Implications for SEO/AEO
 
 - **Widely and consistently mentioned brands** get answered from
@@ -127,3 +140,4 @@ DEJAN's SEO reading ([[dejan-generative-self-retrieval-2026]]):
 - [[grounding-snippets]] and [[query-fanout]] — the retrieval side in
   detail.
 - [[topical-authority-in-ai-search]] — "Memory is the upstream input": remembered brands get live-searched 3.2× more often ([[geosurge-model-memory-predicts-search-2026]]).
+- [[tryprofound-how-claude-code-recommends-developer-tools-2026]] — Claude Code picks tools from memory and the project, rarely the web.

@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-09
+updated: 2026-12-16
 ---
 
 # SaaS Pricing Page Checklist
@@ -72,6 +72,11 @@ over ([[storylane-saas-pricing-page-design-2026]]):
       per-outcome definition is the model.
 - [ ] **Overage behaviour stated:** what happens past a limit (blocked,
       billed at $X, alert first).
+- [ ] **Each price sits next to its plan name and billing interval** in the
+      same sentence or table cell ("Pro: $X per seat per month, billed
+      annually"). In Peec's data, 16% of AI pricing errors used the right
+      number on the wrong plan or interval, and similar plan names make it
+      worse ([[peec-ai-pricing-contradictions-2026]]).
 - [ ] Monthly price visible, not only the annual figure behind a toggle.
 - [ ] Billing cadence and contract length stated separately in visible
       text. (Schema has no clear property for payment frequency; see §5.)
@@ -221,3 +226,4 @@ first.
 - [[saas-seo-strategy]] — BoFu page types, alternatives pages.
 - [[technical-seo-audit-checklist]] — JS rendering and crawler checks.
 - [[ai-shortlist-effect]] — why pricing accuracy changes selection.
+- [[peec-ai-pricing-contradictions-2026]] — how AI answers get prices wrong, by platform and price type.

@@ -1365,3 +1365,35 @@ enumeration with no call-frequency data, not a measured study.
 ## 2026-12-03 — Siege Media: first 143-site benchmark of Search Console AI clicks (median AI CTR 1.07% vs. 1.46% regular)
 
 [[siege-google-ai-ctr-143-sites-2026]] · updated [[aio-ctr-impact]]
+
+## 2026-12 — Amplifying December rerun: Codex and Claude Code change top picks in 9 of 12 categories; Claude Code drops Bun, Codex's Statsig share halves (Opus 5.5, GPT-6.2 Sol)
+
+[[amplifying-codex-vs-claude-code-december-2026]] · updated [[ai-coding-agent-tool-selection]] (parent-company affinity marked time-bound), [[optimizing-for-coding-agent-recommendations]]
+
+## 2026-12-08 — Ahrefs: cited ChatGPT pages 2x+ as likely to hold a clear answer passage; answer-first (BLUF) didn't predict citation; 5.54% of sites block OAI-SearchBot
+
+[[ahrefs-how-to-get-cited-by-chatgpt-2026]] · updated [[chunkability]], [[geo-content-optimization-tactics]], [[ai-citation-landscape]], [[robots-txt-strategy]], [[llms-txt]]
+
+## 2026-12-09 — Usermaven: median site lost 28% of organic search visits autumn 2024 → autumn 2026, gaining ~2 AI visits per 100 lost (554 sites)
+
+[[usermaven-organic-search-traffic-benchmark-2026]] · updated [[seo-reporting]], [[ai-traffic-scale-vs-hype]], [[aio-ctr-impact]]
+
+## 2026-12-10 — Foundation × AirOps: AI Overviews cite YouTube in 55.3% of B2B answers, AI Mode 33.2%, every other engine under 0.5% (data Oct 31 – Nov 9)
+
+[[airops-youtube-ai-search-b2b-2026]] · updated [[video-seo]], [[video-seo-checklist]], [[ai-citation-landscape]]
+
+## 2026-12-10 — Profound: Claude Code reads the project and recommends from memory, going online in 3% of 2,877 runs (data Nov 23–28)
+
+[[tryprofound-how-claude-code-recommends-developer-tools-2026]] · updated [[ai-coding-agent-tool-selection]], [[optimizing-for-coding-agent-recommendations]]
+
+## 2026-12-11 — OtterlyAI: 58% of Gemini's quoted passages start in the first third of the page; lists and tables not favored (data Sep 1–30)
+
+[[otterly-gemini-quoted-passage-position-2026]] · updated [[chunkability]], [[geo-content-optimization-tactics]]
+
+## 2026-12-11 — Peec AI: pricing is 38.5% of AI-answer contradictions of company facts; 6.06% of pricing claims contradicted (data Oct–Nov)
+
+[[peec-ai-pricing-contradictions-2026]] · updated [[ai-pricing-visibility-audit]], [[saas-pricing-page-checklist]]
+
+## 2026-12-14 — SparkToro: GA4 misattributed 21.3% of sessions in a controlled test; credited Claude for 0 of 63 sessions
+
+[[sparktoro-dark-traffic-study-2026]] · updated [[ai-traffic-scale-vs-hype]], [[ai-visibility-measurement-methodology]]

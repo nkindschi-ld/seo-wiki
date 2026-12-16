@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Optimizing for Coding Agent Recommendations
@@ -124,6 +124,12 @@ disagreement. Two implications:
   platform-affiliated incumbent on a given agent, expect a structural
   headwind on that agent specifically, and weight your effort toward
   agents without that conflict.
+  _Update 2026-12-16: the December rerun
+  ([[amplifying-codex-vs-claude-code-december-2026]]) found this fading in
+  newer models. Claude Code moved from Bun to Node.js, and Codex's Statsig
+  share halved (27% → 12%). Re-check per model release instead of treating
+  the headwind as permanent; see Conflicting Evidence on
+  [[ai-coding-agent-tool-selection]]._
 - **Awareness isn't the bottleneck once you're mentioned as an
   alternative.** If an agent already mentions your tool at a healthy
   rate but rarely picks it primary, the fix is unlikely to be more
@@ -154,6 +160,13 @@ product rather than a better dedicated tool, the fix is unlikely to be
 more training-data presence; consider whether your own product should
 bundle an adjacent capability, or lean into positioning that reframes
 the bundle as the wrong default for the user's actual case.
+
+December 2026 numbers ([[amplifying-codex-vs-claude-code-december-2026]],
+60 feature-flag answers per agent): custom code 42% (Claude Code) and 48%
+(Codex), PostHog 18% on both (up from 8%–10% in March), LaunchDarkly 0%
+and 1.7%. When Codex linked Statsig's docs, it still picked PostHog in 9 of
+17 answers, citing the ability to start with flags and add experiments in
+the same tool. The bundle argument is still winning.
 
 ## 10. Know your hardcoded-integration status, separately from your model-pick status
 
@@ -216,6 +229,38 @@ not claims. Start with the pages agents request most in your logs, which
 may not be your top human pages. Pairs with points 2 (stale training data)
 and 3 (an unattended getting-started path).
 
+## 13. Get into the project the agent is reading: platforms, templates, partners
+
+Claude Code reads the repo before it picks, and over 70% of its tool calls
+are file reads; it went online in only 3% of 2,877 runs
+([[tryprofound-how-claude-code-recommends-developer-tools-2026]]). Its
+reasons are mostly tied to what's already in the project, and it often
+cites a platform's marketplace or a partner's recommendation (Vercel
+Marketplace → Neon/Upstash; Anthropic's recommendation → Voyage AI).
+
+- **Be in the marketplaces of the platforms your buyers deploy on** (Vercel,
+  Cloudflare, Netlify, Supabase, AWS) with a one-click or auto-wired
+  integration. The agent repeats "connects automatically" as a reason.
+- **Get into starter templates and boilerplates** for the stacks you
+  target. The template a project started from is one of the things the
+  agent reads.
+- **Earn partner recommendations** from the model vendor and from
+  adjacent vendors already in the stack (docs pages that say "we
+  recommend X for Y").
+- **Write prompts that ask for a choice when you test.** Prompts that ask
+  the agent to pick, name a product type, or need an outside service are
+  the ones that produce picks; generic "add X" prompts often produce custom
+  code or no pick.
+- **Check what the agent remembers** by asking it directly what it knows
+  about your product and features. Memory is slow to change; the project
+  route is faster.
+
+This is the soft, business-development version of point 10's hardcoded
+integrations. It applies most to Claude Code; Codex reads and links the web
+far more (external links in 377 of 555 December answers vs. 27 for Claude
+Code, [[amplifying-codex-vs-claude-code-december-2026]]), so point 6's
+comparison-page lever matters more there.
+
 ## See also
 
 - [[ai-coding-agent-tool-selection]] — the underlying concept and study
@@ -251,3 +296,5 @@ and 3 (an unattended getting-started path).
   steer them (2026-12-14).
 - [[mintlify-who-reads-developer-docs-2026]]: which agents read
   developer docs (2026-12-14).
+- [[amplifying-codex-vs-claude-code-december-2026]]: December rerun; parent-company affinity fading, PostHog still winning flags (points 7 and 9).
+- [[tryprofound-how-claude-code-recommends-developer-tools-2026]]: the project-first, partner-steered pick behind point 13.

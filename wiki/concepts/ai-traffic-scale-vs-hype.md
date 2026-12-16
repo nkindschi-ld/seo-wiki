@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-19
+updated: 2026-12-16
 ---
 
 # AI Traffic Scale vs. the Hype
@@ -126,11 +126,41 @@ influence, so the visit-share figures on this page measure AI as a
 - Per [[tryprofound-ai-mention-effect]] (2026-07), only **~2.5%** of
   visits that follow an AI mention carry trackable AI-referral
   parameters; over 97% are untagged.
+- Per [[sparktoro-dark-traffic-study-2026]] (2026-12, controlled test with
+  known sources), the undercount is uneven by assistant: GA4 credited
+  **Claude for 0 of 63 sessions**, ChatGPT for 78 of 87 and Perplexity for
+  57 of 62. Claude's referrals land as direct, so a referral report will
+  rank Claude well below what it actually sends.
 
 This doesn't overturn the scale check above: AI tools are still small as
 a direct traffic channel. It means the gap between AI's measured traffic
 and its real influence on visits is larger than referral data shows. See
 [[aio-ctr-impact]] for the fuller write-up of both studies.
+
+## Same-site check: AI referrals don't replace lost search (2026-12-16)
+
+[[usermaven-organic-search-traffic-benchmark-2026]] tracked the same 554
+small and mid-sized websites over the same six autumn weeks in 2024, 2025
+and 2026:
+
+- The median site lost **28% of organic search visits** over two years
+  (−11%, then −19%).
+- AI assistant visits grew about ninefold into 2025, then **leveled off**
+  (66,352 → 61,784 across the sites; +1.8% after excluding a nine-day
+  ChatGPT tag outage).
+- Sites gained about **2 recognized AI visits for every 100 search visits
+  lost** (median of 363 losing sites). Only 3% recovered the full loss
+  from AI.
+- In 2026 the median site got 2 AI visits per 100 organic visits; only 19%
+  of sites got 1% or more of all sessions from AI. The rising "AI share of
+  organic" ratio is mostly the denominator shrinking.
+
+This is the strongest same-site evidence in the wiki for the scale check
+on this page. It doesn't show AI is harmless to search traffic: an AI
+answer can remove the need to click without sending a visit of its own,
+and some AI-driven visits land as direct (above). Direct grew 45% at the
+median site, though it grew least where search fell most, so it isn't a
+simple relabeling.
 
 ## Influence precedes search — search converts, it doesn't create
 
@@ -222,3 +252,5 @@ search share rather than competing against it.
 - [[similarweb-downstream-impact-of-ai-visibility-2026]] and
   [[tryprofound-ai-mention-effect]] — the AI-referral undercounting
   findings in the attribution caveat above.
+- [[usermaven-organic-search-traffic-benchmark-2026]] — same-site organic loss vs. AI gain, 2024–2026.
+- [[sparktoro-dark-traffic-study-2026]] — per-platform GA4 attribution test (Claude 0 of 63).

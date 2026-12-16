@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [aeo, seo]
-updated: 2026-11-12
+updated: 2026-12-16
 ---
 
 # AI Pricing Visibility Audit
@@ -28,6 +28,23 @@ answers come from.
   enough pricing claims to judge, it's their worst topic. On pricing,
   claims citing earned media are wrong about 12% of the time, and even
   the brand's own site about 5%.
+  A second vendor agrees ([[peec-ai-pricing-contradictions-2026]], ~50K
+  claims, 2,000+ brands, Oct–Nov 2026): pricing is 38.5% of claims that
+  contradict a company's own stated facts, and 6.06% of pricing claims
+  contradict one vs. 1.35% for features. Every platform gets pricing wrong
+  2.4–3.1x more often than other facts. Pricing contradiction rates:
+  ChatGPT 4.28%, Gemini 5.44%, Perplexity 6.17%, AI Mode 6.83%, Claude
+  Sonnet 5 7.21%, AI Overviews 7.58%; on subscription plans, AIO (10.5%)
+  and Claude Sonnet 5 (11.5%) are worst.
+- **The most common error isn't a made-up number.** Per Peec, 41% of
+  pricing contradictions use a number the company doesn't list, 34% have
+  no number at all (wrongly saying a fee applies or something is free),
+  and **16% use the right number on the wrong plan, interval or
+  condition**. List prices (12.2%) and fees (10.9%) have the highest
+  contradiction rates. About 1% of pricing facts (the ones with
+  thresholds, conditions or several plans) cause 27.5% of pricing
+  contradictions. Errors run in both directions (22% too low, 19% too
+  high).
 
 - **Your pricing page is usually cited, but rarely first.** It appears
   in 46% of AI pricing answers but is the *first* citation in only
@@ -209,6 +226,13 @@ More than one can be true at once.
       absence is explained explicitly
 - [ ] Billing mechanics documented (billable events, minimums,
       overages, cancellation, regional pricing)
+- [ ] Each plan's name, price, billing interval and inclusions stated
+      together in one place, so a price can't be attached to the wrong
+      plan ([[peec-ai-pricing-contradictions-2026]])
+- [ ] Conditions stated as plainly as amounts: what's free, which fees
+      apply, thresholds. Check accuracy on these too, not just on numbers
+- [ ] The few conditional pricing facts (thresholds, multi-plan rules)
+      checked first; they produce most errors
 - [ ] Tables with explicit units; descriptive headings; self-contained
       paragraphs
 - [ ] "Best for X" and other evaluation language present
@@ -225,8 +249,11 @@ More than one can be true at once.
 
 ## Limits of the evidence
 
-- Both sources are from one vendor (Profound sells AI-visibility and
-  FactCheck tooling).
+- The original two sources are from one vendor (Profound sells
+  AI-visibility and FactCheck tooling). Peec (2026-12) is a second vendor
+  with the same headline finding; its "contradiction" means the answer
+  disagrees with the company's own stated facts, which may themselves be
+  stale.
 - The visibility study used one prompt template, a two-week window,
   and large well-known companies only.
 - The accuracy data comes from FactCheck customers, and the post
@@ -257,3 +284,4 @@ More than one can be true at once.
   story is the one being cited.
 - [[ai-answer-volatility]] — sizes the run-to-run variation the step-1 baseline is meant to smooth; first-citation position is noisier than presence
 - [[agent-experience-ax]] — readable own pages raise pricing accuracy and recommendation strength in agent answers
+- [[peec-ai-pricing-contradictions-2026]] — second-vendor pricing-accuracy data: contradiction rates by platform and price type, and the right-number-wrong-plan failure.

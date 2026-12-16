@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Writer's SEO Checklist: Blog Posts
@@ -32,9 +32,11 @@ proof, and make it easy to lift out.
 ## Writing the post
 
 - **Answer the question in the first paragraph** (2–4 sentences), then
-  explain. Don't bury the answer under a long intro. *Why: 44% of AI
-  citations come from the first 30% of a page. If the answer isn't near
-  the top, it may never be seen.*
+  explain. Don't bury the answer under a long intro. *Why: readers want
+  it, and AI tools quote the top of a page most (44% of citations come from
+  the first 30%). What actually separated cited from skipped pages in one
+  ChatGPT study was having a passage that fully answers the question, not
+  where it sat, so make sure the answer is there and stands on its own.*
 - **Write headings as questions or plain statements** a reader would
   actually search (e.g. "What is a feature flag?" not "Diving In"). *Why:
   AI tools match your headings against the reader's question and clever
@@ -121,7 +123,11 @@ This is the plain-language, writer-facing distillation of
 for the evidence, caveats, and the tactics that didn't make this list.
 
 - **Answer-first / 44%-of-citations-from-the-first-30%** —
-  [[growth-memo-why-proprietary-data-is-your-most-defensible-asset]]
+  [[growth-memo-why-proprietary-data-is-your-most-defensible-asset]]; qualified by [[ahrefs-how-to-get-cited-by-chatgpt-2026]] (answer-first
+  didn't raise ChatGPT citation odds; a full answer passage did) and
+  [[otterly-gemini-quoted-passage-position-2026]] (58% of Gemini quotes
+  from the first third). See Conflicting Evidence on [[chunkability]].
+  _Updated 2026-12-16._
 - **Named author over brand account (8.5 vs. 5.5 avg citations per URL;
   LinkedIn data, not blogs)** — [[otterly-linkedin-ai-citations-study-2026]].
   _Corrected 2026-11-12: this line previously gave "~92% vs. ~8%". That's

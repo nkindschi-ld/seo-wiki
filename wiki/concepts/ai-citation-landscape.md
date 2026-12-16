@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # AI Citation Landscape
@@ -272,6 +272,12 @@ list like .gov/.edu.
   Evidence entry since the ChatGPT figure is directionally consistent
   and only the Gemini number diverges sharply, but flagged here pending
   a source that reconciles the two.
+  **B2B data point (2026-12-16)**: [[airops-youtube-ai-search-b2b-2026]]
+  (20.1M B2B answers, Oct 31–Nov 9, 2026) puts Gemini, Perplexity,
+  Copilot, ChatGPT and Claude all **under 0.5% of B2B answers citing
+  YouTube**, against 55.3% on AI Overviews and 33.2% on AI Mode. That
+  sides with Otterly's low Gemini figure, but conflicts sharply with
+  Otterly's 38.7% for Perplexity. Logged in Conflicting Evidence below.
 
 ### Profound's ChatGPT/Google AI Overviews/Perplexity citation breakdown (2026-07-23 addendum)
 
@@ -1475,6 +1481,18 @@ traffic profile.
   update) suggest the effect is also *query*-dependent: dates matter
   most on queries that ask for recent information. One safe rule from
   that data: never show a future date, which got cited 0% of the time.
+  - New data point, leans fresh (2026-12-16):
+    [[ahrefs-how-to-get-cited-by-chatgpt-2026]] (~760 ChatGPT answers,
+    Oct–Nov 2026, GPT-6 Luna). Of pages showing a date, 64% of cited
+    pages were published or updated in the last 12 months vs. 50% of
+    found-but-skipped pages; with a year in the title, 86% of cited pages
+    showed "2026" vs. 70%. Across ~17M citations, ChatGPT cited URLs 458
+    days newer than Google's. That's the same vendor as the
+    older-is-cited-more finding above, with a newer model and a
+    cited-vs-skipped design, so it weakens the Ahrefs side of this
+    conflict. The author notes fresher pages may simply cover the topic
+    better. Still unresolved; on ChatGPT specifically, the evidence now
+    leans toward recency helping.
 
 - **Claim**: do third-party review platforms (G2, Capterra) or a vendor's
   own self-description drive AI *recommendations*?
@@ -1610,6 +1628,26 @@ traffic profile.
   - **Current best guess**: full entry, with a possible SerpAPI
     reconciliation, on [[chatgpt-vertical-retrieval-engines]]. Flagged
     **unresolved**. (Filed during the 2026-11-12 lint.)
+
+- **Claim**: how often Perplexity (and other non-Google engines) cite
+  YouTube.
+  - Supported (high) by: [[otterly-youtube-ai-citation-study-2026]]
+    (2026, 100M+ citation instances, 6 engines, 30 days): YouTube is 38.7%
+    of Perplexity's citations, 36.6% of AI Overviews', 4.4% of ChatGPT's,
+    0.2% of Gemini's.
+  - Contradicted by: [[airops-youtube-ai-search-b2b-2026]] (2026-12-10,
+    20.1M B2B answers, non-branded tracked questions, Oct 31–Nov 9 2026):
+    Perplexity, Gemini, Copilot, ChatGPT and Claude each cite YouTube in
+    under 0.5% of B2B answers, against 55.3% on AI Overviews and 33.2% on
+    AI Mode.
+- **Current best guess**: the two agree on Google surfaces being the heavy
+  YouTube citers and disagree hard on Perplexity. Units differ (share of
+  citations vs. share of answers) but that can't explain 38.7% vs. under
+  0.5%; the query mix probably does (AirOps is B2B buyer-journey questions
+  only; Otterly's set isn't B2B-specific and may include more
+  video-friendly consumer topics). For B2B video planning, lean on AirOps:
+  target AI Overviews and AI Mode, and don't expect Perplexity or ChatGPT
+  to cite the video. Flagged unresolved.
 
 ## Conflicting Evidence — resolved
 
@@ -1763,3 +1801,5 @@ traffic profile.
   [[peec-ai-chatgpt-leak-citations-2026]],
   [[terra-cortiz-query-fanout-audit-2026]],
   [[geohunter-paid-geo-network-2026]].
+- [[airops-youtube-ai-search-b2b-2026]] — YouTube citation rates by engine for B2B answers (2026-12-16).
+- [[ahrefs-how-to-get-cited-by-chatgpt-2026]] — ChatGPT cited-vs-skipped freshness data (2026-12-16).

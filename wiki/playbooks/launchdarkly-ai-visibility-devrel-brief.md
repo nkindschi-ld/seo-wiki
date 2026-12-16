@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-16
 ---
 
 # LaunchDarkly AI-Visibility DevRel Brief (~15 min)
@@ -35,6 +35,11 @@ coding agents and LLM chat/search, and where DevRel plugs in. Built on
   a ~38% mention rate** ([[ai-coding-agent-tool-selection]]). Agents know
   the *old* LD and still pass us over — the research calls this "**known
   but rejected**," *worse* than being invisible.
+- Still true in December, on newer models
+  ([[amplifying-codex-vs-claude-code-december-2026]], Opus 5.5 and GPT-6.2
+  Sol, 60 feature-flag answers each): LaunchDarkly was the pick in **0 of
+  60 Claude Code answers and 1 of 60 Codex answers**. Custom code led
+  (42% / 48%) and PostHog rose to 18% on both. _(Added 2026-12-16.)_
 - This isn't unique to us — it's the dominant pattern. A cross-vertical
   study ([[victorious-q2-2026-quarterly-search-report]], 175 brands, 8
   platforms) found **96% of brands are described accurately by AI but
@@ -105,6 +110,14 @@ DevRel touches all four as a contributor/quality layer.
   repos and watch — can the agent install, configure, and reach a working
   flag *or a governed AgentControl config* unattended? Treat agent
   success rate as a first-run metric.
+- **Be in the project before the agent picks.** Claude Code reads the repo
+  first and went online in only 3% of 2,877 runs; it often picks from a
+  platform's marketplace or a partner's recommendation
+  ([[tryprofound-how-claude-code-recommends-developer-tools-2026]]).
+  Marketplace listings (Vercel, Cloudflare and similar), starter templates
+  and partner docs that recommend LD are routes into the pick
+  ([[optimizing-for-coding-agent-recommendations]] point 13). _(Added
+  2026-12-16.)_
 
 **Play 2 — Get into the training data**
 - Idiomatic LD examples in the stacks agents build in (Next.js/TS,
