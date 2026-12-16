@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # AI Answer Volatility
@@ -50,6 +50,21 @@ prompts, ChatGPT and Google AI Overviews, 70k+ responses).
   Gemini 3.5 Flash and got 3.6 Flash. Log the served model version
   with every run.
 
+- **Daily citation churn on ChatGPT is high but self-correcting.** 59% of
+  ChatGPT citations were gone the next day; about half returned within
+  three days and three quarters within 20 days
+  ([[ahrefs-how-to-get-cited-by-chatgpt-2026]], Ahrefs citation stability
+  study, not separately ingested).
+- **Gemini changes the sentence, not the section.** Pages cited on 5+ days
+  had a typical 10 different passages quoted over a month, mostly from the
+  same few sections; 4 in 10 pages cited for a question appeared on only
+  one day ([[otterly-gemini-quoted-passage-position-2026]], Sep 2026).
+- **Cited YouTube videos are stickier.** On AI Overviews, 44.5% of B2B
+  question–video pairs (61.0% weighted by citations) were still cited two
+  weeks later; AI Mode 43.8% (56.7%)
+  ([[airops-youtube-ai-search-b2b-2026]], lower bounds because of a
+  late-October format change).
+
 ## Measurement implications
 
 - Don't report single-run screenshots or exact-match rank as AI
@@ -60,6 +75,9 @@ prompts, ChatGPT and Google AI Overviews, 70k+ responses).
 - Classify brands per prompt as core / tail / absent; moving from tail
   to core is the meaningful win.
 - Treat position-1 changes as noise unless they persist.
+- On Gemini, count distinct pages and days cited, not inline links: one
+  answer shows ~10 links to ~3 pages
+  ([[otterly-gemini-quoted-passage-position-2026]]).
 - A 14-day window predicted the next 14 days' leader reasonably well
   (79–85% presence), which suggests two weeks as a usable minimum
   baseline. This is an inference from one study, not a tested rule.

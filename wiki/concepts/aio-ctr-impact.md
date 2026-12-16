@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # AIO Impact on Google CTR
@@ -69,6 +69,15 @@ The researchers frame this as a possible leveling-off / "new normal"
 rather than a full recovery to pre-AIO baselines. Non-AIO queries
 improved over the same period too (2.8% → 3.8% organic CTR, Jan 2025 to
 Feb 2026), suggesting broader dynamics beyond just AIO-specific recovery.
+
+_Context added 2026-12-16:_ the CTR rebound didn't show up as a traffic
+recovery in same-site session data.
+[[usermaven-organic-search-traffic-benchmark-2026]] found the median site's
+organic sessions 9%–21% below the prior year in every week from October
+2025 to February 2026, and −19% from autumn 2025 to autumn 2026. Different
+metrics (CTR on AIO-affected queries vs. total organic sessions across all
+engines), so not a contradiction, but don't read the CTR rebound as
+traffic coming back.
 
 ## A critical measurement lesson: separate impressions from clicks
 
@@ -537,3 +546,4 @@ floors, not predictions.
 - [[xu-measuring-google-ai-overviews-2026]] — the WashU academic audit
   behind the publisher-ad/click-loss economics, the Agarwal & Sen
   38%-click-reduction figure (a different metric from Seer's), and the 13.7% activation data point above.
+- [[usermaven-organic-search-traffic-benchmark-2026]] — same-site organic sessions 2024–2026; context for the early-2026 CTR rebound.

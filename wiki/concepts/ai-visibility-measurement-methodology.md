@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # AI Visibility Measurement Methodology
@@ -33,6 +33,35 @@ Steps to isolate AI traffic from your analytics:
 1. **Identify AI referrers** — Look for traffic from known AI systems' traffic patterns (ChatGPT, Gemini, Perplexity, Claude, Google AI Overviews)
 2. **Implement custom tracking parameters** — Use UTM codes or custom URL parameters on content likely to be cited by AI systems to separate AI-driven visits from organic search
 3. **Analyze traffic characteristics** — AI-sourced traffic often shows distinct patterns (unusual referrer headers, query patterns, time-of-day distribution) vs. search engine traffic
+
+### Which AI referrals analytics can't see (2026-12-16)
+
+Step 1 above assumes AI tools pass a referrer. A controlled GA4 test with
+known sources ([[sparktoro-dark-traffic-study-2026]]) shows that holds for
+some assistants and not others:
+
+- **ChatGPT** credited 78 of 87 sessions and **Perplexity** 57 of 62, but
+  **Claude 0 of 63**. Claude clicks land as direct.
+- Other platforms GA4 missed entirely: Slack, Vimeo and Twitch (0% credit);
+  TikTok was 84% direct/unknown, Reddit 26%. Links in X DMs were credited
+  2 of 12 times vs. 112 of 112 from public posts.
+- Overall GA4 recorded 21.3% of sessions as direct/unknown.
+
+So a referral segment will under-report Claude specifically. Options: put
+UTM-tagged links where you control them (docs, READMEs, shared links),
+watch direct traffic to deep pages, and ask new signups how they found you.
+Same-site data puts recognized AI visits at about 2 per 100 organic visits
+at the median site ([[usermaven-organic-search-traffic-benchmark-2026]]),
+with direct growing to 59% of sessions.
+
+### Counting Gemini citations: pages × days, not links (2026-12-16)
+
+Gemini creates a separate inline link for every passage it quotes, so a
+typical answer shows ~10 links to only ~3 distinct pages, and its raw link
+counts run about 3x other engines' for the same number of sources
+([[otterly-gemini-quoted-passage-position-2026]]). Count distinct pages
+cited and the number of days each appears over several weeks; 4 in 10
+pages cited for a question appeared on only one day of the month.
 
 ### The CTR Baseline
 
@@ -149,3 +178,5 @@ Understanding *why* to measure AI visibility:
 - [[bing-ai-performance-report]] — Bing's own native citation-tracking tool for Copilot/Bing AI summaries, including the Intents/Topics/Citation Share/Compare preview capabilities
 - [[ai-answer-volatility]] — how much AI answers churn run to run and day to day; why presence over a ~2-week window beats single-run snapshots
 - [[siege-google-ai-ctr-143-sites-2026]] — first multi-site benchmark of Search Console AI clicks.
+- [[sparktoro-dark-traffic-study-2026]] — GA4 attribution by platform, including Claude 0 of 63.
+- [[otterly-gemini-quoted-passage-position-2026]] — why Gemini link counts overstate visibility.

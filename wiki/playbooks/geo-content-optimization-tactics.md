@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 
@@ -182,6 +182,13 @@ a measurable axis), not data dumps or narrative-buried stats.
   states the same figure ("44% of AI citations come from the first 30%
   of a page") from a separate analysis — two independent sources
   converging on the same number.
+  _Qualified 2026-12-16:_ the concentration holds on Gemini too (58% of
+  quoted passages start in the first third,
+  [[otterly-gemini-quoted-passage-position-2026]]), but Ahrefs found
+  answer-first pages no more likely to be cited by ChatGPT than skipped
+  pages ([[ahrefs-how-to-get-cited-by-chatgpt-2026]]). Leading with the
+  result is still the right default; just don't promise it raises citation
+  odds. See Conflicting Evidence on [[chunkability]].
 - **Owning the data doesn't guarantee the citation.** Per
   [[growth-memo-why-proprietary-data-is-your-most-defensible-asset]], an
   aggregator can repackage someone else's original research into a
@@ -2156,6 +2163,49 @@ despite good HTML-page performance.
   that never fire. Optimize for the *structural* insight (format and freshness
   are routing decisions) rather than targeting `labrador-stem` specifically.
 
+## What separated cited from skipped pages on ChatGPT and Gemini (2026-12-16)
+
+Two passage-level studies from December 2026, one per engine:
+
+**ChatGPT** ([[ahrefs-how-to-get-cited-by-chatgpt-2026]], ~760 answers
+from GPT-6 Luna, cited vs. found-but-skipped pages):
+
+- **Have a passage that fully answers the question.** 54% of cited pages
+  had one vs. 22% of skipped pages; pages scored as the best answer in a
+  list were cited 71% of the time vs. 48% on average. Covering the topic
+  isn't the same as answering it.
+- **Match the title to the question and its fan-outs.** ChatGPT sees a
+  title, snippet and URL before deciding what to open.
+- **Include the evidence words ChatGPT searches for.** Only 0.2% of fan-out
+  searches copied the user's question; it adds terms by question type:
+  "comparison", "review", "specs" for comparisons; "price" for pricing;
+  "policy" for company questions; "evidence", "FDA" for health; "meaning",
+  "definition" for definitions. Put the matching evidence on the page (a
+  spec table, a stated policy, a cited study).
+- **Own the answers about your brand.** 83% of ChatGPT answers to brand
+  questions cited the brand's own site (70% as the first source), so
+  publish pricing, plans, features, integrations and refund policy on
+  readable pages.
+- **Keep it current and say so.** 64% of cited pages with a date were
+  updated in the last 12 months vs. 50% of skipped pages (correlation).
+  Refresh the facts first, then the date and any year in the title.
+- **Expect a slow start.** New pages took a median 76 days to get a first
+  ChatGPT citation (0.87% of ~220K new pages were ever cited).
+- **Keep the answer in the HTML**, not JavaScript-only, and remove
+  banners, breadcrumbs and long alt text above the H1 in case ChatGPT reads
+  only the first ~200 characters.
+
+**Gemini** ([[otterly-gemini-quoted-passage-position-2026]], US
+finance/insurance, Sep 2026):
+
+- **Make 2–5 sections carry the page.** Gemini returns to the same few
+  sections and quotes about a fifth of a page's content.
+- **Don't reformat for Gemini.** Lists and tables got no more than their
+  share of quotes.
+- **Comparison and "best of" pages were over-represented** (39% of
+  Gemini-cited pages had a "best of"/"top" URL vs. 23% of other-engine-only
+  pages), on mostly recommendation prompts. Substance beats format.
+
 ## Checklist for a page you want cited by AI answer engines
 
 - [ ] Does every non-trivial claim have a citation to a credible source?
@@ -2195,3 +2245,8 @@ tactics above.
 [[otterly-top-1-percent-cited-pages-2026]],
 [[semrush-ai-citations-social-ugc-2026]],
 [[geohunter-paid-geo-network-2026]], [[paid-geo-networks]].
+
+## Sources added 2026-12-16
+
+[[ahrefs-how-to-get-cited-by-chatgpt-2026]],
+[[otterly-gemini-quoted-passage-position-2026]].

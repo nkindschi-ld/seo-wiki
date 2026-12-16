@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-16
 ---
 
 Why / when to use this: use when setting up or refreshing recurring
@@ -114,6 +114,53 @@ explaining a drop:
 
 If a drop fails these checks, report it as a data anomaly, not a loss.
 
+## Before reporting an organic traffic decline: benchmark it, then explain it
+
+A falling organic line is now the normal case, so report it against a
+benchmark rather than against 2024. Same-site data from 554 small and
+mid-sized websites ([[usermaven-organic-search-traffic-benchmark-2026]],
+same six autumn weeks in 2024, 2025 and 2026):
+
+| Where a site stands | 2025 → 2026 | 2024 → 2026 |
+|---|---|---|
+| Worst tenth | lost >69% | lost >83% |
+| Worst quarter | lost >47% | lost >62% |
+| **Median** | **−19%** | **−28%** |
+| Best quarter | +7% or better | +7% or better |
+| Best tenth | +51% or better | +64% or better |
+
+- **Frame it as position, not loss.** "We lost 15% year over year; the
+  median site lost 19%" is a better-than-typical result. A one-year loss
+  above ~47% is worst-quarter territory and needs its own explanation.
+  Sites that relied on search for more than half their traffic lost 45%;
+  B2B SaaS sites lost 41% (only 30 sites, so a weak comparison).
+- **Don't promise AI referrals will replace it.** Sites gained about 2
+  recognized AI visits per 100 search visits lost, and AI visits barely
+  grew from 2025 to 2026. Report AI referrals as their own small line and
+  judge them by leads and signups, not visit growth.
+- **Show the channel mix, not only totals.** Total sessions at the median
+  site rose 9% while organic fell 28%, because direct grew 45% (direct's
+  share went from 38% to 59%). A flat total can hide a shrinking largest
+  known source.
+- **Explain direct with care.** Some of it is AI and social traffic that
+  analytics can't attribute: GA4 credited Claude for 0 of 63 test sessions
+  and Slack and Vimeo for none ([[sparktoro-dark-traffic-study-2026]]).
+  But direct grew *least* at sites that lost the most search, so don't
+  claim lost search visits are simply showing up as direct.
+- **Run the five diagnostic checks before naming a cause** (from the same
+  source): impressions vs. clicks in Search Console (steady impressions
+  with falling clicks point to SERP/AI answers; falling impressions point
+  to rankings or demand); which pages lost (informational only vs.
+  everything, including product and pricing); branded vs. unbranded clicks;
+  drop dates vs. core updates and your own migrations; and the deep pages
+  direct visitors land on.
+- **Count results, not visits.** If the lost visits were quick-answer
+  searches that never converted, the business cost is smaller than the
+  visit count suggests. Pair the traffic line with organic signups or
+  pipeline over the same period. See also [[aio-ctr-impact]] for
+  AIO-specific CTR data and [[search-console-ai-visibility-analysis]] for
+  Google's AI click data.
+
 ## Presentation best practices
 
 - Use a logical structure aligned to business goals, not a raw metrics
@@ -152,6 +199,10 @@ period.
       engine), not single-run screenshots or "ranked #1 in ChatGPT".
       Exact AI answers almost never repeat day to day; leaders do
       persist ([[ai-answer-volatility]]).
+- [ ] Any organic traffic decline is placed against a benchmark (e.g. the
+      median −19% one-year change in
+      [[usermaven-organic-search-traffic-benchmark-2026]]) and shown next to
+      the channel mix and conversions, not only as a raw delta.
 - [ ] Report ends with recommended next actions, not only problems.
 - [ ] Cadence is fixed and consistent across reporting periods.
 - [ ] Automated/scheduled delivery set up if this is a recurring
@@ -181,3 +232,5 @@ period.
 
 See [[semrush-seo-report]] for the full source writeup, and
 [[nozzle-poisoned-google-serps-2026]] for the rank-drop check.
+- [[usermaven-organic-search-traffic-benchmark-2026]] — same-site organic benchmark (2024–2026) and the five diagnostic checks.
+- [[sparktoro-dark-traffic-study-2026]] — which platforms GA4 can't attribute (Claude, Slack, Vimeo, TikTok, DMs).

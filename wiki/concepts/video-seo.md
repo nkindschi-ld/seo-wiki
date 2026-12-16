@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Video SEO
@@ -109,8 +109,10 @@ surface has to be won separately.
 
 Most of the evidence here lives on other pages. In summary:
 
-- **Which engines cite YouTube.** Google AI Overviews and Perplexity
-  rely on it heavily; ChatGPT, Copilot, Gemini and Claude barely do.
+- **Which engines cite YouTube.** Google AI Overviews and AI Mode rely on
+  it heavily; ChatGPT, Copilot, Gemini and Claude barely do. Perplexity is
+  disputed: heavy in Otterly's data, under 0.5% of B2B answers in AirOps'
+  (see Conflicting Evidence on [[ai-citation-landscape]]).
   Figures and the open Gemini discrepancy: [[ai-citation-landscape]]
   (YouTube sections), [[otterly-youtube-ai-citation-study-2026]],
   [[xu-measuring-google-ai-overviews-2026]]. For B2B software queries,
@@ -123,12 +125,31 @@ Most of the evidence here lives on other pages. In summary:
   and AI Mode cited the brand's new videos, while ChatGPT and Claude
   cited none ([[otterly-blogs-to-video-experiment-2026]],
   [[otterly-social-channels-geo-experiment-2026]]).
+- **B2B YouTube citations on Google's AI (2026-12-16).**
+  [[airops-youtube-ai-search-b2b-2026]] (20.1M B2B answers, Oct 31–Nov 9,
+  2026): AI Overviews cite YouTube in 55.3% of B2B answers and AI Mode in
+  33.2% (B2C 44.1% / 21.1%); every other engine is under 0.5%. On AIO it
+  holds from awareness (63.8%) to purchase (46.5%). Review and best-of
+  videos are 7.5% of cited videos but 24.3% of citations. Brand-owned
+  channels earn 37.7% of B2B YouTube citations (twice the B2C share) and
+  most demo citations. Half of citations go to videos under 1,000 views.
+  5–15 minute videos take 47.5% (cite-weighted median 8.4 min). About half
+  of Google's YouTube citations link to a timestamp (AIO median 60 seconds
+  in, AI Mode 167 seconds); AI Mode lands within 5 seconds of a chapter
+  start 48.8% of the time, and chaptered videos are 26% of cited videos but
+  39% of citations. Intro/hook chapters are cited at 2.3x their share,
+  definitions 1.6x, summaries and outros 0.3x. Measured right after an AIO
+  format change (Oct 27–29) that lifted YouTube's rate, so treat the
+  headline rates as high.
 - **What gets a video cited.** Long-form (94% of citations vs. 5.7% for
   Shorts); chapters, which only Google surfaces cite at the timestamp
   level; longer descriptions (r = 0.31). Views, likes and subscribers
   show no correlation (r ≈ -0.03). Small channels can win. The Otterly
   experiments repeat the no-correlation result (r = -0.05) but disagree
-  on format; see Conflicting Evidence.
+  on format; see Conflicting Evidence. On length, Otterly's largest
+  cited bucket is 10–20 minutes, while AirOps' B2B data peaks at 5–15
+  minutes (median 8.4). The buckets overlap and both rule out very short
+  and very long; roughly 8–15 minutes fits both.
 - **The extracted text is the description and the transcript.** Peec
   documents AI Mode answers built from each
   ([[video-seo-research-brief-2026-11]]). An unreviewed auto-transcript
@@ -196,6 +217,11 @@ and Claude barely cite YouTube, so text docs stay the main path. See
     Gemini and 80% of its AI Mode citations. Its follow-up
     [[otterly-social-channels-geo-experiment-2026]] found the same on
     Google surfaces.
+  - Further support, observational (2026-12-16):
+    [[airops-youtube-ai-search-b2b-2026]] finds brand-owned channels earn
+    37.7% of B2B YouTube citations on Google's AI surfaces. That shows own
+    videos get cited there; it doesn't show they lift the brand's overall
+    AI visibility.
 - **Current best guess**: own video can add citations on Google's AI
   surfaces (Gemini, AIO, AI Mode), not on ChatGPT or Claude. The
   evidence is one uncontrolled single-brand test in a tiny niche, so it
@@ -206,7 +232,9 @@ Open questions tracked on other pages:
 
 - **YouTube's share of AIO citations** ranges from 5.49%
   ([[xu-measuring-google-ai-overviews-2026]]) to 36.6%
-  ([[otterly-youtube-ai-citation-study-2026]]). It's mostly a units
+  ([[otterly-youtube-ai-citation-study-2026]]). AirOps adds 55.3% of B2B
+  answers / 15.6% of B2B citations ([[airops-youtube-ai-search-b2b-2026]],
+  after an Oct 27–29 format change). It's mostly a units
   difference (share of citations vs. share of responses, different
   query sets); the direction agrees. Tracked on
   [[ai-citation-landscape]].
@@ -216,7 +244,9 @@ Open questions tracked on other pages:
   API audit ([[terra-cortiz-query-fanout-audit-2026]]), and videos took
   65% of one test brand's Gemini citations
   ([[otterly-blogs-to-video-experiment-2026]]). Units and query sets
-  differ, so the gap stays open.
+  differ, so the gap stays open. A large B2B dataset leans back low: Gemini
+  cited YouTube in under 0.5% of 20.1M B2B answers
+  ([[airops-youtube-ai-search-b2b-2026]]).
 - **Does publishing video lift brand AI visibility?** A correlation for
   mentions, no measured lift from publishing. Tracked on
   [[ai-visibility-correlation-factors]].
@@ -245,10 +275,14 @@ Open questions tracked on other pages:
   trends by AI platform, Jan–Aug 2026
 - [[terra-cortiz-query-fanout-audit-2026]] — Gemini API YouTube source
   share
+- [[airops-youtube-ai-search-b2b-2026]] — B2B YouTube citations by engine,
+  video type, channel type, length, timestamps and chapters (added
+  2026-12-16)
 
 ## See also
 
 - [[video-seo-checklist]] — the playbook for this page
+- [[video-script-and-production-checklist]] — role-by-role checklist for script writers, presenters and producers
 - [[image-seo-checklist]] — the sibling media-SEO playbook
 - [[geo-content-optimization-tactics]] — YouTube-specific AI citation
   tactics

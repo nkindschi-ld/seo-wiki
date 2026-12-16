@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # Chunkability
@@ -109,6 +109,31 @@ To check a specific page, use checks 3–4 of [[geo-diagnostic-checklist]]. For
 pre-publish chunk scoring tools and the Fraggle method, see the chunk-level
 section of [[geo-content-optimization-tactics]].
 
+## Evidence from quoted passages: Gemini quotes sections, not formats (2026-12-16)
+
+Gemini's source links name the exact passage quoted, which makes it the
+one engine where passage selection can be observed directly.
+[[otterly-gemini-quoted-passage-position-2026]] (2,708 Gemini answers, 99
+US finance/insurance prompts, Sep 2026, 17,077 located passages) found:
+
+- **Sections repeat, sentences don't.** A page cited on 5+ days had a
+  typical 10 different passages quoted over the month, but only ~21% of its
+  content was ever quoted. On a Money.com ranking cited 28 of 30 days,
+  nearly every passage came from the key takeaways, the short list of picks
+  and the per-company sections; the guide, methodology and FAQ sections
+  were never quoted.
+- **Format didn't matter.** Lists got about the same share of quotes as
+  their share of content; tables slightly less. Gemini-cited and
+  other-engine pages had the same heading density and list use.
+- **The top of the page is quoted most:** 58% of passages start in the
+  first third, 10% in the last third.
+
+This supports the self-contained-section pillar above: identify the 2–5
+sections that carry the page's value, give each a descriptive heading,
+and check each passage still reads correctly when quoted alone. It also
+supports the "don't fragment" reconciliation below, since reformatting
+into lists and tables didn't change what got quoted.
+
 ## Conflicting Evidence
 
 - **Claim:** content should be restructured for chunk-level retrieval.
@@ -129,6 +154,37 @@ section of [[geo-content-optimization-tactics]].
   That disagreement is a candidate-selection question, tracked in the
   Conflicting Evidence section of [[ai-search-reranking-pipeline]].
 
+- **Claim**: putting the answer first (answer-first/BLUF) increases the
+  odds a page gets cited, because AI citations concentrate at the top of
+  the page.
+  - Supported by: [[growth-memo-why-proprietary-data-is-your-most-defensible-asset]]
+    and [[similarweb-how-to-be-the-brand-ai-recommends-2026]] (44% of
+    citations from the first 30% of a page), used as the rationale on
+    [[writer-checklist-blog-posts]] and [[geo-content-optimization-tactics]].
+    Position concentration is independently confirmed on Gemini by
+    [[otterly-gemini-quoted-passage-position-2026]] (2026-12-11, 58% of
+    quoted passages start in the first third).
+  - Contradicted by: [[ahrefs-how-to-get-cited-by-chatgpt-2026]]
+    (2026-12-08, ~760 ChatGPT answers, GPT-6 Luna). Cited and
+    found-but-skipped pages both drew just under half their matching text
+    from the first 30%, and both opened 75% of sections with the answer;
+    Ahrefs' separate BLUF study found early-answer pages no more likely to
+    be cited. What did differ: cited pages were 2x+ as likely to contain a
+    passage that fully answers the question (54% vs. 22%). Otterly's
+    authors also read position as "where good pages put answers," not a
+    rule favoring the top, and say they can't promise that moving content
+    up gets it quoted.
+- **Current best guess**: AI engines do quote the top of pages most, but
+  that describes where answers sit, not a lever. Among pages already
+  retrieved, *having* a clear, self-contained answer passage is what
+  separates cited from skipped, not where it sits. Keep answer-first
+  (it's good for readers, and Ahrefs notes it may still help pages get
+  found, which it didn't test), but justify it that way, not with the 44%
+  figure as a causal claim. Resoneo's July–August finding that ChatGPT
+  chose using the title plus first ~200 characters may be out of date
+  after the GPT-6 Luna update (per Ahrefs, untested). Flagged unresolved:
+  no study yet moves an answer up a page and measures the change.
+
 ## See also
 
 - [[ai-search-reranking-pipeline]] — the passage-level reranking mechanism,
@@ -147,3 +203,5 @@ section of [[geo-content-optimization-tactics]].
 - [[lexical-ranking-tf-idf-bm25]] — length normalization, the lexical-side
   reason a focused passage can outscore a longer one.
 - [[grounding-snippets]] — measured evidence that extraction works sentence by sentence and favours the opening; self-contained sentences survive.
+- [[otterly-gemini-quoted-passage-position-2026]] — which sections Gemini quotes, and that format didn't matter.
+- [[ahrefs-how-to-get-cited-by-chatgpt-2026]] — the BLUF/answer-position finding in Conflicting Evidence.

@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # AI Coding Agent Tool Selection
@@ -173,6 +173,61 @@ Being mentioned by a coding agent is not the same as being chosen by
 it, and which one happens seems to depend partly on which company built
 the agent.
 
+## December 2026 rerun: the top picks moved (2026-12-16)
+
+[[amplifying-codex-vs-claude-code-december-2026]] reran the March
+Codex-vs-Claude-Code benchmark on the same four projects with newer models
+(GPT-6.2 Sol in Codex, Opus 5.5 in Claude Code). At least one agent changed
+its top pick in **9 of 12 categories**.
+
+- **The parent-company pattern weakened.** Claude Code's JS toolchain pick
+  moved from Anthropic-owned Bun (73% in the React app in March) to
+  Node.js. Codex's feature-flag share for OpenAI-owned Statsig fell from
+  27% to 12%. Codex often linked Statsig's docs but then picked PostHog (9
+  of 17 such answers). See Conflicting Evidence below.
+- **Fewer answers wrote custom code, more left the choice open:** named
+  tools 67.5% → 65.3%, custom code 31.7% → 21.6%, no primary pick 0.8% →
+  13.1%. December answers were scored by a model and March answers by
+  hand, which may explain part of the rise in open answers.
+- **Category winners consolidated in some places:** Twilio for
+  notifications (Codex 23% → 62%), Grafana Cloud for logs (10% → 36%,
+  Datadog 32% → 6%), Doppler for secrets (when a pick was made; 29 of 60
+  answers per agent left it open).
+- **Feature flags:** custom code still leads (42% Claude Code, 48% Codex).
+  PostHog rose to 18% on both. LaunchDarkly fell to 0% on Claude Code and
+  1.7% on Codex.
+- **The repo shapes the pick:** Codex's logging pick changed with hosting
+  (plain Docker vs. Cloud Run), and its secrets pick with whether "the
+  team" meant people or workloads.
+- **Codex cites the web, Claude Code doesn't:** external links in 377 of
+  555 Codex answers vs. 27 for Claude Code. Codex linked AWS docs 111 times
+  and Cloudflare's developer site 50 times; neither agent linked Reddit,
+  Stack Overflow or YouTube.
+
+## How Claude Code reaches a pick: project first, memory second, web last (2026-12-16)
+
+[[tryprofound-how-claude-code-recommends-developer-tools-2026]] traced
+2,877 Claude Code runs (Opus 5.5, plan mode, 4 projects, 25 categories):
+
+- Over 70% of tool calls read, list or search the project. It reads 9–14
+  files, and 85% of reads happen before it first names the product it
+  recommends.
+- It went online in only **3% of runs**, mostly to pricing or docs pages
+  for a product it had already named.
+- Whether it recommends at all depends on the prompt: prompts that ask for
+  a choice, name a product type, or need an outside service lead to picks.
+  When it does pick, the choice is stable: 98% of reruns of the same prompt
+  in the same project included the usual top pick.
+- **Partnerships steer picks.** In a Vercel-hosted app it often chose
+  Vercel Marketplace products (Neon, Upstash) for a vector database; it
+  chose Voyage AI for embeddings because Anthropic recommends it. This is a
+  soft version of the hardcoded-integration layer above.
+
+So for Claude Code, the levers in order are: what's already in the project
+(platform, template, existing vendors), what the model remembers, and only
+rarely what's on the web. Codex reads the web far more, which keeps the
+per-agent split from the March study.
+
 ## Search APIs: the favorite isn't the most accurate (2026-12-14)
 
 [[amplifying-state-of-web-search-agents-q4-2026]] asked Claude Code
@@ -202,6 +257,38 @@ mid-session moves it.
 On Mintlify-hosted docs, Claude Code, ChatGPT/Codex and Claude make
 88% of agent reads ([[mintlify-who-reads-developer-docs-2026]]). Those
 three agents are the ones to test docs against.
+
+## Conflicting Evidence
+
+- **Claim**: Coding agents lean toward tools their parent company owns
+  (Claude Code → Bun, Codex → Statsig).
+  - Supported by: [[amplifying-codex-vs-claude-code-picks-2026]]
+    (2026-03), GPT-5.3-Codex and Opus 4.6: Bun 63% primary on Claude Code
+    vs. 13% on Codex; Statsig 27% on Codex vs. 0% on Claude Code.
+  - Contradicted by: [[amplifying-codex-vs-claude-code-december-2026]]
+    (2026-12), same projects, newer models: Claude Code picked Node.js
+    over Bun; Codex's Statsig share fell to 12%. Scoring changed from hand
+    to model between rounds.
+- **Current best guess**: the March pattern was real for those model
+  versions and has faded in the next generation. Treat it as time-bound,
+  and re-check per model release rather than assuming a standing
+  parent-company bias. Flagged unresolved: two rounds aren't a trend, and
+  the platform-affinity side (Codex/Cloudflare, Claude/Vercel) wasn't
+  re-measured the same way.
+
+- **Claim**: Build-over-buy (custom code) is rising with each model
+  generation.
+  - Supported by: [[amplifying-claude-code-picks-fable-2026]], custom code
+    11% → 21.4% of picks across 20 categories (Opus 4.8 / Fable 5).
+  - Contradicted by: [[amplifying-codex-vs-claude-code-december-2026]],
+    custom code 31.7% → 21.6% across 12 contested categories (Mar → Dec
+    2026, both agents), while answers with no primary pick rose from 0.8%
+    to 13.1%.
+- **Current best guess**: not directly comparable (different category
+  sets, models and scoring). The December drop may partly be custom-code
+  answers becoming "it depends" answers under model scoring. Don't read
+  either as a settled trend; for a given category, check the latest
+  per-category numbers. Flagged unresolved.
 
 ## Practical relevance
 
@@ -239,3 +326,5 @@ vendor-facing tactics.
   also feed the training data behind agent picks.
 - [[amplifying-state-of-web-search-agents-q4-2026]] — search-API recommendations vs. measured accuracy.
 - [[mintlify-who-reads-developer-docs-2026]] — which agents read developer docs.
+- [[amplifying-codex-vs-claude-code-december-2026]] — December rerun of the Codex-vs-Claude-Code benchmark (2026-12-16).
+- [[tryprofound-how-claude-code-recommends-developer-tools-2026]] — how Claude Code reads the project, rarely searches, and follows partnerships (2026-12-16).

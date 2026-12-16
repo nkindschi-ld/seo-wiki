@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-12-14
+updated: 2026-12-16
 ---
 
 # llms.txt
@@ -154,6 +154,7 @@ Every source that tests or measures this says no.
 | [[evilmartians-which-ai-reads-your-site-2026]] (2026-07) | First-party server logs, 268K agent requests | ~660 fetches in two months, only ~37 from named AI assistants |
 | [[limy-llms-txt-2026-full-guide]] (2026-05) | Vendor bot-traffic dataset, 515M events / 90 days | 408 requests for `/llms.txt` |
 | [[ahrefs-beginner-guide-technical-seo]] | Vendor guide | "Currently ineffective," not a priority |
+| [[ahrefs-how-to-get-cited-by-chatgpt-2026]] (2026-12) | Vendor study cited in a guide (137,210 sites, one month; not separately ingested) | 97% of `llms.txt` files got zero requests in the month; Ahrefs advises skipping it for ChatGPT citations |
 | Semrush server-log test (late 2025, via [[crawloria-llms-txt-best-practices-2026]]; not ingested) | Vendor experiment | Zero AI-crawler hits in the test period |
 
 Google's John Mueller compared it to the keywords meta tag
@@ -469,3 +470,4 @@ Test and maintain:
   the file)
 - See also [[geo-content-optimization-tactics]] ("Also don't bother"),
   [[agentic-web-optimization]], [[docs-over-mcp]], [[meta-keywords-tag]]
+- [[ahrefs-how-to-get-cited-by-chatgpt-2026]] — 97% of llms.txt files unrequested in a month (137,210 sites).
