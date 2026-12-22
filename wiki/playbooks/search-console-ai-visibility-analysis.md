@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-14
+updated: 2026-12-22
 ---
 
 # Analyzing AI Visibility in Google Search Console
@@ -63,6 +63,13 @@ logging error that undercounted AI impressions on those days.
    differently, for example how they answer the related questions a
    reader would ask next. Plot CTR against impressions and position to
    spot patterns (Google's bubble-chart method).
+   **Benchmark (2026-12-22):** across 101 B2B sites, average AI citation
+   CTR was ~1%: commercial pages 1.2%, articles 0.76%; specific service
+   pages, manuals and support docs ~2.5%; definitions and how-tos ~0.3%
+   ([[orbitmedia-ai-citation-ctr-2026]]). Pages cited often but rarely
+   clicked are "billboards": add specificity, details and a point of view,
+   or accept them as brand exposure. Read alongside Siege's per-page-type
+   medians in [[aio-ctr-impact]].
 4. **Separate steady pages from spikes.** Use Compare mode on a recent
    period against an earlier one. In the Pages table, note which pages
    keep earning impressions and clicks and which spike and fade (news,
@@ -73,6 +80,14 @@ logging error that undercounted AI impressions on those days.
    growing. Feed them into [[keyword-research]] and
    [[topic-cluster-strategy]] as candidate topics, not as one page per
    phrase (see step 7).
+   **Also mine long queries for buyer needs (2026-12-22):** in Performance
+   → Search results (12 months), filter Query by custom regex
+   `^(\S+\s){7,}\S+` (8+ words) and Page by URLs not containing your blog
+   path. Export (1,000 rows max) and have an LLM group the queries by need,
+   with impressions and average position, and list the details buyers keep
+   asking for that your service or product pages lack. Many of these are AI
+   tools searching Google on a buyer's behalf
+   ([[orbitmedia-ai-citation-ctr-2026]]).
 6. **Check impression share on core topics.** List the query groups that
    matter most to the business. Where share is low, check whether the
    content is current, whether it's commodity content anyone could write,
@@ -103,3 +118,4 @@ ingested yet, so check Google's current docs before building on them.
 - [[seo-reporting]] — where these numbers go.
 - [[siege-google-ai-ctr-143-sites-2026]] — 143-site benchmark for
   the AI click and CTR data.
+- [[orbitmedia-ai-citation-ctr-2026]] — 101-site AI citation CTR benchmark and the long-query regex method.

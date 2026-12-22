@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # Video SEO
@@ -141,6 +141,14 @@ Most of the evidence here lives on other pages. In summary:
   definitions 1.6x, summaries and outros 0.3x. Measured right after an AIO
   format change (Oct 27–29) that lifted YouTube's rate, so treat the
   headline rates as high.
+- **AI Mode's video share jumped on Nov 19, 2026.** In one B2B SaaS
+  category (93 questions, daily, Nov 12–Dec 11), AI Mode answers citing a
+  video went from ~11% to ~41% the day it doubled its sources per answer
+  (~3 → ~6), and stayed there; YouTube became AI Mode's most-cited domain,
+  with 400+ distinct videos cited in a month from small channels too
+  ([[brand24-ai-citation-sources-2026]]). AIO linked YouTube in 2 of 3
+  "how to" and "X vs Y" answers; ChatGPT cited almost none. Same direction
+  as AirOps; a later window, so expect AI Mode rates above AirOps' 33.2%.
 - **What gets a video cited.** Long-form (94% of citations vs. 5.7% for
   Shorts); chapters, which only Google surfaces cite at the timestamp
   level; longer descriptions (r = 0.31). Views, likes and subscribers
@@ -287,3 +295,4 @@ Open questions tracked on other pages:
 - [[geo-content-optimization-tactics]] — YouTube-specific AI citation
   tactics
 - [[structured-data-and-ai-search]] — VideoObject markup context
+- [[brand24-ai-citation-sources-2026]] — AI Mode video share 11% → 41% after Nov 19, 2026 (B2B SaaS).

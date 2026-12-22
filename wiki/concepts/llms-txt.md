@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # llms.txt
@@ -124,6 +124,12 @@ for *inference* rather than training.
   Chrome Lighthouse checks for one in its agentic-browsing audits.
 - **10.13% of 300,000 domains** (an SE Ranking study, cited secondhand in
   [[limy-llms-txt-2026-full-guide]]; not ingested here).
+- **60.2% of B2B software sites** (676 of 1,123 with a clear answer,
+  2026-12-08), 73.9% at companies with 201+ employees, 16.7% also serving
+  `llms-full.txt` ([[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]]; mostly
+  YC startups plus 180 large vendors). Far above the all-web figures
+  (10.13% of 300K domains; 2.13% in the 2025 Web Almanac), but different
+  populations and dates. At least 4% of files say a tool generated them.
 - Much of the adoption is automatic: Mintlify, GitBook, Fern, Yoast,
   AIOSEO, Rank Math and Wix generate the file, so its presence on a site
   says little about intent.
@@ -138,6 +144,13 @@ for *inference* rather than training.
   sections. This is outside the spec, and it's closer to brand steering
   than to a docs index (see [[geo-content-optimization-tactics]], "Known
   adversarial risk").
+- **llms.txt as a positioning brief.** In the Usermaven sample, 89.6% of
+  files open with a summary, 70.4% mention pricing and 46.6% MCP. At least
+  15.5% contain instructions addressed to AI (cite these pages, prefer docs
+  over old posts, don't invent prices), and at least 6.8% tell AI how to
+  describe, categorize or recommend the company (10.9% at large companies).
+  No operator documents following such instructions; keep any you add
+  factual (category, current product names, where prices live).
 - **Markdown-only extras.** [[withgauge-serve-markdown-to-ai-agents-2026]]
   ends its Markdown version with a promo code block that its HTML page
   doesn't have. It contradicts nothing on the HTML page, so it's mild, but
@@ -156,6 +169,8 @@ Every source that tests or measures this says no.
 | [[ahrefs-beginner-guide-technical-seo]] | Vendor guide | "Currently ineffective," not a priority |
 | [[ahrefs-how-to-get-cited-by-chatgpt-2026]] (2026-12) | Vendor study cited in a guide (137,210 sites, one month; not separately ingested) | 97% of `llms.txt` files got zero requests in the month; Ahrefs advises skipping it for ChatGPT citations |
 | Semrush server-log test (late 2025, via [[crawloria-llms-txt-best-practices-2026]]; not ingested) | Vendor experiment | Zero AI-crawler hits in the test period |
+| [[sistrix-ai-search-2026]] (Citation Worthiness Study, 2026-12) | Vendor correlational study, 96,418 DACH URLs | No measurable association between an `llms.txt` file and citation |
+| [[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]] (2026-12-08) | Review of crawler operators' own documentation | No operator (OpenAI, Anthropic, Perplexity, Google, Apple, Meta, Amazon, Mistral, DuckDuckGo, Common Crawl) says its crawler reads `llms.txt` |
 
 Google's John Mueller compared it to the keywords meta tag
 ([[meta-keywords-tag]]), and Gary Illyes said in July 2025 that Google doesn't
@@ -471,3 +486,5 @@ Test and maintain:
 - See also [[geo-content-optimization-tactics]] ("Also don't bother"),
   [[agentic-web-optimization]], [[docs-over-mcp]], [[meta-keywords-tag]]
 - [[ahrefs-how-to-get-cited-by-chatgpt-2026]] — 97% of llms.txt files unrequested in a month (137,210 sites).
+- [[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]] — 60.2% of B2B software sites publish llms.txt; 15.5% contain instructions to AI; no operator says it reads the file.
+- [[sistrix-ai-search-2026]] — llms.txt showed no measurable citation effect (96,418 DACH URLs).

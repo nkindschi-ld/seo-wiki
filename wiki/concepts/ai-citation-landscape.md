@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # AI Citation Landscape
@@ -206,6 +206,37 @@ percentages aren't directly comparable: Semrush's Perplexity 5.3% is *%
 of responses citing LinkedIn*, whereas Otterly's Perplexity 43.3% is
 *share of all LinkedIn citations captured by that engine* — different
 denominators, not a conflict.)
+
+### Page types by engine, and the 2026 shift toward product pages (2026-12-22 addendum)
+
+Three new datasets agree that engines differ more by *page type* than by
+domain, and that ChatGPT moved toward vendors' own commercial pages
+during 2026:
+
+- **B2B SaaS buyer questions** ([[brand24-ai-citation-sources-2026]], 93
+  questions in one category, 68,434 citations, Nov–Dec 2026): ChatGPT cites
+  brand **homepages** (50% of its citations; at least one in 8 of 10
+  answers) and opens pricing and feature pages for "X vs Y"; Gemini cites
+  **tool rankings** (60% of its citations); AI Mode and AIO mix rankings,
+  guides, YouTube and Reddit (video or forum in ~4 in 10 answers). AI Mode
+  and AIO share ~50% of top domains; ChatGPT ~25% with any other engine.
+  Question intent predicted the cited format better than the engine did.
+- **Product pages gained share on all three engines** in HubSpot's data
+  ([[growth-memo-citation-churn-2026]], Jul vs. Aug–Sep 2026): ChatGPT 22%
+  → 39% of brand-linked citations (now its top page type), Gemini 18% →
+  24%, Perplexity 15% → 22%. Blog posts and guides lost 5–10 points;
+  listicles nearly doubled on Gemini and Perplexity (to 38%). This
+  confirms the "product pages gaining retrieval share" watch item in the
+  fan-out addendum below on ChatGPT, but not the listicle decline: on
+  Gemini and Perplexity listicles grew.
+- **Brand mentions lean on third parties** ([[sistrix-ai-search-2026]],
+  280 brands, ~71,000 German answers): the brand's own site is the
+  largest single source but appears in only 5–31% of mentions, third
+  parties 2–3x as often, and for 54% of sourced mentions (66% on purchase
+  questions) the brand's site isn't cited at all. AIO leans on retailers
+  and YouTube, AI Mode on the brand's own site (22–31%) and Reddit, and
+  ChatGPT gives no source for about two thirds of mentions. Most mentions
+  come on informational questions (39–54%), only 5–13% on purchase ones.
 
 ## Cited-source sets are volatile month to month
 
@@ -959,6 +990,38 @@ behavior above, apparently tied to a ChatGPT model update ("ChatGPT
   comparison, and not corroborated elsewhere in this wiki, so treat as
   a watch item against [[listicles-in-ai-search]]'s listicle-dominance
   findings rather than a contradiction of them.
+- **Dated, second-vendor confirmation (2026-12-22):** per
+  [[growth-memo-citation-churn-2026]], Promptwatch measured `site:`
+  searches jumping from 0.37% to 16.8% of ChatGPT fan-out queries on
+  **Aug 8, 2026**, aimed at official brand, government and institutional
+  sites (Qwairy). The same day, ChatGPT's cited pages per answer doubled
+  (8.2 → 16.9) in HubSpot's data, two days after GPT-5.6 Luna became the
+  Free/Go default. Product pages then rose to 39% of ChatGPT's
+  brand-linked citations (see the page-type addendum above).
+
+## PDFs: a ChatGPT-specific surge (2026-12-22)
+
+[[omniscient-chatgpt-pdf-citations-2026]] (fixed cohort of 1,873 B2B
+prompts, 16,734 ChatGPT answers, Oct 12–Dec 13, 2026):
+
+- PDFs went from **2.2% to 11.1% of ChatGPT citations** (95% CI for the
+  rise +8.1 to +9.8 points), and from 9.3% to **30.3% of sourced answers**,
+  with sources per answer flat (3.5 → 3.6) and the rise in all 19
+  projects.
+- **Only ChatGPT.** AI Overviews, AI Mode, Gemini and Claude Haiku stayed
+  at or below ~1.3% on the same prompts.
+- Mostly on **informational** prompts (~55 PDF citations per 100 answers
+  vs. 21 commercial).
+- Since Dec 1, 56.7% of PDF citations link to a specific page
+  (`#page=N`, median page 9), so ChatGPT treats a PDF as a set of
+  retrievable pages.
+- **Freshness risk:** about half of dated PDF citations point to pre-2025
+  documents, and in an audit weighted toward old PDFs ~34–42% of answers
+  repeated a PDF claim without its date.
+
+Earlier single-number estimates (0.30% in summer 2026, 5.7% in September,
+both cited in the study) aren't wrong so much as dated and engine-blind.
+What to do: [[pdf-seo-optimization]].
 
 ## Listicles: rank effects, self-promotion, and the recommendation filter
 
@@ -1564,6 +1627,18 @@ traffic profile.
     Read it as "other companies' sites are a major citation layer."
     Treat earned media's weight as industry-dependent (see "Citation
     mix by industry and engine").
+  - Further data points (2026-12-22), both on the owned-is-small side:
+    [[sistrix-ai-search-2026]] finds the brand's own site in only 5–31%
+    of brand mentions across AIO, AI Mode and ChatGPT, with third parties
+    2–3x as often; and [[ranqo-ai-visibility-score-measurement-2026]]
+    cites its earlier study (not ingested) at 2.9% of 149,912 citations
+    pointing to a brand's own site. Different units again (share of
+    mentions sourced to the own site vs. share of citations), but both
+    agree with the reconciled reading: your own site is a minority
+    source. Counterweight: [[brand24-ai-citation-sources-2026]] finds 50%
+    of ChatGPT's citations are brand homepages in B2B SaaS, which is
+    "other companies' sites" in Muck Rack's terms, not the category
+    owner's own site.
 
 - **Claim**: Reddit's share of ChatGPT citations/responses collapsed
   in a single platform change, and the pre-change source mix is dated.
@@ -1600,6 +1675,17 @@ traffic profile.
     (Semrush monthly, the Terra–Cortiz API audit) reads as "declining
     but still large" rather than "collapsed". So the August 2026 drop
     may have been a partial, temporary dip.
+  - Fourth data point (2026-12-22): [[growth-memo-citation-churn-2026]]
+    (HubSpot AI Search Sensor, ~210M prompt runs, May–Sep 2026).
+    Brand-linked citations from HubSpot's UGC category (Reddit and
+    YouTube) went from ~2 per 100 ChatGPT answers in May to **24 in late
+    June and back to ~2 by late August**. It also reports Promptwatch's
+    −86% Reddit share between Jul 18–Aug 7 and Aug 14–17 (Qwairy −95%,
+    Otterly ≥73%). Updated best guess: the August 2026 "collapse" was
+    largely the reversal of a June–July spike, not a fall from a
+    long-standing level. That fits Semrush's gradual Jan–Aug decline.
+    The 2025 Semrush response-share drop remains a separate,
+    unreconciled event. Still **unresolved**.
 
 - **Claim**: 40-60% of cited sources change from one month to the next
   (the "Cited-source sets are volatile month to month" section above).
@@ -1803,3 +1889,7 @@ traffic profile.
   [[geohunter-paid-geo-network-2026]].
 - [[airops-youtube-ai-search-b2b-2026]] — YouTube citation rates by engine for B2B answers (2026-12-16).
 - [[ahrefs-how-to-get-cited-by-chatgpt-2026]] — ChatGPT cited-vs-skipped freshness data (2026-12-16).
+- [[omniscient-chatgpt-pdf-citations-2026]] — ChatGPT's PDF citation share 2.2% → 11.1% in nine weeks; other engines flat (2026-12-22).
+- [[brand24-ai-citation-sources-2026]] — page types cited by ChatGPT, Gemini, AI Mode and AIO for B2B SaaS questions (2026-12-22).
+- [[growth-memo-citation-churn-2026]] — product pages up, UGC spike and reversal, Aug 8 `site:` jump (2026-12-22).
+- [[sistrix-ai-search-2026]] — sources behind brand mentions; own site in 5–31% (2026-12-22).

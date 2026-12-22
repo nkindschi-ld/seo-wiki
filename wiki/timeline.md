@@ -1397,3 +1397,36 @@ enumeration with no call-frequency data, not a measured study.
 ## 2026-12-14 — SparkToro: GA4 misattributed 21.3% of sessions in a controlled test; credited Claude for 0 of 63 sessions
 
 [[sparktoro-dark-traffic-study-2026]] · updated [[ai-traffic-scale-vs-hype]], [[ai-visibility-measurement-methodology]]
+
+## 2026-08-08 — ChatGPT `site:` fan-outs jump from 0.37% to 16.8% and cited pages per answer double (8.2 → 16.9), two days after GPT-5.6 Luna became the Free/Go default
+[[growth-memo-citation-churn-2026]] · updated [[ai-citation-landscape]], [[ai-answer-volatility]]
+
+## 2026-11-19 — Google AI Mode doubles sources per answer (~3 → ~6); answers citing a video jump from ~11% to ~41% (one B2B SaaS category)
+[[brand24-ai-citation-sources-2026]] · updated [[video-seo]], [[ai-answer-volatility]]
+
+## 2026-12-01 — ChatGPT starts attaching page anchors (`#page=N`) to most PDF citations; PDF share of ChatGPT citations reaches ~11% (from 2.2% in mid-October)
+[[omniscient-chatgpt-pdf-citations-2026]] · updated [[pdf-seo-optimization]], [[ai-citation-landscape]]
+
+## 2026-12-08 — Usermaven: 6.5% of 1,131 B2B software sites block an AI crawler in robots.txt (search crawlers ~1%); 60.2% publish llms.txt
+[[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]] · updated [[robots-txt-strategy]], [[llms-txt]]
+
+## 2026-12-09 — Orbit Media: AI citation CTR in Google ~1% across 101 B2B sites (data Sep 1–Nov 30)
+[[orbitmedia-ai-citation-ctr-2026]] · updated [[aio-ctr-impact]], [[search-console-ai-visibility-analysis]]
+
+## 2026-12-13 — Ranqo Labs: at 20 questions, a brand named in 20–40% of answers must move ~18 points before a visibility change is real (data Nov 30–Dec 2)
+[[ranqo-ai-visibility-score-measurement-2026]] · updated [[ai-visibility-measurement-methodology]]
+
+## 2026-12-14 — SISTRIX: AI Overviews on 92.86% of US and ~90% of UK keywords; an AIO costs the same page 46% of its clicks, and a citation brings back ~1%
+[[sistrix-ai-search-2026]] · superseded the 13–16% prevalence consensus on [[aio-ctr-impact]]; contested the citation premium
+
+## 2026-12-17 — Watanabe: ChatGPT tags every displayed link `utm_source=chatgpt.com`, including pasted and non-existent addresses; Claude clicks carry no tag or referrer (data Dec 1–15)
+[[watanabe-utm-source-chatgpt-tag-2026]] · updated [[ai-visibility-measurement-methodology]]
+
+## 2026-12-17 — Profound: ChatGPT asks a personal follow-up question in 19% of commercial-intent responses, Gemini 7% (data Oct 1–27)
+[[tryprofound-answer-engines-follow-up-questions-2026]] · updated [[ai-shortlist-effect]]
+
+## 2026-12-21 — Seer: moving pop-up feature content into native HTML lifts one model page's Perplexity citations 13% → 72% (launched Nov 10)
+[[seer-hidden-content-ai-citations-2026]] · updated [[technical-seo-audit-checklist]], [[chunkability]]
+
+## 2026-12-21 — Growth Memo: AI citations swing ~2x as much as brand mentions; product pages rise to 39% of ChatGPT brand-linked citations (data May–Sep)
+[[growth-memo-citation-churn-2026]] · updated [[ai-answer-volatility]], [[seo-reporting]]

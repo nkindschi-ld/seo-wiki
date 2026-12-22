@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo]
-updated: 2026-11-12
+updated: 2026-12-22
 ---
 
 # PDF SEO Optimization
@@ -102,8 +102,55 @@ Two practical consequences:
 as a structural signal that PDF format is a routing decision, not as a measured
 citation rate.*
 
+_Update 2026-12-22:_ measured citation data now shows PDFs in a large share
+of ordinary ChatGPT answers, not only deep-reasoning ones (next section). So
+don't read the `system2`-only routing as "PDFs rarely reach ChatGPT
+answers". The advice to keep an HTML version of key claims still holds, for
+the other engines.
+
+## ChatGPT's PDF citations quintupled in late 2026 (2026-12-22)
+
+Per [[omniscient-chatgpt-pdf-citations-2026]] (fixed cohort of 1,873 B2B
+prompts, Oct 12–Dec 13, 2026):
+
+- **ChatGPT:** PDFs went from 2.2% to 11.1% of citations and from 9.3% to
+  30.3% of sourced answers. **AIO, AI Mode, Gemini and Claude Haiku stayed
+  at or below ~1.3%.**
+- PDFs show up mostly on **informational** prompts (~55 PDF citations per
+  100 answers vs. 21 for commercial; 10 vs. 32 for list/comparison prompts).
+- Since Dec 1, more than half of PDF citations link to a **specific page**
+  (`report.pdf#page=17`); median page 9, and 59% point past page 5.
+- **Half of dated PDF citations point to pre-2025 files**, and in an audit
+  weighted toward old PDFs, ~34–42% of answers repeated a PDF's claim
+  without its date (mostly product, vendor and case-study claims).
+
+Observational: it doesn't show that publishing as PDF *causes* citation.
+The content usually published as PDF (research, standards, benchmarks,
+technical docs) may simply be what the model wants.
+
+### PDF governance checklist (for AI answers)
+
+- [ ] **Inventory indexed PDFs** on the main domain and every subdomain
+  (`site:yourdomain.com filetype:pdf`, or a crawl filtered to PDF URLs).
+- [ ] **Flag PDFs carrying fast-aging claims**: pricing, plan limits,
+  feature lists, positioning, old product names, market stats, old case
+  study results.
+- [ ] **For each stale one, update, redirect, remove or clearly version
+  it** (put the date and version on the first page and in the file name).
+- [ ] **Check which PDFs ChatGPT already cites** in your prompt tracker,
+  and fix those first.
+- [ ] **Make each page stand alone**: a clear heading per page or section,
+  explicit claims, the date and version, tables with labeled units,
+  sources next to the claims, plain product names. (Design hypothesis from
+  the study, not tested; it follows from page-level citation links.)
+- [ ] **Don't convert blog posts to PDF to chase this.** If you want to
+  test it, publish research-type content as HTML, PDF and both, holding
+  the substance constant.
+- [ ] **Keep an HTML version** of any claim you need cited outside ChatGPT.
+
 ## Sources
 [[digitalchakra-optimise-pdf-files-for-seo]] — single-source playbook,
 no conflicting claims found elsewhere in the wiki.
 [[konitzny-chatgpt-retrieval-leak-engine-list-2026]] — the AI-retrieval
 section above; unverified leak, structural signal only.
+[[omniscient-chatgpt-pdf-citations-2026]] — ChatGPT PDF citation surge, page-anchored citations and the stale-PDF audit; basis for the governance checklist.

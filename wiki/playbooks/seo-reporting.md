@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 Why / when to use this: use when setting up or refreshing recurring
@@ -203,6 +203,18 @@ period.
       median −19% one-year change in
       [[usermaven-organic-search-traffic-benchmark-2026]]) and shown next to
       the channel mix and conversions, not only as a raw delta.
+- [ ] AI visibility changes are judged against the tracker's minimum
+      detectable change: at 20 questions, ~18 points for a brand named
+      in 20–40% of answers, ~31 if the question list changed
+      ([[ranqo-ai-visibility-score-measurement-2026]]). Model, search or
+      prompt-instruction changes are marked as trend breaks.
+- [ ] Mentions per prompt are the AI trend line, citations the
+      diagnostic, with a dated engine-update changelog on the chart
+      ([[growth-memo-citation-churn-2026]]).
+- [ ] AI referrals are compared like weekday to like weekday, and
+      `utm_source=chatgpt.com` counts are described as clicks on links
+      ChatGPT showed, not citations
+      ([[watanabe-utm-source-chatgpt-tag-2026]]).
 - [ ] Report ends with recommended next actions, not only problems.
 - [ ] Cadence is fixed and consistent across reporting periods.
 - [ ] Automated/scheduled delivery set up if this is a recurring
@@ -234,3 +246,6 @@ See [[semrush-seo-report]] for the full source writeup, and
 [[nozzle-poisoned-google-serps-2026]] for the rank-drop check.
 - [[usermaven-organic-search-traffic-benchmark-2026]] — same-site organic benchmark (2024–2026) and the five diagnostic checks.
 - [[sparktoro-dark-traffic-study-2026]] — which platforms GA4 can't attribute (Claude, Slack, Vimeo, TikTok, DMs).
+- [[ranqo-ai-visibility-score-measurement-2026]] — how large an AI visibility change must be before it's real.
+- [[growth-memo-citation-churn-2026]] — mentions vs. citations as KPIs; weekday referral pattern.
+- [[watanabe-utm-source-chatgpt-tag-2026]] — reading tagged ChatGPT traffic.

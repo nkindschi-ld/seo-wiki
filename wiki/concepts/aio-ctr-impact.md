@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # AIO Impact on Google CTR
@@ -35,6 +35,13 @@ relative to not being cited, but they don't fully restore what a query
 would earn without an AI Overview present at all. This is the economic
 "why" behind [[generative-engine-optimization]]'s citation-focused
 tactics.
+
+_Contested 2026-12-22:_ [[sistrix-ai-search-2026]] measured the same
+keyword in weeks it was cited and weeks it wasn't (~3,900 sites, 7M+
+clicks, Aug–Oct 2026) and found a citation adds only **~1% more clicks
+(4% at most)**. That within-keyword design removes the authority
+confound Seer itself flags (see Caveats). See Conflicting Evidence before
+using the +120% figure to justify citation work on traffic grounds.
 
 **Lower-confidence supplementary figures**: per
 [[singlegrain-google-ai-overviews-ultimate-guide-2025]] (no disclosed
@@ -418,6 +425,57 @@ CTR fell from about 7% to about 5% in 2026, while positions 4 and below
 barely changed. The CTR loss sits at the top of the page, where AI
 answers and other SERP features sit.
 
+### Second multi-site read: ~1% CTR, and four page types (2026-12-22)
+
+[[orbitmedia-ai-citation-ctr-2026]] pulled the same report for 101 B2B
+sites (19M+ AI citation impressions, 200K+ clicks, Sep–Nov 2026; AIO and
+AI Mode combined):
+
+- **Average AI citation CTR ~1%:** commercial pages (home, service,
+  product) 1.2%, articles 0.76%. Matches Siege's 1.07% median.
+- **A citation is worth about an organic position 7 (commercial) or 8
+  (articles)** on Advanced Web Ranking's 2026 curve, a separate dataset
+  shown for scale.
+- **Page types by AI CTR:** "hidden gems" (specific service pages,
+  manuals, support docs) ~2.5%; "AI champs" (homepages, core service
+  pages, original research) ~2%; "bench warmers" (generic informational
+  content) ~0.4%; "billboards" (definitions, how-tos) ~0.3%.
+
+Siege's and Orbit's homepage numbers point different ways (Siege: SaaS
+homepages got 0.06x their regular CTR in AI; Orbit: homepages among the
+best AI-CTR pages). They measure different things, a ratio to regular CTR
+vs. absolute AI CTR, so this isn't logged as a conflict.
+
+## Same page, same position: an AIO costs 46% of clicks (2026-12-22)
+
+[[sistrix-ai-search-2026]] (4,550 sites' Search Console data, SISTRIX
+rankings) compared the same page, keyword and position (1–3, mobile) in
+autumn 2024, before AIOs reached Germany, with autumn 2026:
+
+- Keywords that gained an AIO kept **52.6 clicks per 100** (−46%; 95% CI
+  −41% to −51%), against 97.5 for keywords without one. The loss was the
+  same at position 1, at positions 4–10 and on desktop.
+- **Being cited barely helps:** ~1% more clicks (4% at most). Position 1
+  gets ~6x the clicks of an AIO link.
+- **Exceptions:** brand searches don't lose clicks, and UK shops at
+  position 1 haven't lost measurable clicks so far.
+
+The −46% sits between Seer's −38% (cited) and −72% (uncited), which is
+what an average across cited and uncited pages should look like. The
+citation finding is the one that conflicts; see Conflicting Evidence.
+
+### Prevalence: from ~15% to ~90% in a year (2026-12-22)
+
+SISTRIX's mobile keyword data puts AIOs on **89.7% of UK keywords** (Dec
+16, 2026; 18% in March 2025, just over 60% three months earlier), **92.86%
+in the US** and 92.39% in France, against 63–77% in Germany, the
+Netherlands, Spain, Italy, Sweden and Poland. France went from none (end
+of July 2026) to 84% in three and a half months. In Germany, from Dec 2025
+to Nov 2026: informational 40% → 86%, local 0% → 84%, brand 6% → 83%,
+shopping 0% → 8% (shopping is ~90% in the UK, France and US). The new
+coverage is mostly brand and local searches. This changes the prevalence
+conflicts below.
+
 ## Supply side: who is paying for AIO content, and who keeps the ads
 
 The publisher-side ad findings from
@@ -481,6 +539,20 @@ floors, not predictions.
     disclose which of its own listed secondary sources backs this
     number, it doesn't independently corroborate SingleGrain — it's a
     second unverified voice on the high-estimate side, not confirmation.
+  - **Superseded by time (2026-12-22):** [[sistrix-ai-search-2026]]
+    (disclosed SISTRIX mobile keyword panel) measures AIOs on 89.7% of UK
+    and 92.86% of US keywords in December 2026, after a rise from just
+    over 60% in three months. So the 13–16% cluster described 2025 to
+    early 2026, and "50%+" is now an understatement for the US and UK. It
+    doesn't rescue SingleGrain, whose February 2026 figure still had no
+    method and was ahead of every measured source at the time.
+    **Updated best guess**: prevalence is time- and panel-specific; quote
+    a dated figure with its country and keyword set. For late 2026, use
+    ~90% (US/UK mobile, SISTRIX) and 63–77% for most of continental
+    Europe. Remaining uncertainty: SISTRIX's keyword panel is not
+    Semrush's or a trending-query set, and post-September scraped data
+    may be affected by [[serp-poisoning]] (which lowers measured AIO
+    presence, so it would understate rather than inflate this figure).
 
 - **Claim**: Local queries show only ~7% AI Overview presence, an
   under-optimized opportunity for local businesses.
@@ -504,6 +576,39 @@ floors, not predictions.
     sample, disclosed methodology) until a source clarifies which
     specific local-query definition SingleGrain measured. Flagged as
     unresolved.
+  - **Update (2026-12-22):** [[sistrix-ai-search-2026]] shows local
+    searches in Germany going from **0% (Dec 2025) to 84% (Nov 2026)**.
+    So a low local figure was true in some markets until recently, and
+    the gap has since closed. Best guess: treat ~7% as dated and
+    market-specific; local queries now trigger AIOs at roughly the same
+    rate as informational ones in the markets SISTRIX tracks.
+
+- **Claim**: being cited in an AI Overview substantially raises a page's
+  clicks (the "citation premium", +120% clicks per impression).
+  - Supported by: [[seerinteractive-aio-ctr-impact-2026-update]]
+    (Jan 2025–Feb 2026; 53 brands, 5.47M queries). Compares cited and
+    uncited pages across queries; the authors say higher-authority brands
+    are more likely to be cited, which confounds the gap.
+  - Contradicted by: [[sistrix-ai-search-2026]] (2026-12-14; ~3,900
+    sites, 7M+ clicks, Aug–Oct 2026). Compares the **same keyword** in
+    weeks it was cited and weeks it wasn't, and finds **~1% more clicks
+    (4% at most)**.
+  - Context, not a direct test: [[orbitmedia-ai-citation-ctr-2026]] and
+    [[siege-google-ai-ctr-143-sites-2026]] put CTR on the AI citation link
+    itself at ~1%, and SISTRIX finds position 1 gets ~6x the clicks of an
+    AIO link. Both say the citation link carries little traffic, which
+    fits SISTRIX better than a +120% premium.
+  - **Current best guess**: lean SISTRIX. Its within-keyword design
+    removes the authority and query-mix confounds that likely produce
+    most of Seer's gap, it is more recent, and it is consistent with the
+    ~1% citation-link CTR from two independent multi-site reads. Read
+    Seer's +120% as "pages that get cited also tend to be pages that get
+    clicked", not as the click value of earning a citation. Caveats on
+    SISTRIX: mostly German data, and a week-to-week flip may catch
+    marginal citations (lower positions in the AIO) more than stable
+    ones. Justify citation work on visibility and brand grounds (see
+    [[tryprofound-ai-mention-effect]]), not on recovered clicks. Flagged
+    **unresolved**.
 
 ## See also
 
@@ -547,3 +652,5 @@ floors, not predictions.
   behind the publisher-ad/click-loss economics, the Agarwal & Sen
   38%-click-reduction figure (a different metric from Seer's), and the 13.7% activation data point above.
 - [[usermaven-organic-search-traffic-benchmark-2026]] — same-site organic sessions 2024–2026; context for the early-2026 CTR rebound.
+- [[sistrix-ai-search-2026]] — same-page AIO click loss (−46%), the ~1% citation effect that contests the premium, and late-2026 prevalence (~90% US/UK).
+- [[orbitmedia-ai-citation-ctr-2026]] — 101 B2B sites' AI citation CTR (~1%) and the four page types.

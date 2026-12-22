@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-09
+updated: 2026-12-22
 ---
 
 # Technical SEO Audit Checklist
@@ -317,6 +317,17 @@ audit workflow). Quick-reference for this audit:
     iframes. Profound's own SSR fix was followed by a 13%
     week-over-week rise in citation-bot traffic (n=1, self-reported).
     Pricing-specific checks: [[ai-pricing-visibility-audit]].
+    **Before/after with a control** per
+    [[seer-hidden-content-ai-citations-2026]] (one automotive model page,
+    2026-11): moving feature content out of a click-to-open pop-up into
+    server-rendered native `<details>`/`<summary>` sections (same copy)
+    raised the page's citation rate on model questions from 13% to 72%
+    on Perplexity and 14% to 44% on ChatGPT within 13 days; an unchanged
+    sister page rose ~3 points. Check every pop-up, tab, modal and "view
+    all" link on high-value pages: if the text isn't in the raw HTML
+    (view source, not DevTools), treat it as invisible to AI. For
+    collapsed content, use `<details>`/`<summary>` or CSS-hidden text
+    that ships in the initial HTML, not JavaScript that loads on click.
   - **Crawl efficiency/waste**: Per [[vercel-rise-of-the-ai-crawler]],
     AI crawlers are markedly less efficient at navigating sites than
     Googlebot — ChatGPT and Claude hit 404s on ~35% of requests

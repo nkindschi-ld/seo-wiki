@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-14
+updated: 2026-12-22
 ---
 
 # The AI Shortlist Effect
@@ -175,6 +175,28 @@ brand onto the list. The brand's own site, checked by `site:` queries,
 decides whether it stays. See [[query-fanout]] and
 [[ai-pricing-visibility-audit]].
 
+## The shortlist keeps moving across turns (2026-12-22)
+
+Per [[tryprofound-answer-engines-follow-up-questions-2026]] (~50,000
+ChatGPT and Gemini responses from commercial-intent conversations, Oct
+2026), the shortlist is built over several turns, not one answer:
+
+- **Assistants interview the buyer.** ChatGPT asks a personal follow-up
+  question in 19% of responses, Gemini in 7%, usually after naming brands.
+  Nearly half ask what the user already owns or uses, what they're
+  working on, or which features they want; ChatGPT asks about budget about
+  as often as features.
+- **Brands join and drop on every turn.** When consecutive responses both
+  name brands, ~4 in 5 later responses add at least one new brand and
+  ~30% switch to an entirely new set; only ~1 in 5 stick to names already
+  given.
+
+So being in the first answer is one turn of the shelf, not the whole
+shelf. Content that states what a product works with, replaces and is for
+gives the assistant something to match against the buyer's answers, and
+prompt tracking should include follow-up-style prompts that carry those
+answers ([[ai-visibility-measurement-methodology]]).
+
 ## Caveats
 
 - **Session-level analysis**: each task treated independently, not a
@@ -242,3 +264,4 @@ decides whether it stays. See [[query-fanout]] and
 - [[tryprofound-shortlist-is-the-new-shelf]] — the source this page
   is built on.
 - [[seer-chatgpt-reasoning-brand-exclusion-2026]] — reasoning-trace evidence for how ChatGPT adds and cuts brands.
+- [[tryprofound-answer-engines-follow-up-questions-2026]] — follow-up questions and turn-by-turn shortlist drift in ChatGPT and Gemini.
