@@ -3981,3 +3981,34 @@ Raw: 9 files in `raw/studies/`, 1 in `raw/reports/` (SISTRIX), all full text via
 
 ## [2026-12-22] conflict | Reddit's ChatGPT collapse — extended toward "spike then reversal"
 [[growth-memo-citation-churn-2026]] (HubSpot UGC citations ~2 → 24 → ~2 per 100 ChatGPT answers, May–Aug 2026) added to the existing entry on [[ai-citation-landscape]]. Best guess: the Aug 2026 drop largely reversed a June–July spike; the 2025 Semrush drop stays separate. Unresolved.
+
+## [2026-12-22] query | "If a redirect is meant to be permanent, why should I use a 308 redirect instead of a 307?"
+Answered from [[sej-google-redirects-ranking-signals-2026]], [[technical-seo-audit-checklist]] and [[how-google-search-works]]: 307 is the temporary code (Google treats it like a 302 and keeps the old URL), 308 is the permanent one (like a 301, canonicalizes and passes signals); both keep POST data. 308-vs-301 and browser-caching points labeled as general knowledge, not from the wiki. Nothing filed.
+
+## [2026-12-23] query | "Create a Writing for SEO & AEO guide like the Video SEO and AEO checklist: broad guidance first, then by content type"
+Drafted `drafts/launchdarkly/writing-for-seo-and-aeo-guide-2026-12-23.md` (blog posts, how-to guides, solution, product/feature, comparison, glossary, research, customer stories, docs). Drawn mainly from [[writer-checklist-blog-posts]], [[geo-content-optimization-tactics]], [[chunkability]], [[writing-meta-tags]], [[saas-seo-strategy]], [[listicles-in-ai-search]], [[ai-shortlist-effect]] and [[glossary-page-build-checklist]]. Gap found: no source covers customer stories, and solution-page evidence is thin. Not filed as a playbook.
+
+## [2026-12-23] ingest | 3 sources on customer stories and social proof (GrowthSpree video, Proofmap examples guide, Proofmap 56-company report)
+Raw: 2 files in `raw/articles/`, 1 in `raw/reports/`, 4 charts in `raw/assets/`. Proofmap pages are full text via curl. YouTube's caption track returned nothing to curl, so the user supplied the auto-generated transcript; the raw file also holds the video description and companion post. Created 3 source pages, all rated low rigor (vendors selling the service they describe). Created [[customer-story-checklist]], which closes the customer-story gap noted in today's earlier query entry; items are labeled tested, common or opinion. Updated [[saas-seo-strategy]], [[saas-pricing-page-checklist]], [[geo-content-optimization-tactics]] and [[generative-engine-optimization]]. The Proofmap report's text gives r = 0.41 for case studies vs. traffic but its chart prints 0.458 (our estimate from the plotted points also gives 0.458, n = 25). Its video statistics are unsourced and marked do-not-cite.
+
+## [2026-12-23] conflict | Customer proof as an AI-citation driver — asserted (Proofmap) vs. test results
+[[proofmap-b2b-case-study-examples-2026]] says AI engines favor verified customer proof but shows no data. Added as assertion only to the existing statistics-and-citations entry on [[generative-engine-optimization]], against [[dejan-content-optimization-engine-2026]], [[c-seo-bench-2025]] and [[dejan-grounding-snippets-2026]]. Best guess unchanged; unresolved.
+
+## [2026-12-23] conflict | Logo walls and story length — GrowthSpree vs. Proofmap
+Logos are "decoration" vs. "table stakes"; one page vs. "depth is credibility". Neither side tested its claim. Recorded with a best guess on [[customer-story-checklist]]; unresolved.
+
+## [2026-12-23] query | "Update the customer stories section of the Writing for SEO & AEO guide"
+Expanded the customer stories section and evidence table in `drafts/launchdarkly/writing-for-seo-and-aeo-guide-2026-12-23.md` from [[customer-story-checklist]], [[proofmap-b2b-case-study-examples-2026]] and [[growthspree-case-study-social-proof-engine-2026]]. The draft says the advice is untested and promises no AI visibility lift; no Proofmap statistics are quoted. Nothing new filed.
+
+## [2026-12-23] ingest | 7 B2B SEO sources (G2 AI search report, Perceptric, Overthink Group, Curio Digital, Enlimited, DeltaV Digital, The Growth Syndicate)
+Raw: 6 files in `raw/articles/`, 1 in `raw/reports/`, 4 G2 charts in `raw/assets/`. All full text via curl. G2 is a survey (medium rigor); the other six are agency opinion (low). Created 7 source pages and [[saas-solution-page-checklist]], which closes the solution-page gap noted in today's first query entry; its items are labeled tested, Google rule or opinion. Updated [[b2b-buyer-journey-and-ai-search]], [[ai-shortlist-effect]], [[aio-ctr-impact]], [[saas-seo-strategy]], [[topic-cluster-strategy]], [[keyword-research]] and [[seo-reporting]]. G2's text overstates some of its own data (details on the source page). The unsourced 34.5% AI Overview figure on [[aio-ctr-impact]] now has a likely origin: Ahrefs, April 2025, rerun in February 2026 at 58%.
+Reviewed and not filed, at the user's request: Digitaloft (digitaloft.co.uk/insights/b2b-seo/), AlchemyLeads (alchemyleads.com/b2b-seo/), Ahrefs 2022 (ahrefs.com/blog/b2b-seo-strategy/), GoingClear (goingclear.com/resources/the-ultimate-guide-to-b2b-seo/) and Acadia (acadia.im/blog/essential-seo-pages-b2b-saas).
+
+## [2026-12-23] conflict | AI's influence on B2B shortlists — G2 (top, 54%) vs. 6sense (21.2%, behind review sites)
+[[g2-ai-search-insight-report-2026]] vs. [[6sense-b2b-buyer-experience-report-2026]], recorded on [[b2b-buyer-journey-and-ai-search]]. Best guess: AI matters more in software than in 6sense's mixed $25K+ sample, but G2 gives no deal sizes and asks a different question. Each result favors its author's product. Unresolved.
+
+## [2026-12-23] conflict | Cluster size — 4–6 posts (Curio) vs. 10–30 (SEJ)
+Recorded on [[topic-cluster-strategy]]. Best guess: different units (a work batch vs. a whole section); neither is tested. Unresolved.
+
+## [2026-12-23] conflict | Vendor pages for category terms — Curio (yes) vs. Go Fish Digital (rarely rank)
+Recorded on [[saas-seo-strategy]]. Best guess: let the live results decide, term by term. Unresolved.

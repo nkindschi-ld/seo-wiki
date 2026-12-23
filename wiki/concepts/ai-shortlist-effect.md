@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # The AI Shortlist Effect
@@ -239,6 +239,12 @@ answers ([[ai-visibility-measurement-methodology]]).
   as-is. Both sources have a commercial interest in their conclusion
   (Profound sells AI-visibility tracking, 6sense sells intent data).
   Unresolved; see [[b2b-buyer-journey-and-ai-search]].
+- **Update 2026-12-23**: [[g2-ai-search-insight-report-2026]] (1,076 B2B
+  software buyers) sits between the two. Chatbots were the top shortlist
+  influence (54%) and 33% chose a vendor they hadn't considered. So
+  in-chat shortlisting may carry over to B2B software more than 6sense's
+  mixed sample suggests. It's self-reported, gives no deal sizes, and G2
+  sells review profiles. Still unresolved.
 
 ## See also
 

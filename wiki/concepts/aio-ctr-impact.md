@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 # AIO Impact on Google CTR
@@ -62,7 +62,16 @@ to it: Seer's -38% applies to *cited brands only*, while uncited pages
 on AIO queries run ~-72% below the no-AIO baseline (~9,445 vs. ~33,500
 clicks per 1M impressions). Vercel's figure doesn't say which pages it
 covers, and it is too vague on methodology to compare with either
-number. _Corrected 2026-11-12: previously described as "in the
+number. _Likely origin identified 2026-12-23: the same figure is the headline
+of Ahrefs' study of 300,000 keywords, published 2025-04-17
+(https://ahrefs.com/blog/ai-overviews-reduce-clicks/): 34.5% lower average
+CTR for the top-ranking page, March 2024 vs. March 2025. Ahrefs reran it on
+2026-02-04 and got **58%** (December 2023 vs. December 2025;
+https://ahrefs.com/blog/ai-overviews-reduce-clicks-update/). Quote the 58%
+version with its dates. The windows differ, so 34.5% to 58% isn't a clean
+trend. Neither study is filed here; both numbers still circulate in agency
+guides ([[deltavdigital-b2b-seo-strategy-2026]] uses the old one,
+[[growthsyndicate-b2b-seo-strategy-2026]] the new one)._ _Corrected 2026-11-12: previously described as "in the
 neighborhood of" Seer's -38%, which conflated an unscoped figure with a
 cited-brands-only one._
 

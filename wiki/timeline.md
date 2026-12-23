@@ -1430,3 +1430,36 @@ enumeration with no call-frequency data, not a measured study.
 
 ## 2026-12-21 — Growth Memo: AI citations swing ~2x as much as brand mentions; product pages rise to 39% of ChatGPT brand-linked citations (data May–Sep)
 [[growth-memo-citation-churn-2026]] · updated [[ai-answer-volatility]], [[seo-reporting]]
+
+## 2026-01-26 — Proofmap: 88% of 56 fast-growing B2B SaaS companies publish case studies, averaging 45 each and 965 words (prevalence only)
+[[proofmap-b2b-social-proof-report-2026]] · fed [[customer-story-checklist]]
+
+## 2026-08-13 — Proofmap refreshes its B2B case study examples guide (Attio, Deel, Retool, Ramp; first published 2026-01-22)
+[[proofmap-b2b-case-study-examples-2026]] · fed [[customer-story-checklist]]
+
+## 2026-12-17 — GrowthSpree publishes "Case Studies and Social Proof for B2B SaaS: Building the Engine" (video; companion post 2026-07-19)
+[[growthspree-case-study-social-proof-engine-2026]] · fed [[customer-story-checklist]]
+
+## 2020-01-30 — Overthink Group publishes "9 SEO Tips for B2B SaaS Solutions Pages"
+[[overthinkgroup-saas-solutions-pages-2020]] · fed [[saas-solution-page-checklist]]
+
+## 2026-02-04 — Ahrefs reruns its AI Overview click study: 58% lower CTR for the top page (Dec 2023 vs. Dec 2025), up from 34.5% in the April 2025 edition
+Not filed as a source; noted on [[aio-ctr-impact]] via [[deltavdigital-b2b-seo-strategy-2026]] and [[growthsyndicate-b2b-seo-strategy-2026]]
+
+## 2026-04-15 — G2: 51% of 1,076 B2B software buyers start research with an AI chatbot more often than Google; chatbots are the top shortlist influence at 54% (survey March 2026)
+[[g2-ai-search-insight-report-2026]] · updated [[b2b-buyer-journey-and-ai-search]], [[ai-shortlist-effect]]
+
+## 2026-05-11 — The Growth Syndicate publishes its 2026 B2B SEO strategy guide
+[[growthsyndicate-b2b-seo-strategy-2026]] · updated [[saas-seo-strategy]]
+
+## 2026-07-13 — DeltaV Digital publishes its six-step B2B SEO framework (updated 2026-09-28)
+[[deltavdigital-b2b-seo-strategy-2026]] · updated [[keyword-research]], [[seo-reporting]]
+
+## 2026-08-05 — Enlimited publishes its B2B SEO strategy guide (updated 2026-10-27)
+[[enlimited-b2b-seo-strategy-2026]] · updated [[seo-reporting]], [[keyword-research]]
+
+## 2026-11-12 — Curio Digital publishes its pipeline-first B2B SaaS SEO guide
+[[curiodigital-b2b-saas-seo-2026]] · updated [[saas-seo-strategy]], [[topic-cluster-strategy]]
+
+## 2026-11-15 — Perceptric updates its B2B SaaS SEO guide (first published 2025-11-09)
+[[perceptric-b2b-saas-seo-2026]] · fed [[saas-solution-page-checklist]]

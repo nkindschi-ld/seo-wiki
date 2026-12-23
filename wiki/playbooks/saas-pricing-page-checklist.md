@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 # SaaS Pricing Page Checklist
@@ -29,7 +29,10 @@ with the layout detail from [[schematic-saas-pricing-page-examples-2026]]:
    recommended; monthly/annual toggle with the saving shown in currency;
    key features on the cards and a full comparison table below.
 3. **Trust and conversion:** logos, testimonials, compliance badges,
-   trial terms, CTAs.
+   trial terms, CTAs. Prefer one story or quote matched to the plan's
+   buyer over generic praise (agency opinion, untested:
+   [[growthspree-case-study-social-proof-engine-2026]]; see
+   [[customer-story-checklist]]).
 4. **Link hub:** contextual links to comparison and alternatives pages,
    billing docs, feature pages, case studies, calculators.
 
@@ -224,6 +227,7 @@ first.
 - [[ai-pricing-visibility-audit]] — the off-page / AI-answer half.
 - [[structured-data-and-ai-search]] — evidence behind §5.
 - [[saas-seo-strategy]] — BoFu page types, alternatives pages.
+- [[customer-story-checklist]] — the proof that goes beside the plans.
 - [[technical-seo-audit-checklist]] — JS rendering and crawler checks.
 - [[ai-shortlist-effect]] — why pricing accuracy changes selection.
 - [[peec-ai-pricing-contradictions-2026]] — how AI answers get prices wrong, by platform and price type.

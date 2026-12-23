@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-22
+updated: 2026-12-23
 ---
 
 
@@ -619,7 +619,9 @@ focus-over-comprehensiveness findings above. See [[grounding-snippets]].
   their meaning.
 - **Keep core service info, process steps, pricing, and examples in the
   main text** — those survive. Navigation, boilerplate, promos, and
-  verbatim testimonials get dropped.
+  verbatim testimonials get dropped. On a customer story, state the
+  result in your own words as well as in the quote
+  ([[customer-story-checklist]]).
 - **Strip structural noise** (inline TOCs, repeated headers, stray
   markers) from the main content; it gets scored like sentences.
 - **Cover the fanout angles** a question splits into, since each
@@ -2272,3 +2274,9 @@ tactics above.
 
 [[seer-hidden-content-ai-citations-2026]], [[growth-memo-citation-churn-2026]],
 [[brand24-ai-citation-sources-2026]].
+
+## Sources added 2026-12-23
+
+[[proofmap-b2b-case-study-examples-2026]] (asserts that verified customer
+proof earns AI citations; no data. See Conflicting Evidence on
+[[generative-engine-optimization]]).

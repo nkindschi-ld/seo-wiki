@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-19
+updated: 2026-12-23
 ---
 
 # The B2B Buyer Journey and AI Search
@@ -14,7 +14,8 @@ visibility that counts is what a buyer's group has absorbed over years,
 not one search session.
 
 Main source: [[6sense-b2b-buyer-experience-report-2026]] (4,607 buying
-journeys of $25K or more, released 2026-11-02). Earlier editions'
+journeys of $25K or more, released 2026-11-02). Software-specific survey:
+[[g2-ai-search-insight-report-2026]]. Earlier editions'
 figures appear second-hand in [[ahrefs-b2b-seo-statistics-2025]].
 Scope: committee purchases, mostly services and physical goods (software
 is under a third of the sample). It does not describe consumer or
@@ -95,6 +96,31 @@ Caveat: 6sense sells intent data, and the "LLMs are a tweak, not a
 revolution" framing helps its own product. See the rigor notes on
 [[6sense-b2b-buyer-experience-report-2026]].
 
+## Software buyers: G2 sees a bigger AI role (2026-04-15)
+
+[[g2-ai-search-insight-report-2026]] surveyed 1,076 people who buy or
+influence B2B software. Rigor is medium: it's self-reported, and G2 sells
+review profiles.
+
+| Measure | G2 (software) |
+|---|---|
+| Start research with a chatbot more often than Google | 51% |
+| Still use Google somewhere in the journey | 80% |
+| AI chatbots influence the shortlist | 54% (first) |
+| Review sites influence the shortlist | 43% (second) |
+| Vendor sites influence the shortlist | 36% |
+| Chose a different vendor than expected because of AI | 69% |
+| Chose one they hadn't considered | 33% |
+
+- **First prompts are commercial:** 33% name a category, 31% a competitor,
+  22% requirements, 9% their existing ecosystem, 6% budget.
+- **Comparing vendors is the main use**, ahead of finding them. That agrees
+  with 6sense's "sort, summarize and check".
+- **Engineering and R&D buyers spread out most:** ChatGPT 51%, Gemini 25%,
+  Claude 12%. If you sell to developers, track more than ChatGPT.
+- Some of the report's text overstates its own data. Check the source page
+  before quoting it.
+
 ## What a B2B site has to do
 
 - **Serve the whole buying group.** IT is in 69.9% of software
@@ -160,7 +186,28 @@ comparison content current rather than treating it as finished.
   author's product. Unresolved. A B2B-specific behavioral study (not a
   survey) would settle it. Logged as a `conflict` on 2026-11-19.
 
+- **Claim**: AI chatbots are a leading influence on which B2B vendors make
+  the shortlist.
+  - Supported by: [[g2-ai-search-insight-report-2026]] (2026-04-15, 1,076
+    software buyers). Chatbots rank first at 54%, ahead of review sites at
+    43%, and 33% chose a vendor they hadn't considered.
+  - Contradicted by: [[6sense-b2b-buyer-experience-report-2026]]
+    (2026-11-02, 4,607 journeys of $25K or more). AI tools influence 21.2%
+    in Selection, behind review sites at 23.8%, only 26% use LLMs to find
+    vendors, and the winner was on the Day 1 shortlist 91.7% of the time.
+- **Current best guess**: AI probably matters more in software than in
+  6sense's sample, where software is under a third of purchases and every
+  deal is $25K or more. G2 doesn't report deal sizes, so it may include many
+  small, quick purchases. The questions also differ: G2 asks what
+  influences the shortlist, 6sense what shaped vendor preference. For large
+  software deals, plan for both: be known before the search, and be
+  described accurately when buyers compare. Each result favors its author's
+  product. Unresolved, logged 2026-12-23.
+
 ## See also
+
+- [[saas-solution-page-checklist]] — pages that answer each part of the
+  buying group.
 
 - [[ai-shortlist-effect]] — the consumer in-chat shortlisting data this
   page contrasts with.

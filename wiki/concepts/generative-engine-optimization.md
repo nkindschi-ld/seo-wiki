@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-01
+updated: 2026-12-23
 ---
 
 # Generative Engine Optimization (GEO / AEO)
@@ -347,6 +347,14 @@ generative AI features in Search Console to be eligible. See
     Statistics Addition was significantly *negative* in a majority of
     tested settings for the citation-rank outcome (see the C-SEO Bench
     sub-section below). Cross-linked during the 2026-11-06 wiki merge.
+  - Asserted without data (2026-12-23):
+    [[proofmap-b2b-case-study-examples-2026]] says AI engines favor
+    named, verified customer proof. It sells customer-proof services and
+    shows no measurements on the page, so it adds no weight to the
+    supporting side. For customer stories specifically,
+    [[dejan-grounding-snippets-2026]] found word-for-word customer quotes
+    among the content dropped from grounding. See
+    [[customer-story-checklist]].
 - **Current best guess**: probably **different measurements**, not a
   clean contradiction. Aggarwal measured how much of a generated answer
   is attributed to a source already in the set (citation-stage share);

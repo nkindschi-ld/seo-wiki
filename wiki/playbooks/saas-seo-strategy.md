@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo]
-updated: 2026-11-19
+updated: 2026-12-23
 ---
 
 Why / when to use this: SaaS/software companies need a different SEO
@@ -87,6 +87,8 @@ than the ToFu/MoFu/BoFu table alone:
   case-study links, FAQ section.
 - **Features pages**: one dedicated page per product feature, targeting
   the long-tail searches a single product page can't rank for.
+- **Solution, use case and integration pages**: see
+  [[saas-solution-page-checklist]].
 - **Industries/vertical pages**: solutions framed for a specific
   vertical — worked example: a "church text" industries page won a
   featured snippet at 4,400 monthly search volume, a term a generic
@@ -131,6 +133,30 @@ relevant once a category gets crowded (SaaS company count grew ~5,000%
   "alternatives to [category]" intent through this kind of resource
   content, not only a head-to-head comparison table against one named
   competitor.
+
+## Order of work: closest to revenue first
+
+Three agency guides start with the pages nearest to revenue
+([[curiodigital-b2b-saas-seo-2026]], [[enlimited-b2b-seo-strategy-2026]],
+[[perceptric-b2b-saas-seo-2026]]). They differ on details, so the order
+below combines them. None of them tested it.
+
+1. **Tracking and serious technical problems.**
+2. **Pages that sell:** product, solution, use case, integration, pricing
+   and demo pages ([[saas-solution-page-checklist]],
+   [[saas-pricing-page-checklist]]).
+3. **Pages one step away:** comparisons, alternatives, customer stories,
+   buyer's guides.
+4. **Supporting guides** that link up to those pages.
+
+Alongside this, improve pages that already rank just off page 1. Curio and
+Enlimited both say these pay back sooner than new pages.
+
+**Don't drop the long game.** Most B2B winners are on the buyer's shortlist
+before the search starts ([[b2b-buyer-journey-and-ai-search]]).
+[[growthsyndicate-b2b-seo-strategy-2026]] suggests two tracks: high-intent
+pages for the few buying now, and expert content and original research for
+everyone else.
 
 ## SaaS marketing funnel
 
@@ -234,6 +260,36 @@ content for:
 
 Full analysis: [[b2b-buyer-journey-and-ai-search]].
 
+## Customer stories (MoFu proof)
+
+Nearly all fast-growing SaaS companies publish them: 88% of 56 companies,
+averaging 27 stories below $20M ARR and 55 above
+([[proofmap-b2b-social-proof-report-2026]]). That shows what's common, not
+what works; its correlations with traffic and revenue are weak evidence.
+Cover the segments and use cases you sell to before chasing a count, and
+link each story both ways with the solution or product page it supports.
+Selection, structure, approval and placement:
+[[customer-story-checklist]].
+
+## Conflicting Evidence
+
+- **Claim**: a vendor's product page can't realistically rank for a
+  category term ("[category] software").
+  - Supported by: [[gofishdigital-seo-for-saas]] (2023-09-10), because
+    searchers want to compare vendors and aggregators own those results.
+  - Contradicted by: [[curiodigital-b2b-saas-seo-2026]] (2026-11-12), which
+    assigns category searches to product, solution or use case pages. No
+    ranking data given. It also says to check the top 10 first, and to use
+    a product page when the results are mostly product pages.
+- **Claim**: a topic needs 10–30 posts before it carries weight.
+  - Supported by: [[sej-seo-software-businesses]].
+  - Contradicted by: [[curiodigital-b2b-saas-seo-2026]] (one money page
+    plus four to six posts). Details on [[topic-cluster-strategy]].
+- **Current best guess**: let the live results decide the page type, term by
+  term. Broad head terms usually favor listicles and aggregators; narrower
+  ones ("[category] for [industry]") are more open to a vendor page. Neither
+  side has tested it. Unresolved, logged 2026-12-23.
+
 ## Checklist
 
 - [ ] Goals/KPIs defined beyond raw traffic (conversions, retention, revenue attribution)
@@ -247,7 +303,8 @@ Full analysis: [[b2b-buyer-journey-and-ai-search]].
 - [ ] At least one tangential (adjacent-topic) linkable content asset planned or published
 - [ ] Evaluated whether a learn hub, marketplace-format page template, or tool/calculator fits your product category
 - [ ] Mega menu paths that describe the same product/feature link to one destination page, not duplicates
-- [ ] Each content silo has 10-30+ posts before being treated as a topical-authority source
+- [ ] Each content silo has 10-30+ posts before being treated as a topical-authority source (contested; see Conflicting Evidence)
+- [ ] Pages that sell are fixed before new blog posts are commissioned
 
 ## See also
 
@@ -257,6 +314,10 @@ Full analysis: [[b2b-buyer-journey-and-ai-search]].
 - [[saas-pricing-page-checklist]] — the BoFu `/pricing` page itself:
   layout, pricing query types, comparison-page linking, unit and
   overage copy, schema model.
+- [[saas-solution-page-checklist]] — solution, use case, industry and
+  integration pages.
+- [[customer-story-checklist]] — choosing, writing, laying out and
+  placing customer stories.
 - [[search-intent-and-needs-met]] — the parent concept behind the
   ToFu/MoFu/BoFu funnel mapping above: each tier is an intent stage,
   and page-type choice follows from intent, not keyword volume.
