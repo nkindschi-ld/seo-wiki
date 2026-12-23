@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo, seo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # Chunkability
@@ -134,6 +134,22 @@ and check each passage still reads correctly when quoted alone. It also
 supports the "don't fragment" reconciliation below, since reformatting
 into lists and tables didn't change what got quoted.
 
+## A chunk can't be retrieved if it isn't in the HTML (2026-12-22)
+
+Chunkability assumes the text reaches the retriever.
+[[seer-hidden-content-ai-citations-2026]] (one automotive model page,
+pilot with a control page) moved feature copy, word for word, out of a
+click-to-open pop-up into server-rendered `<details>`/`<summary>`
+sections, each built the same way: what's standard on every trim, then
+what each higher trim adds, under a short summary of the trims. Model-
+question citations rose from 13% to 72% on Perplexity and 14% to 44% on
+ChatGPT in 13 days, and questions about content that had sat in the
+pop-up went from 0% to 78–88%. The control page rose ~3 points. It's one
+page and the changes were bundled, but it fits the pillar above: one
+topic per section, a repeatable comparison pattern, and nothing that
+depends on a click or JavaScript. Rendering checks:
+[[technical-seo-audit-checklist]].
+
 ## Conflicting Evidence
 
 - **Claim:** content should be restructured for chunk-level retrieval.
@@ -205,3 +221,4 @@ into lists and tables didn't change what got quoted.
 - [[grounding-snippets]] — measured evidence that extraction works sentence by sentence and favours the opening; self-contained sentences survive.
 - [[otterly-gemini-quoted-passage-position-2026]] — which sections Gemini quotes, and that format didn't matter.
 - [[ahrefs-how-to-get-cited-by-chatgpt-2026]] — the BLUF/answer-position finding in Conflicting Evidence.
+- [[seer-hidden-content-ai-citations-2026]] — hidden pop-up content moved into native HTML sections; citations up within days.

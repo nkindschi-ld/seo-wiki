@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # AI Visibility Measurement Methodology
@@ -54,6 +54,28 @@ Same-site data puts recognized AI visits at about 2 per 100 organic visits
 at the median site ([[usermaven-organic-search-traffic-benchmark-2026]]),
 with direct growing to 59% of sessions.
 
+### What `utm_source=chatgpt.com` does and doesn't prove (2026-12-22)
+
+A second controlled test with known clicks,
+[[watanabe-utm-source-chatgpt-tag-2026]] (one site, Dec 2026, data
+released), agrees on Claude and explains ChatGPT:
+
+- **ChatGPT clicks arrive tagged and without a referrer** (20 of 20). The
+  tag is part of the link, so it survives copying and shared chats.
+- **The tag isn't evidence of a citation or a fetch.** ChatGPT also
+  tagged addresses the user pasted and asked back, including pages its
+  agents never requested and addresses that 404 (15 of 15). Anyone can
+  also type the tag onto a URL.
+- **Claude: no tag, no referrer** (0 of 35), so Claude visits land as
+  direct, matching SparkToro's 0 of 63. Perplexity and Gemini send a
+  referrer and no tag.
+
+So a `utm_source=chatgpt.com` segment counts clicks on any link ChatGPT
+showed. To separate real retrieval from displayed links, read server/CDN
+logs for `ChatGPT-User` or `OAI-SearchBot` fetches next to analytics, and
+date every tagged-traffic count (ChatGPT's tagging dropped for about a
+week in October 2026).
+
 ### Counting Gemini citations: pages × days, not links (2026-12-16)
 
 Gemini creates a separate inline link for every passage it quotes, so a
@@ -100,6 +122,60 @@ Siege also measured AI-referred visitors converting at 1.96x Google
 organic (6.85 vs. 4.37 key events per 100 sessions, 50 sites). That's
 the first conversion-*rate* figure in the wiki next to the "up to 3x"
 claim above, and it lands lower.
+
+Second read, [[orbitmedia-ai-citation-ctr-2026]] (101 B2B sites): average
+AI citation CTR ~1% (commercial pages 1.2%, articles 0.76%), and specific
+service pages, manuals and support docs at ~2.5%. Its long-query filter
+(8+ words, regex `^(\S+\s){7,}\S+`) surfaces queries AI tools run on a
+buyer's behalf; see [[search-console-ai-visibility-analysis]].
+
+## How precise is a prompt-panel visibility score? (2026-12-22)
+
+Third-party trackers ask a fixed list of buyer questions on a schedule and
+report the share of answers naming the brand.
+[[ranqo-ai-visibility-score-measurement-2026]] (pre-registered, 2,016
+Claude answers, 60,480 brand checks) is the first study to put error bars
+on that number:
+
+- **The brand is about half the score** (51.4% of variance); how the
+  brand fits the particular questions is 29.6%; the day of the run only
+  1.4–3.0%.
+- **Minimum detectable change at 20 questions:** ~6 points for a rarely
+  named brand, **~18 points for a brand named in 20–40% of answers**, ~19
+  at 40–60%. If the question list changed, ~31–33 points. A lead over a
+  rival in the 20–40% band needs ~23.5 points. A drop from 35% to 27% on 20
+  questions is noise.
+- **More questions beat more reruns.** Ask each question once and spend
+  the budget on more distinct questions (50 questions: MDC ~13.6 points).
+- **A stable score isn't an accurate one.** Rerunning a list can't reveal
+  the list's own bias, so two tools with different lists can disagree by
+  ~30 points about a brand that hasn't changed.
+- **Treat a model, search-setting or instruction change as a trend
+  break.** Sonnet 5 → 5.5 reordered brands more than a rerun did.
+- **Ask your vendor** for question count, asks per question, whether the
+  list is fixed, parser accuracy (plain name matching found 44% of mentions
+  for brands with everyday-word names), the share-of-voice denominator,
+  engine/model/dates, search setting and any instruction sent.
+
+### Mentions as the trend line, citations as the diagnostic (2026-12-22)
+
+[[growth-memo-citation-churn-2026]] (HubSpot AI Search Sensor, ~210M
+prompt runs, May–Sep 2026) found citations per prompt 1.9–2.3x as variable
+as mentions per prompt. None of 8 weekly citation swings of 30%+ moved
+mentions more than 14%; ChatGPT's links per answer doubled on Aug 8 and
+halved on Aug 25. Report **mentions per prompt monthly by engine**, keep a
+dated changelog of engine updates on the chart, and check that changelog
+before reacting to a citation drop. AI referrals also run 56–59% lower on
+weekends, so compare like weekdays.
+
+### Track the conversation, not just the first answer (2026-12-22)
+
+ChatGPT asks a personal follow-up in 19% of commercial responses (Gemini
+7%), and ~4 in 5 later responses add a brand the previous one didn't name
+([[tryprofound-answer-engines-follow-up-questions-2026]]). Single-prompt
+panels miss later turns. Add a few prompts that already include the
+answers those follow-ups ask for: what the user owns, what they're working
+on, which features they need. See [[ai-shortlist-effect]].
 
 ## Tool Landscape
 
@@ -180,3 +256,8 @@ Understanding *why* to measure AI visibility:
 - [[siege-google-ai-ctr-143-sites-2026]] — first multi-site benchmark of Search Console AI clicks.
 - [[sparktoro-dark-traffic-study-2026]] — GA4 attribution by platform, including Claude 0 of 63.
 - [[otterly-gemini-quoted-passage-position-2026]] — why Gemini link counts overstate visibility.
+- [[watanabe-utm-source-chatgpt-tag-2026]] — what the ChatGPT utm tag proves (not a citation or a fetch); Claude clicks untagged.
+- [[ranqo-ai-visibility-score-measurement-2026]] — variance components and minimum detectable change for prompt-panel scores.
+- [[growth-memo-citation-churn-2026]] — citations swing 2x as much as mentions; weekday referral pattern.
+- [[tryprofound-answer-engines-follow-up-questions-2026]] — follow-up questions and turn-by-turn shortlist drift.
+- [[orbitmedia-ai-citation-ctr-2026]] — second multi-site Search Console AI CTR read.

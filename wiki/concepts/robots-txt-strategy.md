@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # Robots.txt Strategy: What It Is, What It Isn't
@@ -125,7 +125,8 @@ User-agent: AndiBot
 User-agent: ExaBot
 User-agent: PhindBot
 User-agent: YouBot
-Allow: /
+Disallow: /admin/
+Disallow: /internal/
 
 # Disallow AI training-data collection bots, if you don't want your
 # content used to train a model (a separate decision from search visibility).
@@ -140,13 +141,24 @@ Disallow: /
 # Traditional search indexing
 User-agent: Googlebot
 User-agent: Bingbot
-Allow: /
+Disallow: /admin/
+Disallow: /internal/
 
 User-agent: *
 Disallow: /admin/
 Disallow: /internal/
 Sitemap: https://www.domain.com/sitemap.xml
 ```
+
+_Corrected 2026-12-22:_ the earlier version of this template gave the
+named groups only `Allow: /` and put `/admin/` and `/internal/` in the
+`User-agent: *` group. Under RFC 9309 a crawler follows **only the most
+specific group that names it** and ignores `*`, so those paths were open
+to every named crawler, Googlebot and Bingbot included. Repeat your closed
+paths in every named group (an empty group or `Allow: /` means "allow
+everything"). [[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]] found this
+mistake on 56 of 1,131 B2B software sites (5.0%), almost as common as
+blocking an AI crawler at all.
 
 _Updated 2026-11-12: the Claude agents (`Claude-SearchBot`, `Claude-User`
 allowed; `ClaudeBot` disallowed) were added to the
@@ -342,6 +354,40 @@ search crawlers that identify themselves. It doesn't reliably govern
 user-triggered fetchers. To keep content away from those, put it
 behind authentication.
 
+## What B2B software sites actually publish (2026-12-08)
+
+[[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]] parsed the live
+`robots.txt` of 1,131 B2B software sites under RFC 9309:
+
+- **75.3% have no AI-specific rule** (open by default). 18.1% name AI
+  crawlers without blocking any; **6.5% block at least one** (5.0%
+  without Bytespider and CCBot). No difference by company size (p = 0.84).
+- **Training crawlers get blocked, search crawlers almost never:** GPTBot
+  3.9%, ClaudeBot 3.5%, Google-Extended 3.5%, vs. OAI-SearchBot 0.8%,
+  PerplexityBot 0.8%, Claude-SearchBot 1.0%. 61 of 66 training-blockers
+  leave every search crawler open. (Whole-web figures run higher: Ahrefs
+  found 5.54% of ~140M sites blocking OAI-SearchBot.)
+- **Stale and partial lists:** 51.1% of sites naming AI crawlers still list
+  `anthropic-ai` or `Claude-Web`, which Anthropic no longer documents;
+  sites that block training crawlers name a median 4 of 9 training
+  user-agents, and 60.6% miss meta-externalagent or MistralAI-Training.
+  A name-based opt-out needs upkeep.
+- **Rules you didn't write:** 25 of 66 training-blockers carry Cloudflare's
+  managed robots.txt marker, and 11.7% of sites carry Content-Signal lines.
+  Read the live file, not just the repo copy. 43 sites returned 403 to a
+  plain research client, so the firewall can disagree with the file.
+- **Allow lists block every new crawler by default.** 2 of the 3 sites
+  that block an assistant's search crawler while allowing Google did it
+  with an allow list that left out Claude-SearchBot.
+
+Operators' own docs (read 2026-12-08): blocking OAI-SearchBot removes a
+site from ChatGPT search answers (navigational links aside; ~24 hours to
+take effect); disabling Claude-SearchBot "may reduce" visibility; GPTBot
+and ClaudeBot opt-outs concern training only; Google-Extended doesn't
+affect Search, and AIO/AI Mode inclusion is a separate Search Console
+control; user-triggered fetchers (ChatGPT-User, Perplexity-User, Meta's,
+Amazon's) may not follow robots.txt.
+
 ## The cost of blocking AI agents
 
 Per [[ora-ax-is-the-new-aeo-2026]] (37,927 agent runs, 1,056 sites):
@@ -395,3 +441,4 @@ protection rules aren't 403ing agent fetches unintentionally. See
 - [[sel-ai-optimization-content-for-search-and-agents]] — the source for the extended AI-bot-name table and three-category allow/disallow template above
 - [[openai-publishers-developers-faq]] — OpenAI's first-party clarification of OAI-SearchBot vs GPTBot vs ChatGPT-User, the noindex/Atlas link-surfacing nuance, and the `utm_source=chatgpt.com` referral parameter
 - [[ahrefs-how-to-get-cited-by-chatgpt-2026]] — 5.54% of sites block OAI-SearchBot; Googlebot vs. OpenAI crawl volume.
+- [[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]] — what 1,131 B2B software sites' robots.txt files say about AI crawlers; the named-group mistake that prompted the template correction above.

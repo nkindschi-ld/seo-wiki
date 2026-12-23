@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-14
+updated: 2026-12-22
 ---
 
 # Structured Data (Schema.org) and AI Search
@@ -191,6 +191,14 @@ validity or eligibility and report it as citation.
     the same raw pattern (cited pages ~3× likelier to have JSON-LD) but
     no lift when pages *added* schema; its authors attribute the
     correlation to site quality.
+  - Also observational (2026-12-22): [[sistrix-ai-search-2026]]'s
+    Citation Worthiness Study (96,418 DACH URLs) associates Article schema
+    with 1.6x and FAQ schema with 1.5x more frequent citation, alongside a
+    table of contents (1.7x), 5+ H2s (1.6x) and tables with a header row
+    (1.5x); well-optimized pages overall were cited 2.1x as often. Same
+    design class as AirOps, same confound, and the schema effects are
+    no larger than those of ordinary structure. It doesn't move the best
+    guess.
   - **Current best guess**: the +6.5 pp is a correlation explained by
     better-built sites, not a schema effect. The matched design is the
     stronger evidence, though it covered only already-heavily-cited
@@ -259,3 +267,5 @@ Google's structured-data docs (ingested 2026-12-09):
 [[google-breadcrumb-structured-data]],
 [[google-carousel-structured-data]], [[google-event-structured-data]],
 [[google-factcheck-structured-data]].
+
+Also: [[sistrix-ai-search-2026]] (Citation Worthiness Study correlations, 2026-12-22).

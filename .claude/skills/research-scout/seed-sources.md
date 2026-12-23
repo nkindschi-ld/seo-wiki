@@ -95,7 +95,16 @@ scripts in `scripts/` parse these lines).
 - key: th-koln | name: TH Köln / GESIS (Philipp Schaer IR group) | lane: academic | added: 2026-12-14 | evidence: https://arxiv.org/abs/2612.18464
 - key: university-of-illinois-urbana-champaign | name: University of Illinois Urbana-Champaign / Cornell Tech (Mor Naaman group) | lane: academic | added: 2026-12-14 | evidence: https://arxiv.org/abs/2612.08402
 - key: usermaven | name: Usermaven | lane: practitioner | added: 2026-12-14 | evidence: https://usermaven.com/research/organic-search-traffic-benchmark
+- key: huawei-canada | name: Huawei Canada Centre for Software Excellence (Ahmed E. Hassan, with Queen's University) | lane: academic | added: 2026-12-22 | evidence: https://arxiv.org/abs/2612.26833
+- key: macquarie-university | name: Macquarie University (Xiao Cheng group) | lane: academic | added: 2026-12-22 | evidence: https://arxiv.org/abs/2612.12725
+- key: omniscient-digital | name: Omniscient Digital | lane: industry | added: 2026-12-22 | evidence: https://beomniscient.com/blog/chatgpt-pdf-citations/
+- key: ranqo-labs | name: Ranqo Labs (Pratyush Kumar) | lane: academic | added: 2026-12-22 | evidence: https://arxiv.org/abs/2612.20318
+- key: singapore-management-university | name: Singapore Management University (Christoph Treude) | lane: academic | added: 2026-12-22 | evidence: https://arxiv.org/abs/2612.30697
+- key: sistrix | name: SISTRIX | lane: industry | added: 2026-12-22 | evidence: https://www.sistrix.com/blog/ai-search-2026/
+- key: stanford-university | name: Stanford University (Kundaje lab, with scverse and Helmholtz Munich) | lane: academic | added: 2026-12-22 | evidence: https://arxiv.org/abs/2612.27552
+- key: university-of-rome-tor-vergata | name: University of Rome Tor Vergata (Fabio Massimo Zanzotto group) | lane: academic | added: 2026-12-22 | evidence: https://arxiv.org/abs/2612.34833
 
 ## Caution
 - key: thedigitalbloom | name: The Digital Bloom | added: 2026-08-03 | reason: "reports" are secondary aggregations of other studies, with a provenance red flag (relabeled Profound's 680M figure as its own)
 - key: jisem | name: Journal of Information Systems Engineering and Management (JISEM) | added: 2026-08-06 | reason: low-rigor venue; papers observed with zero quantitative results
+- key: scrunch-ai | name: Scrunch | added: 2026-12-22 | reason: gate fails on 2026-11-23, 2026-12-22 (g2): panel and prompt counts not disclosed

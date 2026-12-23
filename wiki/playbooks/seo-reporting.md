@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 Why / when to use this: use when setting up or refreshing recurring
@@ -91,6 +91,36 @@ actually take (e.g. what MoFu readers do next), use Path Exploration; see
 [[keyword-mapping-and-cannibalization]]. To see how AI-referred visitors
 behave after the click, build the same funnel on an AI-referral segment
 using the regex in [[seoclarity-track-ai-search-traffic]] (wiki synthesis).
+
+## Tie organic to pipeline (B2B)
+
+Agency practice from [[enlimited-b2b-seo-strategy-2026]],
+[[deltavdigital-b2b-seo-strategy-2026]], [[curiodigital-b2b-saas-seo-2026]]
+and [[perceptric-b2b-saas-seo-2026]]. They agree on the approach; none
+shows that it improves results.
+
+1. **Set the target backward from revenue.** New customers needed ÷ close
+   rate = opportunities. Multiply by organic's share. Example: 24 customers
+   at a 25% close rate is 96 opportunities, so a one-third share is 32.
+2. **Agree on two definitions with sales first.** *Organic-sourced* deals
+   start with an organic visit. *Organic-influenced* deals touch organic
+   content at some point before closing. Report both, separately.
+3. **Save the first landing page and lead source in the CRM** on every form.
+4. **Report by page type** (solutions, integrations, comparisons, blog),
+   using URL folders.
+5. **Use two layers.** Leadership: pipeline, closed revenue, cost against
+   paid. The SEO team: rankings, impressions, AI citations, conversion
+   paths.
+6. **Set expectations by phase.** Rankings, impressions and AI citations
+   come first; pipeline follows. Enlimited's estimate for pipeline is
+   six to 12 months, with no data behind it.
+7. **Add "How did you hear about us?" to demo forms.** It catches some AI
+   and word-of-mouth influence that analytics misses.
+
+**Limits:** influenced pipeline shows contact, not cause, and it grows with
+the amount of content you publish. Form data also undercounts B2B buyers:
+only 35.2% use their real details
+([[b2b-buyer-journey-and-ai-search]]).
 
 ## Before reporting a ranking drop
 
@@ -192,6 +222,8 @@ period.
       number.
 - [ ] Conversions section includes a saved GA4 organic funnel (open
       funnel, custom-event steps) with the biggest drop-off step named.
+- [ ] For B2B: organic-sourced and organic-influenced pipeline are reported
+      separately, using definitions agreed with sales.
 - [ ] Any ranking drop was checked against the keyword's multi-week
       history and Search Console before reporting (rules out
       [[serp-poisoning]]).
@@ -203,6 +235,18 @@ period.
       median −19% one-year change in
       [[usermaven-organic-search-traffic-benchmark-2026]]) and shown next to
       the channel mix and conversions, not only as a raw delta.
+- [ ] AI visibility changes are judged against the tracker's minimum
+      detectable change: at 20 questions, ~18 points for a brand named
+      in 20–40% of answers, ~31 if the question list changed
+      ([[ranqo-ai-visibility-score-measurement-2026]]). Model, search or
+      prompt-instruction changes are marked as trend breaks.
+- [ ] Mentions per prompt are the AI trend line, citations the
+      diagnostic, with a dated engine-update changelog on the chart
+      ([[growth-memo-citation-churn-2026]]).
+- [ ] AI referrals are compared like weekday to like weekday, and
+      `utm_source=chatgpt.com` counts are described as clicks on links
+      ChatGPT showed, not citations
+      ([[watanabe-utm-source-chatgpt-tag-2026]]).
 - [ ] Report ends with recommended next actions, not only problems.
 - [ ] Cadence is fixed and consistent across reporting periods.
 - [ ] Automated/scheduled delivery set up if this is a recurring
@@ -234,3 +278,6 @@ See [[semrush-seo-report]] for the full source writeup, and
 [[nozzle-poisoned-google-serps-2026]] for the rank-drop check.
 - [[usermaven-organic-search-traffic-benchmark-2026]] — same-site organic benchmark (2024–2026) and the five diagnostic checks.
 - [[sparktoro-dark-traffic-study-2026]] — which platforms GA4 can't attribute (Claude, Slack, Vimeo, TikTok, DMs).
+- [[ranqo-ai-visibility-score-measurement-2026]] — how large an AI visibility change must be before it's real.
+- [[growth-memo-citation-churn-2026]] — mentions vs. citations as KPIs; weekday referral pattern.
+- [[watanabe-utm-source-chatgpt-tag-2026]] — reading tagged ChatGPT traffic.

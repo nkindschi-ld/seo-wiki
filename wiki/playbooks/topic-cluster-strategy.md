@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-12
+updated: 2026-12-23
 ---
 
 Why / when to use this: apply when planning a new content area from
@@ -107,6 +107,24 @@ splitting one tutorial into a 5-page cluster) — that content lives there
 rather than being duplicated here, since it's fundamentally an
 internal-linking/site-structure decision.
 
+## Conflicting Evidence
+
+- **Claim**: how many posts a cluster needs.
+  - Larger: [[sej-seo-software-businesses]], 10–30 posts per silo.
+  - Smaller: [[curiodigital-b2b-saas-seo-2026]] (2026-11-12), one page that
+    sells plus four to six posts. [[enlimited-b2b-seo-strategy-2026]]
+    (2026-08-05) uses about ten.
+- **Current best guess**: no number is tested, and they measure different
+  things. Curio's is a unit of work to finish before starting the next
+  cluster; SEJ's is the size at which a whole section gains authority. Use
+  four to six posts as the first milestone, then grow the topic while there
+  are distinct questions left. Curio, Enlimited and
+  [[surferseo-topic-clusters]] all say to finish one cluster first. Unresolved, logged 2026-12-23.
+
+**Which cluster first:** Curio starts where the page that sells already
+ranks on page 2, since supporting links may move it sooner. Opinion, not
+tested.
+
 ## Worked examples
 
 - Healthline: "Everything You Need to Know About Allergies" pillar +
@@ -161,6 +179,9 @@ internal-linking/site-structure decision.
 - [[glossary-pages-for-seo]] / [[glossary-page-build-checklist]] — a
   glossary as a definition-intent cluster layer that links into pillars
   and subpages.
+
+See also [[curiodigital-b2b-saas-seo-2026]] and
+[[enlimited-b2b-seo-strategy-2026]] for B2B versions.
 
 See [[semrush-topic-clusters]], [[surferseo-topic-clusters]], and
 [[sitebulb-topic-clusters]] for the full source writeups.

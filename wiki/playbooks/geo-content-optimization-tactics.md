@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-12-16
+updated: 2026-12-23
 ---
 
 
@@ -619,7 +619,9 @@ focus-over-comprehensiveness findings above. See [[grounding-snippets]].
   their meaning.
 - **Keep core service info, process steps, pricing, and examples in the
   main text** — those survive. Navigation, boilerplate, promos, and
-  verbatim testimonials get dropped.
+  verbatim testimonials get dropped. On a customer story, state the
+  result in your own words as well as in the quote
+  ([[customer-story-checklist]]).
 - **Strip structural noise** (inline TOCs, repeated headers, stray
   markers) from the main content; it gets scored like sentences.
 - **Cover the fanout angles** a question splits into, since each
@@ -1448,6 +1450,23 @@ domains rather than open web search:
   trigger brand-official-domain `site:` targeting, so content that
   isn't crawlable there is invisible to that specific retrieval path
   even if the model targets the right domain.
+- **Dated confirmation and what it did to page types (2026-12-22)**:
+  Promptwatch logged ChatGPT's `site:` fan-outs jumping from 0.37% to
+  16.8% on Aug 8, 2026, and product pages then rose from 22% to 39% of
+  ChatGPT's brand-linked citations in HubSpot data
+  ([[growth-memo-citation-churn-2026]]). In a B2B SaaS panel, 50% of
+  ChatGPT's citations were brand homepages, and it opened pricing and
+  feature pages for "X vs Y" questions
+  ([[brand24-ai-citation-sources-2026]]). So the pages to fix first for
+  ChatGPT are the homepage, product, pricing and docs pages: state what the
+  product does, who it's for, what it costs, what it works with or
+  replaces, and its key specs, in plain HTML text.
+- **Don't hide that content behind a click** (2026-12-22): feature copy
+  moved from a pop-up into server-rendered `<details>`/`<summary>`
+  sections raised one model page's citation rate from 13% to 72%
+  (Perplexity) and 14% to 44% (ChatGPT) in two weeks, against ~3 points
+  on a control page ([[seer-hidden-content-ai-citations-2026]]; single
+  pilot).
 
 ## Awards, credentials, and directory placements as authority signals (lower confidence)
 
@@ -2250,3 +2269,14 @@ tactics above.
 
 [[ahrefs-how-to-get-cited-by-chatgpt-2026]],
 [[otterly-gemini-quoted-passage-position-2026]].
+
+## Sources added 2026-12-22
+
+[[seer-hidden-content-ai-citations-2026]], [[growth-memo-citation-churn-2026]],
+[[brand24-ai-citation-sources-2026]].
+
+## Sources added 2026-12-23
+
+[[proofmap-b2b-case-study-examples-2026]] (asserts that verified customer
+proof earns AI citations; no data. See Conflicting Evidence on
+[[generative-engine-optimization]]).

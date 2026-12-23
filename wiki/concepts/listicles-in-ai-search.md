@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # Listicles in AI Search
@@ -205,6 +205,27 @@ titles are built to match what engines search for.
   the 300 most-cited B2B videos are reviews
   ([[airops-youtube-ai-search-b2b-2026]]). See [[video-seo]].
 
+## Rankings in every engine, one per segment (2026-12-22)
+
+- **Rankings are the one format every engine cites.** For 93 B2B SaaS
+  buyer questions (one category, Nov–Dec 2026), "best X tools" rankings
+  appeared in 86% of Gemini, 78% of ChatGPT, 68% of AI Mode and 47% of
+  AIO answers ([[brand24-ai-citation-sources-2026]]). Gemini: rankings were
+  60% of its citations.
+- **Vendor-published rankings get cited.** 30–60% of the cited rankings
+  were on software vendors' own blogs, in line with
+  [[peec-ai-self-promotional-listicles-2026]]. Cited URLs with a year in
+  them almost always had the current year.
+- **One page per segment, not per synonym.** "Best share of voice tools"
+  and "best share of voice software" shared 55% of sources on ChatGPT
+  (~27% on Gemini/AIO, about normal weekly drift). Adding a segment ("for
+  startups") cut overlap to 8–37%.
+- **Listicles gained citation share on Gemini and Perplexity in
+  late summer 2026** (20% → 38% and 22% → 38% of brand-linked
+  citations), while ChatGPT moved to product pages (22% → 39%)
+  ([[growth-memo-citation-churn-2026]]; a mid-August HubSpot
+  classification change may account for part of the listicle jump).
+
 ## Practical synthesis
 
 1. **Third-party listicles are the validated lever**: identify the
@@ -220,6 +241,10 @@ titles are built to match what engines search for.
 3. **Concentration beats spread** in both directions: a few placements
    in frequently-retrieved third-party listicles beat many placements
    in rarely-retrieved ones.
+4. **Keep rankings dated and segmented** (2026-12-22): put the current
+   year in the title and URL and refresh at least yearly, and build a
+   separate ranking per buyer segment rather than per keyword variant
+   ([[brand24-ai-citation-sources-2026]]).
 
 ## See also
 
@@ -241,3 +266,5 @@ titles are built to match what engines search for.
 - [[geohunter-paid-geo-network-2026]] / [[paid-geo-networks]] — coordinated paid listicles in the wild.
 - [[otterly-gemini-quoted-passage-position-2026]] — "best of" URL share by engine and which listicle sections Gemini quotes.
 - [[airops-youtube-ai-search-b2b-2026]] — review and best-of videos' outsized share of B2B YouTube citations.
+- [[brand24-ai-citation-sources-2026]] — rankings' share of answers by engine for B2B SaaS questions; segment vs. wording.
+- [[growth-memo-citation-churn-2026]] — listicle and product-page share shifts, Jul–Sep 2026.

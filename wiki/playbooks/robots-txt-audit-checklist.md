@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo]
-updated: 2026-11-12
+updated: 2026-12-22
 ---
 
 # Robots.txt Audit Checklist
@@ -71,6 +71,25 @@ Robots.txt is a crawl-management tool, not an indexing-control tool. Audit your 
 
 - [ ] **Don't forget `Allow` rules**: Permit subsets within blocked directories (e.g., `Disallow: /private/` then `Allow: /private/public-docs/`)
 
+- [ ] **Named groups repeat the closed paths** (added 2026-12-22): a crawler
+  follows only the most specific group that names it and ignores
+  `User-agent: *`. If you give `GPTBot`, `OAI-SearchBot`, `Googlebot` or any
+  other crawler its own group, copy every `Disallow` line from the `*` group
+  into it. Found on 5.0% of B2B software sites
+  ([[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]]).
+
+- [ ] **AI crawler names are current**: remove undocumented names
+  (`anthropic-ai`, `Claude-Web`); if you opt out of training, cover every
+  operator's training name (GPTBot, ClaudeBot, Google-Extended,
+  Applebot-Extended, meta-externalagent, Amazonbot, MistralAI-Training,
+  CCBot) and re-check when new crawlers appear. Keep search crawlers
+  (OAI-SearchBot, Claude-SearchBot, PerplexityBot) open unless you mean to
+  leave those assistants' answers. See [[robots-txt-strategy]].
+
+- [ ] **Read the live file**: open `/robots.txt` in a browser. CDN or
+  security features (e.g. Cloudflare managed robots.txt, Content-Signal
+  lines) can add rules your team didn't write.
+
 - [ ] **Pattern-matching clarity**: When using `*` or `$`, test sample URLs against the rules (URL Inspection live test, or Google's open-source robots.txt parser) to confirm intended scope
 
 ## Monitoring & Testing
@@ -126,3 +145,4 @@ _Corrected 2026-11-12: an earlier version said to block aggressively on new or s
 - [[how-google-search-works]] — Crawl stage and how robots.txt fits in the pipeline
 - [[google-robots-txt-intro]] — Official Google guidance on robots.txt purpose and limitations
 - [[ahrefs-robots-txt-guide]] — Practical syntax rules, dangerous mistakes (trailing slashes), GSC auditing
+- [[usermaven-ai-crawlers-llms-txt-b2b-saas-2026]] — named-group, stale-name and live-file checks above.

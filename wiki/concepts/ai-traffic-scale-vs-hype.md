@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # AI Traffic Scale vs. the Hype
@@ -132,6 +132,13 @@ influence, so the visit-share figures on this page measure AI as a
   57 of 62. Claude's referrals land as direct, so a referral report will
   rank Claude well below what it actually sends.
 
+- Per [[watanabe-utm-source-chatgpt-tag-2026]] (2026-12, known clicks on
+  one site), Claude clicks carried neither a referrer nor a tag (0 of 35),
+  matching SparkToro. ChatGPT clicks arrived with `utm_source=chatgpt.com`
+  and no referrer, but ChatGPT also tags links it never fetched, including
+  pasted and non-existent addresses, so a tagged session isn't proof of a
+  citation.
+
 This doesn't overturn the scale check above: AI tools are still small as
 a direct traffic channel. It means the gap between AI's measured traffic
 and its real influence on visits is larger than referral data shows. See
@@ -161,6 +168,30 @@ answer can remove the need to click without sending a visit of its own,
 and some AI-driven visits land as direct (above). Direct grew 45% at the
 median site, though it grew least where search fell most, so it isn't a
 simple relabeling.
+
+## Germany: ChatGPT sends 2.2 visits per 100 from Google (2026-12-22)
+
+[[sistrix-ai-search-2026]] (SISTRIX data for German sites, median site,
+Oct 16–Nov 12, 2026):
+
+- **ChatGPT is 96% of chatbot visits** (80% in May 2025); Gemini,
+  Perplexity, Copilot and Claude together are under 4%. Perplexity's
+  visits fell 64% since May 2025 and it's now behind Gemini.
+- **For every 100 Google visits, ChatGPT sends 2.2**, 2.6x its ratio a
+  year earlier, in line with Usermaven's ~2 per 100 organic.
+- SISTRIX projects ChatGPT messages with search intent at **6–13% of
+  Google's query volume** (4–9% in December 2025); OpenAI's own 20%
+  counts every triggered web search.
+- AI Mode (1B monthly users per Google) doesn't send much traffic either;
+  Reddit's CEO said as much on its Q3 2026 call, and reddit.com's US
+  SISTRIX visibility fell ~27% since May 2026.
+- SISTRIX's conclusion: AI search is a brand channel, not a traffic
+  channel. Measure mentions, brand-search trends and direct visits.
+
+AI referrals also follow the work week: weekend referrals ran 56–59% below
+weekdays across ChatGPT, Gemini and Perplexity, and Perplexity's referrals
+fell 64% May → September in HubSpot data
+([[growth-memo-citation-churn-2026]]). Compare like weekdays.
 
 ## Influence precedes search — search converts, it doesn't create
 
@@ -254,3 +285,6 @@ search share rather than competing against it.
   findings in the attribution caveat above.
 - [[usermaven-organic-search-traffic-benchmark-2026]] — same-site organic loss vs. AI gain, 2024–2026.
 - [[sparktoro-dark-traffic-study-2026]] — per-platform GA4 attribution test (Claude 0 of 63).
+- [[sistrix-ai-search-2026]] — ChatGPT 96% of chatbot visits, 2.2 per 100 Google visits (Germany).
+- [[watanabe-utm-source-chatgpt-tag-2026]] — what ChatGPT's utm tag does and doesn't prove; Claude untagged.
+- [[growth-memo-citation-churn-2026]] — weekday pattern in AI referrals.

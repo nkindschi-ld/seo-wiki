@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [seo, aeo]
-updated: 2026-11-06
+updated: 2026-12-22
 ---
 
 # Personal Context Signals in AI Search
@@ -69,6 +69,19 @@ live-retrieval distinction: those both describe *public* signal
 pathways, while this is a *private*, user-specific pathway that
 standard citation-tracking tools can't see at all.
 
+## Personal context gathered in the conversation itself (2026-12-22)
+
+Connected accounts aren't the only route. Per
+[[tryprofound-answer-engines-follow-up-questions-2026]] (~50,000
+commercial-intent ChatGPT and Gemini responses, Oct 2026), assistants ask
+for personal context directly: ChatGPT asks a personal follow-up question
+in 19% of responses, Gemini in 7%. Nearly half of those questions ask what
+the user already owns or uses, what they're working on, or which features
+they want, and the answer then shapes which brands come next (~4 in 5
+later responses add a new brand). This layer is public in mechanism (it's
+in the chat) but still per-user, so standard prompt panels see it only if
+they include prompts that already carry such answers.
+
 ## Practical implication (author-flagged, not yet independently tested)
 
 Customer-communication touchpoints — order confirmations, receipts,
@@ -104,3 +117,4 @@ in this wiki.
 - [[geo-content-optimization-tactics]] — the actionable email/personal-
   context tactic section.
 - [[parametric-memory-vs-grounding]] — the other inputs sitting beside personal context in the model's window: recalled memory and grounding snippets.
+- [[tryprofound-answer-engines-follow-up-questions-2026]] — assistants collecting personal context through follow-up questions.

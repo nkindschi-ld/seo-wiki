@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [aeo]
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 
 # AI Answer Volatility
@@ -65,6 +65,24 @@ prompts, ChatGPT and Google AI Overviews, 70k+ responses).
   ([[airops-youtube-ai-search-b2b-2026]], lower bounds because of a
   late-October format change).
 
+- **Citations churn far more than mentions.** Across ~210M HubSpot prompt
+  runs (May–Sep 2026), citations per prompt were 1.9–2.3x as variable as
+  mentions per prompt, and engine updates hit citation counts first
+  (ChatGPT links per answer 8.2 → 16.9 on Aug 8, then −55% on Aug 25,
+  with mentions moving 4–14%) ([[growth-memo-citation-churn-2026]]). The
+  source mix swung too: UGC citations on ChatGPT went ~2 → 24 → ~2 per 100
+  answers between May and late August.
+- **The day barely moves whether a brand is named.** In a controlled
+  Claude test, the day of the run was 1.4–3.0% of the variance in brand
+  naming; the brand was ~51% and its fit to the particular questions ~30%
+  ([[ranqo-ai-visibility-score-measurement-2026]]). Changing the model
+  (Sonnet 5 → 5.5) reordered brands more than a rerun did.
+- **AI Mode doubled its sources overnight.** From Nov 19, 2026, AI Mode
+  went from ~3 to ~6 sources per answer and answers citing a video from
+  ~11% to ~41% (one B2B SaaS category; [[brand24-ai-citation-sources-2026]]).
+- **Engines differ in how loyal they are to sources**; see Conflicting
+  Evidence for ChatGPT vs. AI Overviews.
+
 ## Measurement implications
 
 - Don't report single-run screenshots or exact-match rank as AI
@@ -81,6 +99,15 @@ prompts, ChatGPT and Google AI Overviews, 70k+ responses).
 - A 14-day window predicted the next 14 days' leader reasonably well
   (79–85% presence), which suggests two weeks as a usable minimum
   baseline. This is an inference from one study, not a tested rule.
+- **The number of distinct questions sets precision, not the window.** At
+  20 questions, a brand named in 20–40% of answers must move ~18 points
+  before a change is real (~31 if the question list changed); 50
+  questions bring that to ~14
+  ([[ranqo-ai-visibility-score-measurement-2026]]). More distinct
+  questions beat rerunning the same ones.
+- **Use mentions per prompt as the trend line** and citations as the
+  diagnostic, and keep a dated changelog of engine updates
+  ([[growth-memo-citation-churn-2026]]).
 
 Applied in [[ai-visibility-content-gap-audit]] and [[seo-reporting]].
 Related: [[generative-engine-optimization]],
@@ -107,6 +134,26 @@ See [[ai-visibility-measurement-methodology]] for the native GSC/Bing reports an
     the 2026-11-06 wiki merge.)
 - **Size of citation churn** vs. the older 40-60%-per-month figure: see
   Conflicting Evidence on [[ai-citation-landscape]].
+- **Claim**: AI Overviews re-cite the same pages more reliably than
+  ChatGPT does.
+  - Supported by: [[detailed-ai-volatility-2026]] (2026-09-23; 1,300+
+    commercial prompts, 28 days): ~50% of AIO-cited pages were cited again
+    the next day vs. ~25% on ChatGPT. Also [[ahrefs-how-to-get-cited-by-chatgpt-2026]]:
+    59% of ChatGPT citations gone the next day.
+  - Contradicted by: [[brand24-ai-citation-sources-2026]] (2026-12-18; 93
+    B2B SaaS questions, 30 days): 60% of ChatGPT's sources were cited on at
+    least half the days vs. 5% for AIO, which drew from 2,000+ domains a
+    month.
+  - **Current best guess**: different metrics and samples, not yet
+    reconcilable. Detailed counts next-day re-citation of cited pages;
+    Brand24 counts the share of distinct sources that are regulars, a
+    measure a long tail of one-off sources drags down. Brand24 also saw
+    over half of AIO citations only at the domain level, its panel is one
+    category Brand24 competes in, and AI Mode's Nov 19 change fell inside
+    its window. Practical takeaway either way: on AIO, breadth of
+    presence across many sources matters more than holding one page; on
+    ChatGPT, a small set of repeatedly cited pages (homepages, rankings)
+    does the work. Flagged **unresolved**.
 
 Not a conflict: the video share figure (~8–14% of AIO citations) is a
 different metric and period from the single-video-platform 10.6% on

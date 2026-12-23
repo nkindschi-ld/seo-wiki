@@ -1,7 +1,7 @@
 ---
 type: playbook
 tags: [seo, aeo]
-updated: 2026-11-06
+updated: 2026-12-23
 ---
 
 Why / when to use this: run this *before*
@@ -133,6 +133,29 @@ When the target is a narrow niche rather than a broad topic:
 at least one applies: builds brand awareness, improves AI visibility,
 attracts qualified leads, or drives direct purchases.
 
+## B2B: start from the buying group
+
+From three agency guides ([[deltavdigital-b2b-seo-strategy-2026]],
+[[enlimited-b2b-seo-strategy-2026]], [[curiodigital-b2b-saas-seo-2026]]).
+Practical, but not tested.
+
+1. **List every role that influences the deal**, with its main questions at
+   each stage. Security, IT, finance and the day-to-day user search for
+   different things. Include the questions that come up after the demo.
+2. **Ask three questions of each keyword**, and use volume only to break
+   ties:
+   - Would our buyer search this, or mostly students, job seekers and
+     competitors?
+   - Which role is searching, and at what stage?
+   - If we ranked first, would sales want these visitors?
+3. **Estimate conversions, not traffic:** clicks at a position you could
+   realistically reach × likelihood to convert × confidence in ranking.
+4. **Check the bottom-of-funnel patterns for gaps:** alternatives, brand
+   vs. brand, best [category] for [industry], category pricing, ROI,
+   integrations, category for [company size], how to choose a provider.
+   Page types: [[saas-solution-page-checklist]].
+5. **Assign each keyword** a role, a stage and one page.
+
 ## Ongoing process, not a one-time project
 
 Keyword research needs revisiting as search behavior shifts (new AI
@@ -151,6 +174,7 @@ a living document, not a single deliverable to hand off once.
       dimensions, not volume alone.
 - [ ] Every keyword on the final list passes the quick filter (brand
       awareness / AI visibility / qualified leads / direct purchases).
+- [ ] For B2B: each keyword has a buying-group role, a stage and one page.
 - [ ] Revisit cadence scheduled — not treated as a one-time exercise.
 - [ ] Zero-volume queries checked in GSC and first-party logs, not
       dropped because a tool shows no volume.
